@@ -1,17 +1,16 @@
-# Mexico drug supply data
+# Mexico drug enforcement data
 
-Working draft, November 2026. Site: https://pcobosalcala.github.io/mexico-drug-seizures/
+Working draft, November 2026. Site: https://pcobosalcala.github.io/mexico-drug-enforcement/
 
-Eight pages:
+Pages, in the order of the tabs:
 
-- **Seizures by source** (`index.html`). How much of each drug Mexican agencies say they seized each year, from every government source we hold: the army (SEDENA), the navy (SEMAR), the Federal Police and Guardia Nacional, the federal prosecutors (FGR), state police and prosecutors, and pooled totals. Pick a drug, unit and place; compare agencies, or compare the versions of one agency's own records, which do not always agree.
-- **Labs by source** (`labs.html`). How many clandestine drug labs each agency says it found each year: the army, the Federal Police and Guardia Nacional, the FGR, state police, and UNODC for comparison. Pick the drug a lab produced (where the source records it) and the place.
-- **Precursors by source** (`precursors.html`). Precursor chemicals the army (SEDENA) and the federal prosecutors (FGR) seized each year, grouped by the drug each chemical is used to make, with a reference table of which chemical goes with which drug.
-- **Eradication by source** (`eradication.html`). Marijuana and poppy plots destroyed and hectares eradicated, by agency, and for the army by method (aerial spraying or by hand).
-- **Incineration by source** (`incineration.html`). Kilograms of seized drugs the army incinerated, by drug.
-- **Airstrips by source** (`airstrips.html`). Clandestine airstrips disabled by the army, the navy and the FGR.
-- **Arrests by source** (`arrests.html`). Drug-related arrests: people detained (army, navy, all federal agencies), drug crimes in police handovers (state police, Guardia Nacional) and people charged for narcomenudeo by state prosecutors, by type of crime and substance. The three units are never added.
-- **What data exists** (`matrix.html`). The data we hold for each stage of enforcement (precursors, eradication, labs, drugs seized, incineration, airstrips, arrests) by agency. A cell opens its dashboard on that agency; every row has its dashboard; a cell shows the sources behind it.
+- **What data exists** (`index.html`, home page). The data we hold for each stage of enforcement (drugs seized, precursors, labs, arrests, eradication, incineration, airstrips) by agency. A row name opens its dashboard; a cell shows the sources behind it, their years, detail, caveats and website.
+- **Seizures** (`seizures.html`). How much of each drug Mexican agencies say they seized each year, from every government source we hold. Three views: one line per agency; the versions of one agency's records; and the long trend, which joins the versions of one agency's records only where they agree (at least three overlapping years, median gap 10 percent or less; numbers never rescaled; flagged values left out), plus the national total (FGR, UNODC and the president's yearly report, which are the same series).
+- **Precursors** (`precursors.html`). Precursor chemicals the army (SEDENA) and the federal prosecutors (FGR) seized each year, grouped by the drug each chemical is used to make.
+- **Labs** (`labs.html`). Clandestine drug labs each agency says it found each year.
+- **Arrests** (`arrests.html`). Five steps after a drug arrest (caught, handed to a prosecutor, case file, prison, judged), each counted by a different office; seven units, never added.
+- **Eradication, incineration, airstrips** (`eradication.html`, `incineration.html`, `airstrips.html`), under one tab.
+- **Findings** (`findings.html`). Five findings read across the sources, each number checked against the data files.
 
 ## Data
 
@@ -56,3 +55,5 @@ Labs: only the army's register, GI-TOC, UNODC and one Guardia Nacional answer re
 Precursors: two sources only, SEDENA's records (2011 to 2024, by municipality and month) and FGR rows in Alejandro's file (fentanyl chemicals, 2017 to 2023); neither release is identified. `data/precursors.csv` items are single chemicals (`chem:`) or drug groups (`grp:`, the sum of a group's chemicals in one unit); `data/precursor_chemicals.csv` lists each chemical with its drug, role and the totals held. Kilograms and litres are never added.
 
 Eradication, incineration and airstrips: `data/<page>.csv` and `data/<page>_sources.csv` have the same layout as the seizure files (the `drug` column holds the crop and method, the drug, or `all` for airstrips). The FGR census eradication figures repeat the all-agency national total and are shown as comparison only.
+
+`data/seizures_long_joins.csv`: how each long-trend line of the seizures page is built: one row per source tried, with its status (base, joined, agrees but adds no years, differs, too little overlap), the years it fills, the number of overlapping years and the median gap in percent.

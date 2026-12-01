@@ -3,619 +3,303 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mexico drug seizures</title>
-<meta name="description" content="How much of each drug Mexican agencies say they seized each year, from every government source we hold, compared side by side.">
+<title>What data exists</title>
+<meta name="description" content="The data we hold on Mexico's enforcement against drug supply, from precursor chemicals to arrests, by stage and agency.">
 <link rel="stylesheet" href="site.css">
 <script src="web.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script>
-// A small stand-in for the dashboard runtime: loads the two CSVs, keeps the
-// drawing functions, and redraws them when the data arrive or the width changes.
-window.dash = (function () {
-  const store = {}, specs = new Map();
-  function runOne(name) {
-    const spec = specs.get(name);
-    if (!spec) return;
-    document.querySelectorAll('[data-draw="' + name + '"]').forEach(el => {
-      try {
-        if (typeof spec === 'function') spec(el);
-        else {
-          if (!el.__made) el.__made = spec.mount ? spec.mount(el) : {};
-          if (spec.update) spec.update(el, el.__made);
-        }
-      } catch (err) { console.error('draw ' + name, err); }
-    });
-  }
-  const api = {
-    colors: ['var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)', 'var(--s5)', 'var(--s6)', 'var(--s7)', 'var(--s8)', 'var(--s9)', 'var(--s10)'],
-    data: id => store[id] || { status: 'loading', data: [] },
-    draw(name, spec) { if (spec) specs.set(name, spec); runOne(name); },
-    all() { specs.forEach((_, n) => runOne(n)); }
-  };
-  document.addEventListener('DOMContentLoaded', () => {
-    const load = (id, url) => d3.csv(url).then(
-      rows => { store[id] = { status: 'ok', data: rows }; },
-      err => { store[id] = { status: 'error', data: [] }; console.error(url, err); });
-    Promise.all([load('seizures', 'data/dash_seizures.csv?v=2026-11-16'), load('sources', 'data/dash_sources.csv?v=2026-11-16')]).then(api.all);
-    const chart = document.getElementById('chart');
-    let lastW = chart ? chart.clientWidth : 0, timer = null;
-    window.addEventListener('resize', () => {
-      clearTimeout(timer);
-      timer = setTimeout(() => { const w = chart.clientWidth; if (w !== lastW) { lastW = w; runOne('chart'); } }, 150);
-    });
-  });
-  return api;
-})();
-</script>
+<style>
+.pg-title { font-family: var(--font-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+.pg-intro { margin: 8px 0 0; max-width: 72ch; line-height: 1.55; color: var(--color-fg-muted); }
+.pg-intro b { color: var(--color-fg); font-weight: 600; }
+.lgd { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 13px; color: var(--color-fg-muted); margin: 22px 0 10px; }
+.lgd span.k { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 6px; border: 1px solid var(--color-border-line); }
+.mtx-scroll { overflow-x: auto; padding-bottom: 4px; }
+.mtx { display: grid; grid-template-columns: 128px repeat(6, minmax(104px, 1fr)); gap: 4px; min-width: 780px; font-size: 13px; }
+.mtx .h { color: var(--color-fg-muted); font-size: 12px; padding: 4px 2px 6px; text-align: center; display: flex; align-items: flex-end; justify-content: center; line-height: 1.25; }
+.mtx .r { color: var(--color-fg); font-weight: 600; padding: 6px 6px 6px 0; display: flex; align-items: center; position: sticky; left: 0; background: var(--color-bg); z-index: 1; }
+.cell { font: inherit; font-size: 12.5px; border-radius: 6px; padding: 6px 4px; text-align: center; cursor: pointer; border: 1px solid transparent; line-height: 1.3; min-height: 40px; display: flex; align-items: center; justify-content: center; }
+.cell:hover { border-color: var(--color-fg-muted); }
+.mtx .r a.rowlink { color: inherit; text-decoration: none; border-bottom: 1px solid var(--color-fg-muted); }
+.mtx .r a.rowlink:hover { border-bottom-color: var(--color-fg); }
+.cell.pending { background-image: repeating-linear-gradient(135deg, transparent 0 7px, color-mix(in srgb, var(--color-fg-muted) 14%, transparent) 7px 9px); }
+.pend { margin-left: 8px; font-size: 11px; font-weight: 400; color: var(--color-fg-muted); border: 1px dashed var(--color-fg-muted); border-radius: 999px; padding: 0 7px; }
+.cell:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 1px; }
+.cell[aria-pressed="true"] { outline: 2px solid var(--color-fg); outline-offset: 1px; }
+.fine { background: var(--lvl-fine-bg); color: var(--lvl-fine-fg); }
+.coarse { background: var(--lvl-coarse-bg); color: var(--lvl-coarse-fg); }
+.part { background: var(--lvl-part-bg); color: var(--lvl-part-fg); }
+.none { background: var(--color-panel); color: var(--color-fg-muted); }
+.panel { margin-top: 18px; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 12px; padding: 16px 20px; font-size: 14px; color: var(--color-fg-muted); scroll-margin-top: 16px; }
+.panel h2 { font-size: 17px; font-weight: 600; color: var(--color-fg); margin: 0 0 6px; }
+.panel .lead { margin: 0 0 8px; }
+.src { padding: 10px 0; border-top: 1px solid var(--color-border-line); }
+.src .n { color: var(--color-fg); font-weight: 600; }
+.bar { position: relative; height: 8px; background: var(--color-bg); border-radius: 4px; margin: 6px 0 2px; overflow: hidden; }
+.bar .amlo { position: absolute; top: 0; bottom: 0; background: var(--amlo-band); }
+.bar .cov { position: absolute; top: 0; bottom: 0; border-radius: 4px; background: var(--bar-fill); }
+.ax { display: flex; justify-content: space-between; font-size: 11px; color: var(--color-fg-muted); }
+.ax b { color: var(--color-fg); font-weight: 600; }
+.file { font-family: var(--font-mono); font-size: 11.5px; color: var(--color-fg-muted); margin-top: 3px; overflow-wrap: anywhere; }
+.toDash { display: inline-block; margin: 0 0 8px; font-weight: 600; }
+.src a.web { display: inline-block; margin-top: 3px; font-size: 13px; }
+.ext { margin-top: 36px; }
+.ext h2 { font-size: var(--cds-font-size-heading); font-weight: 600; margin: 0 0 4px; }
+.ext p { margin: 0 0 8px; color: var(--color-fg-muted); max-width: 72ch; }
+.ext ul { margin: 0; padding-left: 20px; max-width: 80ch; line-height: 1.55; }
+.ext li { margin-bottom: 6px; }
+</style>
 </head>
 <body>
 <div class="site-wrap">
 <nav class="site-nav" aria-label="Pages">
-  <a class="site-name" href="index.html">Mexico drug supply data</a>
-  <a class="tab" href="index.html" aria-current="page">Seizures</a>
-  <a class="tab" href="labs.html">Labs</a>
+  <a class="site-name" href="index.html">Mexico drug enforcement data</a>
+  <a class="tab" href="index.html" aria-current="page">What data exists</a>
+  <a class="tab" href="seizures.html">Seizures</a>
   <a class="tab" href="precursors.html">Precursors</a>
-  <a class="tab" href="eradication.html">Eradication</a>
-  <a class="tab" href="incineration.html">Incineration</a>
-  <a class="tab" href="airstrips.html">Airstrips</a>
+  <a class="tab" href="labs.html">Labs</a>
   <a class="tab" href="arrests.html">Arrests</a>
-  <a class="tab" href="matrix.html">What data exists</a>
+  <a class="tab" href="eradication.html">Eradication, incineration, airstrips</a>
+  <a class="tab" href="findings.html">Findings</a>
 </nav>
 <main>
-<style>
-.mx { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-sans); color: var(--color-fg); }
-.mx [hidden] { display: none !important; }
-.mx-title { font-family: var(--font-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
-.mx-intro { margin: var(--cds-gap-sm) 0 0; max-width: 70ch; line-height: 1.55; color: var(--color-fg-muted); }
-.mx-panel { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-md); }
-.mx-views { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); overflow: hidden; align-self: flex-start; max-width: 100%; flex-wrap: wrap; }
-.mx-views button { font: inherit; font-size: var(--cds-font-size-caption); padding: 7px 14px; background: var(--color-bg); color: var(--color-fg); border: 0; cursor: pointer; }
-.mx-views button + button { border-left: 1px solid var(--color-border-line); }
-.mx-views button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); }
-.mx-views button:focus-visible, .mx-chip:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
-.mx-viewhelp { margin: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); max-width: 70ch; }
-.mx-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: flex-end; }
-.mx-field { display: flex; flex-direction: column; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); min-width: 0; }
-.mx-field select { min-width: 9rem; max-width: 100%; }
-.mx-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-sm); }
-.mx-legend { display: flex; flex-wrap: wrap; gap: 6px; }
-.mx-chip { font: inherit; font-size: var(--cds-font-size-caption); display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px 4px 8px; border-radius: 999px; border: 1px solid var(--color-border-line); background: var(--color-bg); color: var(--color-fg); cursor: pointer; }
-.mx-chip[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
-.mx-swatch { display: inline-block; width: 18px; height: 0; border-top-width: 3px; border-top-style: solid; }
-.mx-chart { position: relative; min-height: 340px; }
-.mx-chart svg { display: block; overflow: visible; }
-.mx-chart .tick text, .mx-chart .mx-axlabel { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-sans); }
-.mx-chart .domain, .mx-chart .tick line { stroke: var(--cds-chart-axis); }
-.mx-chart .mx-grid line { stroke: var(--cds-chart-grid); }
-.mx-band { fill: var(--cds-chart-muted); opacity: .16; }
-.mx-bandlabel { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
-.mx-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); min-width: 13rem; max-width: 22rem; z-index: 2; }
-.mx-tip .mx-tiprow { display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: 8px; align-items: center; font-variant-numeric: tabular-nums; padding: 1px 0; }
-.mx-tip .mx-dot { width: 8px; height: 8px; border-radius: 50%; }
-.mx-tip .mx-tipname { color: var(--cds-text-secondary); }
-.mx-empty { color: var(--color-fg-muted); padding: var(--cds-pad-lg) 0; margin: 0; }
-.mx-caption { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-sm) 0 0; max-width: 70ch; line-height: 1.5; }
-.mx-flagnote { color: var(--color-warn); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-xs) 0 0; max-width: 70ch; }
-.mx-sel { margin: 0 0 var(--cds-gap-sm); font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); }
-.mx-tablewrap { overflow-x: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
-.mx-table { border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
-.mx-table th, .mx-table td { padding: 7px 10px; text-align: right; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
-.mx-table thead th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
-.mx-table thead th.mx-amloyr { background: color-mix(in srgb, var(--cds-chart-muted) 18%, transparent); color: var(--color-fg); }
-.mx-table th.mx-rowname, .mx-table td.mx-rowname { text-align: left; position: sticky; left: 0; background: var(--color-bg); min-width: 13rem; max-width: 17rem; white-space: normal; z-index: 1; }
-.mx-rowinner { display: flex; gap: 8px; align-items: center; }
-.mx-table tbody tr:hover td { background: var(--color-panel); }
-.mx-table td.mx-partial { color: var(--color-fg-muted); font-style: italic; }
-.mx-table td.mx-flagged { color: var(--color-warn); }
-.mx-table td.mx-none { color: var(--color-fg-muted); opacity: .5; }
-.mx-cov { display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
-.mx-covgroup h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
-.mx-covitem { border-top: 1px solid var(--color-border-line); }
-.mx-covitem summary { display: grid; grid-template-columns: 1.1rem minmax(0, 16rem) minmax(0, 1fr); gap: var(--cds-gap-sm); align-items: center; padding: 8px 0; cursor: pointer; list-style: none; }
-.mx-covitem summary::-webkit-details-marker { display: none; }
-.mx-caret { color: var(--color-fg-muted); font-size: 11px; transition: transform .15s; }
-.mx-covitem[open] .mx-caret { transform: rotate(90deg); }
-.mx-covname { font-size: var(--cds-font-size-caption); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; min-width: 0; }
-.mx-pill { font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--color-border-line); color: var(--color-fg-muted); white-space: nowrap; }
-.mx-pill.mx-main { border-color: var(--color-ok); color: var(--color-ok); }
-.mx-pill.mx-contrast { border-color: var(--color-warn); color: var(--color-warn); }
-.mx-covbar { position: relative; height: 10px; background: var(--color-panel); border-radius: 5px; overflow: hidden; }
-.mx-covbar .mx-covamlo { position: absolute; top: 0; bottom: 0; background: var(--cds-chart-muted); opacity: .25; }
-.mx-covbar .mx-covspan { position: absolute; top: 2px; bottom: 2px; border-radius: 3px; background: var(--color-fg-muted); }
-.mx-covdetail { font-size: var(--cds-font-size-caption); padding: 0 0 var(--cds-pad-md) 1.6rem; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px var(--cds-gap-md); margin: 0; }
-.mx-covdetail dt { color: var(--color-fg-muted); }
-.mx-covdetail dd { margin: 0; color: var(--color-fg); overflow-wrap: anywhere; }
-.mx-axisyears { display: flex; justify-content: space-between; font-size: 11px; color: var(--color-fg-muted); margin-left: calc(17.1rem + 2 * var(--cds-gap-sm)); }
-.mx-notes { border-top: 1px solid var(--color-border-line); padding-top: var(--cds-pad-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); max-width: 72ch; }
-.mx-notes summary { cursor: pointer; color: var(--color-fg); }
-.mx-notes p { margin: var(--cds-gap-sm) 0 0; line-height: 1.55; }
-@media (prefers-reduced-motion: reduce) { .mx-caret { transition: none; } }
-@media (max-width: 600px) {
-  .mx-covitem summary { grid-template-columns: 1.1rem minmax(0, 1fr); }
-  .mx-covitem summary .mx-covbar { grid-column: 2; }
-  .mx-axisyears { display: none; }
-  .mx-table th.mx-rowname, .mx-table td.mx-rowname { min-width: 9rem; }
-}
-</style>
-
-<div class="mx">
-  <header id="top">
-    <h1 class="mx-title">Mexico drug seizures by source</h1>
-    <p class="mx-intro">How much of each drug Mexican agencies say they seized each year, from every government source we hold. Compare agencies, or compare the different versions of one agency's own records, which do not always agree.</p>
+  <header>
+    <h1 class="pg-title">What data exists</h1>
+    <p class="pg-intro">The data we hold on how Mexico enforces against drug supply, from precursor chemicals to arrests, by agency. The color of each cell shows the most detailed source we hold for it. Click a row name marked ↗ to open its dashboard. Click a cell to see every source behind it, the years it covers, how detailed it is, its caveats and its website.</p>
+    <p class="pg-intro">Every row has its own dashboard, where the sources are harmonized and compared: <a href="seizures.html">seizures</a>, <a href="precursors.html">precursors</a>, <a href="labs.html">labs</a>, <a href="arrests.html">arrests</a>, and, under one tab, <a href="eradication.html">eradication</a>, <a href="incineration.html">incineration</a> and <a href="airstrips.html">airstrips</a>. The <a href="findings.html">Findings</a> tab reads across all of them.</p>
   </header>
 
-  <section id="controls" class="mx-panel" aria-label="What to show">
-    <div class="mx-views" role="group" aria-label="View">
-      <button type="button" id="view-agency" data-view="agency" aria-pressed="true">One line per agency</button>
-      <button type="button" id="view-versions" data-view="versions" aria-pressed="false">Versions of one agency's records</button>
-    </div>
-    <p class="mx-viewhelp" id="help-agency">Each line is an agency's main source: the longest yearly series of its own records.</p>
-    <p class="mx-viewhelp" id="help-versions" hidden>Each line is one version of the same agency's records: an answer to a transparency request, a later pull of the same system, a yearly public sheet, or a table in the president's yearly report. The solid line is the main source.</p>
-    <div class="mx-controls">
-      <label class="mx-field" id="field-register" hidden>Agency
-        <select class="dash-select" id="f-register" data-draw="register-select" data-source="sources" aria-label="Agency"></select>
-      </label>
-      <label class="mx-field">Drug
-        <select class="dash-select" id="f-drug" data-draw="drug-select" data-source="seizures" aria-label="Drug"></select>
-      </label>
-      <label class="mx-field">Unit
-        <select class="dash-select" id="f-unit" data-draw="unit-select" data-source="seizures" aria-label="Unit"></select>
-      </label>
-      <label class="mx-field">Place
-        <select class="dash-select" id="f-place" data-draw="place-select" data-source="seizures" aria-label="Place"></select>
-      </label>
-      <label class="mx-field">Scale
-        <select class="dash-select" id="f-scale" aria-label="Scale">
-          <option value="linear">Linear</option>
-          <option value="log">Logarithmic</option>
-        </select>
-      </label>
-    </div>
+  <div class="lgd" aria-label="Legend">
+    <span><span class="k fine"></span>Held, municipal or event level</span>
+    <span><span class="k coarse"></span>Held, state or national</span>
+    <span><span class="k part"></span>Partial: a short window, a proxy, or press only</span>
+    <span><span class="k none"></span>Nothing held</span>
+    <span>Row name ↗: opens the dashboard</span>
+    <span><span class="pend" style="margin-left:0">pending</span> No dashboard yet: click a cell for the sources we hold</span>
+  </div>
+
+  <div class="mtx-scroll">
+    <div class="mtx" id="mtx" role="group" aria-label="Data by stage of enforcement and agency"></div>
+  </div>
+  <section class="panel" id="panel" aria-live="polite"></section>
+
+  <section class="ext" aria-labelledby="ext-title">
+    <h2 id="ext-title">Ways to extend the seizures row</h2>
+    <p>Sources that exist but we do not hold yet, mostly for the years after 2022.</p>
+    <ul>
+      <li><b>SEDENA's full file behind the GI-TOC tables</b> (transparency folio 330026424002125), to June 2024, probably one row per seizure. GI-TOC published tables built from it; the file itself would come from the transparency platform or from GI-TOC.</li>
+      <li><b>Navy and Guardia Nacional seizures after 2022.</b> The answers we hold stop in 2022 and 2021. Nothing newer is published; it needs new transparency requests.</li>
+      <li><b>Gabinete de Seguridad daily bulletins</b>, from November 2024: one entry per operation, with what was seized and how many people were detained. Free text; it needs a scraper.</li>
+      <li><b>SEDENA and FGR fentanyl by state under López Obrador.</b> Reported in the press (N+, Vanguardia) without a published file; a transparency request should get it.</li>
+      <li><b>Informe de Seguridad deck, April 2023</b>: national fentanyl by month in kilograms, pills and ampoules. A public PDF on gob.mx, not yet downloaded.</li>
+      <li><b>Calderón's Informe annexes with state tables</b>, 2007 to 2012. Listed in the annex index but not found in the archives.</li>
+      <li><b>SEDENA's fentanyl pill sites</b> (transparency folio 330026424002985): 26 sites from April 2019 to October 2024, known only from press reports. The answer file itself would come from the transparency platform.</li>
+      <li><b>FGR CENAPI answer</b> (folio 0001700006421), 2000 to 2020 by state, all agencies pooled. We hold it, but it is a scanned PDF that needs text recognition.</li>
+    </ul>
+    <h2 style="margin-top:18px">Ways to extend the precursors row</h2>
+    <ul>
+      <li><b>The release behind SEDENA's precursor records</b>: a transparency request for the same table, with its folio, would confirm it and extend it past 2024.</li>
+      <li><b>Esfuerzo Nacional 2022 report</b>: has a table of precursor seizures, but only as an image; it needs text recognition.</li>
+      <li><b>Areas where precursor chemicals were stored</b>: SEDENA's 2025 to 2026 Informe de Labores counts 964 found by the army and the Guardia Nacional, September 2025 to August 2026; there is no table by chemical.</li>
+      <li><b>INCB precursor reports</b>: Mexico's seizures by chemical as reported to the International Narcotics Control Board; not held.</li>
+      <li><b>Quinto Elemento chart of drugs and chemicals found in labs</b>, 2018 to 2023: not downloaded.</li>
+    </ul>
   </section>
-
-  <section id="chart-sec" aria-labelledby="chart-title">
-    <h2 class="mx-h2" id="chart-title" data-draw="sel-text">Amount seized each year</h2>
-    <div class="mx-legend" id="legend" data-draw="legend" data-source="sources" aria-label="Lines shown; click to hide or show"></div>
-    <div class="mx-chart" id="chart" data-draw="chart" data-source="seizures sources"></div>
-    <p class="mx-caption">Shaded: López Obrador's term, December 2018 to September 2024. Hollow points: a year the source covers only in part. Click a name above to hide or show its line; point at the chart to read the values.</p>
-    <p class="mx-flagnote" id="flag-note" hidden></p>
-    <span data-draw="flag-toggle" hidden></span>
-  </section>
-
-  <section id="table-sec" aria-labelledby="table-title">
-    <h2 class="mx-h2" id="table-title">The same numbers, year by year</h2>
-    <p class="mx-sel" data-draw="sel-text"></p>
-    <div class="mx-tablewrap" id="table-wrap">
-      <table class="mx-table" id="values-table" data-draw="table" data-source="seizures"></table>
-    </div>
-    <p class="mx-caption">One row per line in the chart; it follows the choices above and the names you hide. It opens on the latest years: scroll sideways for earlier ones. Shaded years: López Obrador's term. Italics: a year the source covers only in part. A dot: nothing reported.</p>
-  </section>
-
-  <section id="coverage-sec" aria-labelledby="coverage-title">
-    <h2 class="mx-h2" id="coverage-title">What each source covers</h2>
-    <p class="mx-caption">Bars run from 1990 to 2026, with López Obrador's term shaded. Click a source to see how detailed it is, which drugs it has, and its caveats.</p>
-    <div class="mx-axisyears" aria-hidden="true"><span>1990</span><span>2000</span><span>2010</span><span>2020</span><span>2026</span></div>
-    <div class="mx-cov" id="coverage" data-draw="coverage" data-source="sources"></div>
-  </section>
-
-  <details class="mx-notes" id="notes">
-    <summary>How to read the sources</summary>
-    <p>Each agency keeps its own register of seizures: the army (SEDENA), the navy (SEMAR), the Federal Police and then the Guardia Nacional, the federal prosecutors (FGR), and state police and prosecutors. The same register reaches us in several versions: an answer to a transparency request, a later pull of the same system, a yearly public sheet, or a table in the annex of the president's yearly report. The versions can differ because the system is revised over time.</p>
-    <p>Main source: the version drawn in the one-line-per-agency view, the longest yearly series of that agency's own records. Comparison only: pooled totals of all federal agencies, or compiled files that mix several registers. These are never added to agency lines, since that would count the same seizure twice.</p>
-    <p>Kilograms, pills and ampoules are separate series and are never added. Tons, grams and milligrams were converted to kilograms. Cannabis plants are kept apart from marijuana.</p>
-    <p>Download the data: <a href="data/dash_seizures.csv">dash_seizures.csv</a> (one row per source, agency, place, year, drug and unit) and <a href="data/dash_sources.csv">dash_sources.csv</a> (one row per source, with its years, detail and notes).</p>
-    <p>Known gaps: the navy and Guardia Nacional answers stop in 2022 and 2021; after that the Guardia Nacional appears only in INEGI's police census. The INEGI prosecutor census has no table for 2020 and 2021. SEDENA's yearly public sheets count marijuana seized plus incinerated, so they run well above the register. The Informe annex and GI-TOC tables cover January to June of 2024 only.</p>
-    <p>Checks: a sample of values was recounted independently from the raw files and matched. INEGI's census tables (police and prosecutors) hold some values that cannot be right, such as one state's police seizing more than every other source reports for the whole country, or tonnes of LSD; these are kept in the table, marked, and left out of the chart. Census figures are lumpy by state, and some states seem to switch units between years (Quintana Roo from 2023), so read state police figures with care.</p>
-  </details>
-</div>
-
-<script>
-// Fixed labels and references known when the page was written (not data)
-window.MX_LABELS = {
-  drug: { marijuana: 'Marijuana', marijuana_seed: 'Marijuana seed', marijuana_plant: 'Marijuana plants', hashish: 'Hashish', poppy_seed: 'Poppy seed', poppy_plant: 'Poppy plants', opium_gum: 'Opium gum', heroin: 'Heroin', morphine: 'Morphine', cocaine: 'Cocaine', meth: 'Methamphetamine', fentanyl: 'Fentanyl', mda: 'MDA', mdma: 'MDMA', lsd: 'LSD', psychotropics: 'Psychotropics', other: 'Other' },
-  unit: { kg: 'kilograms', pills: 'pills', ampoules: 'ampoules', litres: 'litres' },
-  unitShort: { kg: 'kg', pills: 'pills', ampoules: 'ampoules', litres: 'litres' },
-  register: { army: 'SEDENA (army)', navy: 'SEMAR (navy)', federal_police_gn: 'Federal Police and Guardia Nacional', fgr: 'FGR (federal prosecutors)', state_police: 'State police', state_prosecutors: 'State prosecutors', totals: 'Totals and compiled files' },
-  registerOrder: ['army', 'navy', 'federal_police_gn', 'fgr', 'state_police', 'state_prosecutors', 'totals'],
-  agencyOrder: ['SEDENA', 'SEMAR', 'Federal Police', 'Guardia Nacional', 'FGR', 'State police', 'State prosecutors', 'All federal agencies', 'All agencies', "Alejandro's compiled file"],
-  // columns of Alejandro's compiled file, by the agency they belong to
-  compiledAgency: { SEDENA: ['army', 'SEDENA'], GN: ['federal_police_gn', 'Guardia Nacional'], FGR: ['fgr', 'FGR'] },
-  place: { '00': 'National', '01': 'Aguascalientes', '02': 'Baja California', '03': 'Baja California Sur', '04': 'Campeche', '05': 'Coahuila', '06': 'Colima', '07': 'Chiapas', '08': 'Chihuahua', '09': 'Mexico City', '10': 'Durango', '11': 'Guanajuato', '12': 'Guerrero', '13': 'Hidalgo', '14': 'Jalisco', '15': 'State of Mexico', '16': 'Michoacán', '17': 'Morelos', '18': 'Nayarit', '19': 'Nuevo León', '20': 'Oaxaca', '21': 'Puebla', '22': 'Querétaro', '23': 'Quintana Roo', '24': 'San Luis Potosí', '25': 'Sinaloa', '26': 'Sonora', '27': 'Tabasco', '28': 'Tamaulipas', '29': 'Tlaxcala', '30': 'Veracruz', '31': 'Yucatán', '32': 'Zacatecas', '99': 'State not identified' }
-};
-// López Obrador's term: December 2018 to September 2024
-window.MX_AMLO = { from: 2018.92, to: 2024.75, firstYear: 2019, lastYear: 2024 };
-// What the reader picked; changed only by the controls
-window.MX_STATE = window.MX_STATE || { view: 'agency', register: 'army', drug: 'fentanyl', unit: 'kg', place: '00', scale: 'linear', off: {} };
-// A link can open the page on a view, agency, drug, unit or place: ?view=versions&register=army
-(function () {
-  try {
-    const q = new URLSearchParams(window.location.search);
-    ['view', 'register', 'drug', 'unit', 'place'].forEach(k => { const v = q.get(k); if (v) window.MX_STATE[k] = v; });
-    if (!['agency', 'versions'].includes(window.MX_STATE.view)) window.MX_STATE.view = 'agency';
-  } catch (e) { /* no query string support: keep the defaults */ }
-})();
-</script>
-
-<script>
-// Parsing and the lines of the current selection, shared by every drawing
-window.MX = (function () {
-  let cacheRows = null, parsed = null, cacheSrc = null, srcMap = null;
-  function rows() {
-    const d = dash.data('seizures');
-    if (d.status !== 'ok') return null;
-    if (d.data !== cacheRows) {
-      cacheRows = d.data;
-      parsed = d.data.map(r => ({ source_id: r.source_id, agency: r.agency, place: String(r.place).padStart(2, '0'), year: +r.year, drug: r.drug, unit: r.unit, amount: +r.amount, partial: String(r.partial) === '1', flag: r.flag || '' }));
-    }
-    return parsed;
-  }
-  function sources() {
-    const d = dash.data('sources');
-    if (d.status !== 'ok') return null;
-    if (d.data !== cacheSrc) { cacheSrc = d.data; srcMap = new Map(d.data.map(s => [s.source_id, s])); }
-    return srcMap;
-  }
-  function status() {
-    const a = dash.data('seizures').status, b = dash.data('sources').status;
-    if (a === 'ok' && b === 'ok') return 'ok';
-    if (a === 'error' || b === 'error') return 'error';
-    return 'loading';
-  }
-  // Which register (and which agency name) a row belongs to
-  function placeOf(r, S) {
-    const s = S.get(r.source_id) || {};
-    const L = window.MX_LABELS;
-    if (r.source_id === 'alejandro_consolidated') {
-      const m = L.compiledAgency[r.agency] || ['totals', r.agency];
-      return { register: m[0], agency: m[1], name: "Alejandro's compiled file · " + m[1] + ' column', main: false, role: 'contrast' };
-    }
-    const reg = (s.register === 'pooled' || s.register === 'compiled') ? 'totals' : s.register;
-    let name = s.short || s.label || r.source_id;
-    const pfGN = r.source_id === 'pf_folio' && r.agency === 'GN';
-    if (pfGN) name = 'Federal Police · main register (its Guardia Nacional rows)';
-    return { register: reg, agency: s.agency_label || r.agency, name, main: String(s.main) === '1' && !pfGN, role: s.role || 'contrast' };
-  }
-  // Lines for the current view, drug, unit and place
-  function lines() {
-    const R = rows(), S = sources();
-    if (!R || !S) return null;
-    const st = window.MX_STATE, L = window.MX_LABELS;
-    const pick = R.filter(r => r.drug === st.drug && r.unit === st.unit && r.place === st.place);
-    const out = new Map();
-    pick.forEach(r => {
-      const p = placeOf(r, S);
-      if (st.view === 'agency' ? !p.main : p.register !== st.register) return;
-      const key = r.source_id + '|' + r.agency;
-      if (!out.has(key)) out.set(key, { key, source_id: r.source_id, agency: r.agency, name: st.view === 'agency' ? p.agency : p.name, fullName: p.name, agencyName: p.agency, main: p.main, role: p.role, points: [] });
-      out.get(key).points.push(r);
-    });
-    const list = [...out.values()];
-    list.forEach(l => l.points.sort((a, b) => a.year - b.year));
-    const ord = L.agencyOrder;
-    const rank = l => l.main ? 0 : l.role === 'contrast' ? 2 : 1;
-    list.sort((a, b) => (rank(a) - rank(b)) || (ord.indexOf(a.agencyName) - ord.indexOf(b.agencyName)) || a.name.localeCompare(b.name));
-    // Colors: by agency in the agency view, by position in the versions view
-    list.forEach((l, i) => {
-      const idx = st.view === 'agency' ? Math.max(0, ord.indexOf(l.agencyName)) : i;
-      l.color = dash.colors[idx % dash.colors.length];
-      l.dash = st.view === 'agency' || l.main ? null : (l.role === 'contrast' ? '2 4' : '6 4');
-    });
-    return list;
-  }
-  function shown() { const l = lines(); return l ? l.filter(x => !window.MX_STATE.off[x.key]) : null; }
-  function where(p) {
-    const e = encodeURIComponent;
-    return 'source_id=' + e(p.source_id) + '&agency=' + e(p.agency) + '&place=' + e(p.place) + '&year=' + p.year + '&drug=' + e(p.drug) + '&unit=' + e(p.unit);
-  }
-  const fmt = v => v === null || v === undefined || !isFinite(v) ? '' : (Math.abs(v) >= 100 ? d3.format(',.0f')(v) : Math.abs(v) >= 1 ? d3.format(',.1f')(v) : d3.format(',.2~f')(v));
-  return { rows, sources, status, lines, shown, where, fmt };
-})();
-
-window.mxRedraw = function () {
-  ['register-select', 'unit-select', 'place-select', 'legend', 'chart', 'table', 'flag-toggle', 'sel-text'].forEach(n => dash.draw(n));
-};
-
-// Show the agency selector and the right help text for the view the page opens on
-document.querySelectorAll('#field-register').forEach(el => { el.hidden = window.MX_STATE.view !== 'versions'; });
-document.querySelectorAll('#help-agency').forEach(el => { el.hidden = window.MX_STATE.view !== 'agency'; });
-document.querySelectorAll('#help-versions').forEach(el => { el.hidden = window.MX_STATE.view !== 'versions'; });
-// The view buttons, scale and years have fixed choices written in the HTML; scripts only listen
-document.querySelectorAll('[data-view]').forEach(btn => {
-  btn.setAttribute('aria-pressed', String(btn.getAttribute('data-view') === window.MX_STATE.view));
-  btn.addEventListener('click', () => {
-    const v = btn.getAttribute('data-view');
-    window.MX_STATE.view = v;
-    window.MX_STATE.off = {};
-    document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-    document.querySelectorAll('#field-register').forEach(el => { el.hidden = v !== 'versions'; });
-    document.querySelectorAll('#help-agency').forEach(el => { el.hidden = v !== 'agency'; });
-    document.querySelectorAll('#help-versions').forEach(el => { el.hidden = v !== 'versions'; });
-    window.mxRedraw();
-  });
-});
-document.querySelectorAll('#f-scale').forEach(el => {
-  el.value = window.MX_STATE.scale;
-  el.addEventListener('change', () => { window.MX_STATE.scale = el.value; dash.draw('chart'); });
-});
-</script>
-
-<script>
-// Controls whose choices come from the data
-dash.draw('register-select', sel => {
-  const S = window.MX.sources(), st = window.MX_STATE, L = window.MX_LABELS;
-  if (!S) { sel.replaceChildren(new Option('Loading', '')); return; }
-  sel.replaceChildren(...L.registerOrder.map(g => new Option(L.register[g], g)));
-  sel.value = st.register;
-  sel.onchange = () => { st.register = sel.value; st.off = {}; window.mxRedraw(); };
-});
-dash.draw('drug-select', sel => {
-  const R = window.MX.rows(), st = window.MX_STATE, L = window.MX_LABELS;
-  if (!R) { sel.replaceChildren(new Option('Loading', '')); return; }
-  const top = ['fentanyl', 'meth', 'cocaine', 'heroin', 'marijuana', 'opium_gum'];
-  const all = [...new Set(R.map(r => r.drug))];
-  const rest = all.filter(d => !top.includes(d)).sort((a, b) => (L.drug[a] || a).localeCompare(L.drug[b] || b));
-  sel.replaceChildren(...top.filter(d => all.includes(d)).concat(rest).map(d => new Option(L.drug[d] || d, d)));
-  if (!all.includes(st.drug)) st.drug = all[0];
-  sel.value = st.drug;
-  sel.onchange = () => { st.drug = sel.value; window.mxRedraw(); };
-});
-dash.draw('unit-select', sel => {
-  const R = window.MX.rows(), st = window.MX_STATE, L = window.MX_LABELS;
-  if (!R) { sel.replaceChildren(new Option('Loading', '')); return; }
-  const units = [...new Set(R.filter(r => r.drug === st.drug).map(r => r.unit))].sort();
-  if (!units.includes(st.unit)) st.unit = units.includes('kg') ? 'kg' : units[0];
-  sel.replaceChildren(...units.map(u => new Option(L.unit[u] || u, u)));
-  sel.value = st.unit;
-  sel.onchange = () => { st.unit = sel.value; window.mxRedraw(); };
-});
-dash.draw('place-select', sel => {
-  const R = window.MX.rows(), st = window.MX_STATE, L = window.MX_LABELS;
-  if (!R) { sel.replaceChildren(new Option('Loading', '')); return; }
-  const places = [...new Set(R.filter(r => r.drug === st.drug && r.unit === st.unit).map(r => r.place))].filter(p => p !== '00').sort((a, b) => (L.place[a] || a).localeCompare(L.place[b] || b));
-  places.unshift('00');
-  if (!places.includes(st.place)) st.place = '00';
-  sel.replaceChildren(...places.map(p => new Option(L.place[p] || p, p)));
-  sel.value = st.place;
-  sel.onchange = () => { st.place = sel.value; window.mxRedraw(); };
-});
-
-// Legend chips: click to hide or show a line
-dash.draw('legend', box => {
-  const ls = window.MX.lines(), st = window.MX_STATE;
-  if (!ls) { box.textContent = '—'; return; }
-  if (!ls.length) { box.replaceChildren(); return; }
-  box.replaceChildren(...ls.map(l => {
-    const b = document.createElement('button');
-    b.type = 'button'; b.className = 'mx-chip';
-    b.setAttribute('aria-pressed', String(!st.off[l.key]));
-    b.title = l.fullName;
-    const sw = document.createElement('span'); sw.className = 'mx-swatch';
-    sw.style.borderTopColor = l.color; sw.style.borderTopStyle = l.dash ? (l.role === 'contrast' ? 'dotted' : 'dashed') : 'solid';
-    const tx = document.createElement('span'); tx.textContent = l.name;
-    b.append(sw, tx);
-    b.onclick = () => { st.off[l.key] = !st.off[l.key]; ['legend', 'chart', 'table', 'flag-toggle'].forEach(n => dash.draw(n)); };
-    return b;
-  }));
-});
-
-// Explains the values left out of the chart, only when the selection has any
-dash.draw('flag-toggle', el => {
-  const ls = window.MX.shown() || [];
-  const items = [];
-  ls.forEach(l => l.points.forEach(p => { if (p.flag) items.push(l.name + ', ' + p.year + ': ' + p.flag + '.'); }));
-  document.querySelectorAll('#flag-note').forEach(n => {
-    n.hidden = !items.length;
-    n.textContent = items.length
-      ? 'Left out of the chart as likely errors at the source; the table still shows them, marked. ' + items.slice(0, 5).join(' ') + (items.length > 5 ? ' And ' + (items.length - 5) + ' more, marked in the table.' : '')
-      : '';
-  });
-});
-</script>
-
-<script>
-// Names the current selection, over the chart and over the table
-dash.draw('sel-text', el => {
-  const st = window.MX_STATE, L = window.MX_LABELS;
-  if (!window.MX.rows()) { el.textContent = 'Loading'; return; }
-  const where = st.place === '00' ? 'Mexico, national' : (L.place[st.place] || st.place);
-  const scope = st.view === 'agency' ? 'one line per agency' : 'versions of ' + L.register[st.register] + ' records';
-  el.textContent = (L.drug[st.drug] || st.drug) + ' seized each year, in ' + (L.unit[st.unit] || st.unit) + ' · ' + where + ' · ' + scope;
-});
-</script>
-
-<script>
-// The line chart
-dash.draw('chart', {
-  mount(el) {
-    const tip = document.createElement('div');
-    tip.className = 'mx-tip'; tip.hidden = true;
-    el.append(tip);
-    return { tip, first: true };
-  },
-  update(el, made) {
-    const st = window.MX_STATE, L = window.MX_LABELS;
-    el.querySelectorAll('svg, .mx-empty').forEach(n => n.remove());
-    made.tip.hidden = true;
-    const say = t => { const p = document.createElement('p'); p.className = 'mx-empty'; p.textContent = t; el.append(p); };
-    const status = window.MX.status();
-    if (status !== 'ok') { say(status === 'error' ? 'Failed to load' : 'Loading'); return; }
-    const ls = window.MX.shown().map(l => Object.assign({}, l, { points: l.points.filter(p => !p.flag) })).filter(l => l.points.length);
-    if (!ls.length) { say(window.MX.lines().length ? 'All lines are hidden. Click a name above to show it.' : 'No source reports this drug, unit and place in this view. Try another unit or place, or the other view.'); return; }
-    const W = Math.max(300, el.clientWidth || el.getBoundingClientRect().width || 700), H = 340;
-    const all = ls.flatMap(l => l.points);
-    const x0 = Math.min(d3.min(all, p => p.year), 2017), x1 = Math.max(d3.max(all, p => p.year), 2024);
-    const yMax = d3.max(all, p => p.amount), yMin = d3.min(all, p => p.amount);
-    const logOK = st.scale === 'log' && yMin > 0;
-    const y = (logOK ? d3.scaleLog().domain([yMin * 0.8, yMax * 1.25]) : d3.scaleLinear().domain([0, yMax * 1.08])).nice();
-    const tickFmt = d3.format('~s');
-    const svg = d3.select(el).append('svg').attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
-      .attr('role', 'img').attr('aria-label', `${L.drug[st.drug] || st.drug} seized per year, in ${L.unit[st.unit] || st.unit}, ${ls.length} lines`);
-    let ticks = y.ticks(logOK ? 5 : 6);
-    if (logOK && ticks.length > 8) ticks = ticks.filter(t => Math.abs(Math.log10(t) % 1) < 1e-9);
-    const probe = svg.append('g').attr('class', 'tick');
-    let wMax = 0;
-    ticks.forEach(t => { const tx = probe.append('text').text(tickFmt(t)); wMax = Math.max(wMax, tx.node().getComputedTextLength()); });
-    probe.remove();
-    const m = { top: 22, right: 16, bottom: 28, left: Math.ceil(wMax) + 14 };
-    const x = d3.scaleLinear().domain([x0 - 0.5, x1 + 0.5]).range([m.left, W - m.right]);
-    y.range([H - m.bottom, m.top]);
-    const A = window.MX_AMLO;
-    svg.append('rect').attr('class', 'mx-band').attr('x', x(A.from)).attr('width', x(A.to) - x(A.from)).attr('y', m.top).attr('height', H - m.top - m.bottom);
-    svg.append('text').attr('class', 'mx-bandlabel').attr('x', x(A.from) + 4).attr('y', m.top - 7).text('López Obrador');
-    svg.append('g').attr('class', 'mx-grid').attr('transform', `translate(${m.left},0)`)
-      .call(d3.axisLeft(y).tickValues(ticks).tickSize(-(W - m.left - m.right)).tickFormat('')).call(g => g.select('.domain').remove());
-    svg.append('g').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).tickValues(ticks).tickFormat(tickFmt)).call(g => g.select('.domain').remove());
-    const span = x1 - x0, step = W < 520 ? (span > 18 ? 10 : 4) : (span > 24 ? 5 : 2);
-    const xt = d3.range(Math.ceil(x0 / step) * step, x1 + 1, step);
-    svg.append('g').attr('transform', `translate(0,${H - m.bottom})`).call(d3.axisBottom(x).tickValues(xt).tickFormat(d3.format('d')));
-    const line = d3.line().x(p => x(p.year)).y(p => y(p.amount));
-    const g = svg.append('g');
-    ls.forEach(l => {
-      const segs = []; let cur = [];
-      l.points.forEach((p, i) => { if (i && p.year !== l.points[i - 1].year + 1) { segs.push(cur); cur = []; } cur.push(p); });
-      segs.push(cur);
-      segs.forEach(seg => { if (seg.length > 1) g.append('path').attr('d', line(seg)).attr('fill', 'none').style('stroke', l.color).attr('stroke-width', l.main || st.view === 'agency' ? 2.4 : 1.7).attr('stroke-dasharray', l.dash); });
-      g.selectAll(null).data(l.points).join('circle').attr('cx', p => x(p.year)).attr('cy', p => y(p.amount)).attr('r', 3.2)
-        .style('fill', p => p.partial ? 'var(--color-bg)' : l.color).style('stroke', l.color).attr('stroke-width', 1.5);
-    });
-    // Tooltip with every shown value for the nearest year
-    const tip = made.tip;
-    const byYear = d3.group(ls.flatMap(l => l.points.map(p => ({ l, p }))), d => d.p.year);
-    const guide = svg.append('line').style('stroke', 'var(--cds-chart-reference)').attr('y1', m.top).attr('y2', H - m.bottom).attr('visibility', 'hidden');
-    const show = evt => {
-      const [px] = d3.pointer(evt, svg.node());
-      const yr = Math.round(x.invert(px));
-      const list = byYear.get(yr);
-      if (!list) { tip.hidden = true; guide.attr('visibility', 'hidden'); return; }
-      guide.attr('x1', x(yr)).attr('x2', x(yr)).attr('visibility', 'visible');
-      const head = document.createElement('div'); head.style.fontWeight = 'var(--cds-font-weight-medium)'; head.style.marginBottom = '4px';
-      head.textContent = yr + ', ' + (L.unit[st.unit] || st.unit);
-      const items = list.slice().sort((a, b) => b.p.amount - a.p.amount).map(({ l, p }) => {
-        const r = document.createElement('div'); r.className = 'mx-tiprow';
-        const dot = document.createElement('span'); dot.className = 'mx-dot'; dot.style.background = l.color;
-        const n = document.createElement('span'); n.className = 'mx-tipname'; n.textContent = l.name + (p.partial ? ' (part of year)' : '');
-        const v = document.createElement('span'); v.textContent = window.MX.fmt(p.amount);
-        r.append(dot, n, v); return r;
-      });
-      tip.replaceChildren(head, ...items);
-      tip.hidden = false;
-      const box = el.getBoundingClientRect(), cx = evt.clientX - box.left, tw = tip.offsetWidth;
-      tip.style.left = Math.max(0, Math.min(box.width - tw, cx > box.width / 2 ? cx - tw - 14 : cx + 14)) + 'px';
-      tip.style.top = (m.top + 6) + 'px';
-    };
-    svg.append('rect').attr('x', m.left).attr('y', m.top).attr('width', W - m.left - m.right).attr('height', H - m.top - m.bottom)
-      .attr('fill', 'transparent').style('cursor', 'crosshair')
-      .on('pointermove', show).on('pointerdown', show)
-      .on('pointerleave', () => { tip.hidden = true; guide.attr('visibility', 'hidden'); });
-    el.append(tip);
-    if (made.first && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
-      made.first = false;
-      g.style('opacity', 0).transition().duration(350).style('opacity', 1);
-    }
-  }
-});
-</script>
-
-<script>
-// The table: one row per line, years across
-dash.draw('table', tbl => {
-  const st = window.MX_STATE, A = window.MX_AMLO;
-  tbl.replaceChildren();
-  if (window.MX.status() !== 'ok') return;
-  const ls = window.MX.shown();
-  if (!ls || !ls.length) return;
-  const allYears = ls.flatMap(l => l.points.map(p => p.year));
-  const y0 = d3.min(allYears), y1 = d3.max(allYears);
-  const years = d3.range(y0, y1 + 1);
-  const thead = tbl.createTHead(), hr = thead.insertRow();
-  const th0 = document.createElement('th'); th0.className = 'mx-rowname'; th0.textContent = 'Source'; hr.append(th0);
-  years.forEach(yr => { const th = document.createElement('th'); th.textContent = String(yr); if (yr >= A.firstYear && yr <= A.lastYear) th.className = 'mx-amloyr'; hr.append(th); });
-  const body = tbl.createTBody();
-  ls.forEach(l => {
-    const tr = body.insertRow();
-    const c0 = tr.insertCell(); c0.className = 'mx-rowname';
-    const inner = document.createElement('span'); inner.className = 'mx-rowinner';
-    const sw = document.createElement('span'); sw.className = 'mx-swatch'; sw.style.borderTopColor = l.color; sw.style.borderTopStyle = l.dash ? (l.role === 'contrast' ? 'dotted' : 'dashed') : 'solid';
-    const nm = document.createElement('span'); nm.textContent = l.name;
-    inner.append(sw, nm); c0.append(inner);
-    const by = new Map(l.points.map(p => [p.year, p]));
-    years.forEach(yr => {
-      const td = tr.insertCell(), p = by.get(yr);
-      if (!p) { td.textContent = '·'; td.className = 'mx-none'; return; }
-      td.textContent = window.MX.fmt(p.amount) + (p.flag ? ' (likely error)' : '');
-      td.setAttribute('data-source', 'seizures'); td.setAttribute('data-field', 'amount'); td.setAttribute('data-where', window.MX.where(p));
-      if (p.flag) { td.className = 'mx-flagged'; td.title = p.flag; }
-      else if (p.partial) td.className = 'mx-partial';
-    });
-  });
-  const wrap = tbl.closest('.mx-tablewrap');
-  if (wrap) requestAnimationFrame(() => { wrap.scrollLeft = wrap.scrollWidth; });
-});
-</script>
-
-<script>
-// Coverage: one row per source, grouped by agency
-dash.draw('coverage', box => {
-  const S = window.MX.sources(), L = window.MX_LABELS, A = window.MX_AMLO;
-  if (!S) { box.textContent = '—'; return; }
-  const pos = y => ((y - 1990) / (2027 - 1990)) * 100;
-  const regOf = s => (s.register === 'pooled' || s.register === 'compiled') ? 'totals' : s.register;
-  const groups = d3.group([...S.values()], regOf);
-  const out = [];
-  L.registerOrder.forEach(reg => {
-    const list = groups.get(reg); if (!list) return;
-    list.sort((a, b) => (+b.main) - (+a.main) || (+a.first_year) - (+b.first_year));
-    const sec = document.createElement('div'); sec.className = 'mx-covgroup';
-    const h = document.createElement('h3'); h.textContent = L.register[reg]; sec.append(h);
-    list.forEach(s => {
-      const det = document.createElement('details'); det.className = 'mx-covitem';
-      const sum = document.createElement('summary');
-      const caret = document.createElement('span'); caret.className = 'mx-caret'; caret.textContent = '▶'; caret.setAttribute('aria-hidden', 'true');
-      const name = document.createElement('span'); name.className = 'mx-covname';
-      const nm = document.createElement('span'); nm.textContent = s.short;
-      const pill = document.createElement('span');
-      const isMain = String(s.main) === '1';
-      pill.className = 'mx-pill' + (isMain ? ' mx-main' : s.role === 'contrast' ? ' mx-contrast' : '');
-      pill.textContent = isMain ? 'Main source' : s.role === 'contrast' ? 'Comparison only' : 'Other version';
-      name.append(nm, pill);
-      const bar = document.createElement('div'); bar.className = 'mx-covbar';
-      bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', s.short + ': ' + s.first_year + ' to ' + s.last_year);
-      const am = document.createElement('span'); am.className = 'mx-covamlo'; am.style.left = pos(A.from) + '%'; am.style.width = (pos(A.to) - pos(A.from)) + '%';
-      const sp = document.createElement('span'); sp.className = 'mx-covspan'; sp.style.left = pos(+s.first_year) + '%'; sp.style.width = Math.max(1, pos(+s.last_year + 1) - pos(+s.first_year)) + '%';
-      bar.append(am, sp);
-      sum.append(caret, name, bar);
-      const dl = document.createElement('dl'); dl.className = 'mx-covdetail';
-      const add = (k, v, field) => {
-        const dt = document.createElement('dt'); dt.textContent = k;
-        const dd = document.createElement('dd'); dd.textContent = v;
-        if (field) { dd.setAttribute('data-source', 'sources'); dd.setAttribute('data-field', field); dd.setAttribute('data-where', 'source_id=' + encodeURIComponent(s.source_id)); }
-        dl.append(dt, dd);
-      };
-      add('Full name', s.label, 'label');
-      add('Years', s.first_year + ' to ' + s.last_year);
-      add('Most detailed level', s.finest, 'finest');
-      add('Counts seizure events', String(s.counts_events) === '1' ? 'Yes' : 'No');
-      add('Drugs', String(s.drugs).split(', ').map(d => L.drug[d] || d).join(', '));
-      add('Notes', s.note, 'note');
-      const web = window.mxWebOf && window.mxWebOf([s.label, s.short, s.where_held].join(' '));
-      if (web) {
-        const dt = document.createElement('dt'); dt.textContent = 'Website';
-        const dd = document.createElement('dd'); const a = document.createElement('a');
-        a.href = web[1]; a.target = '_blank'; a.rel = 'noopener'; a.textContent = web[2] + ' ↗';
-        dd.append(a); dl.append(dt, dd);
-      }
-      add('Where we hold it', s.where_held, 'where_held');
-      det.append(sum, dl);
-      sec.append(det);
-    });
-    out.push(sec);
-  });
-  box.replaceChildren(...out);
-});
-</script>
-
 </main>
-<footer class="site-foot">Working draft, November 2026. Data: <a href="data/dash_seizures.csv">seizures by source</a> and <a href="data/dash_sources.csv">source list</a>. See also <a href="matrix.html">what data exists</a> for every stage of enforcement, from precursors to arrests.</footer>
+<footer class="site-foot">Working draft, November 2026. López Obrador's term, December 2018 to September 2024, is shaded in the year bars. See also the <a href="seizures.html">seizures dashboard</a>.</footer>
 </div>
+
+<script>
+// Columns (agencies) and rows (stages of enforcement)
+const C = ['SEDENA (army)', 'SEMAR (navy)', 'Federal Police and Guardia Nacional', 'FGR (federal prosecutors)', 'State level', 'All agencies pooled'];
+const R = ['Precursors', 'Eradication', 'Labs', 'Drugs seized', 'Incineration', 'Airstrips', 'Arrests'];
+const SEIZED_ROW = 3;
+// One source: name, first and last year, finest level, what it measures, our copy, note
+const S = (n, y0, y1, g, d, f, note) => ({ n, y0, y1, g, d, f, note });
+const N = t => ({ s: 'none', l: 'None', src: [], t: t || '' });
+const D = {
+'0,0': { s: 'fine', l: 'Municipal, monthly', src: [S('SEDENA precursor records', 2011, 2024, 'Municipality, month', '67 chemical names, kilograms or litres; mostly methamphetamine chemicals and solvents', 'code/2026/peter/data/precursores_sedena_detalle.csv', "2,233 records. Came with Alejandro's data; the release behind it is not identified. Few records in 2019 and 2020.")] },
+'0,1': N(), '0,2': N(),
+'0,3': { s: 'part', l: '24 rows', src: [S("Alejandro's precursor file, FGR rows", 2017, 2023, 'State, year', 'Fentanyl precursors: ANPP, norfentanyl, 4-anilino piperidines', 'code/2026/peter/data/precursores.csv', '24 rows; source not found.')] },
+'0,4': N(), '0,5': N('Not held: the INCB precursors report (national, by chemical and year).'),
+
+'1,0': { s: 'fine', l: 'Municipal, monthly', src: [
+  S('SEDENA answer to folio 330026423000179', 1990, 2022, 'Municipality, month', 'Hectares of marijuana and poppy, aerial spraying against manual', 'bases/peter_mexico_drugs/raw/mucd_acciones_antidrogas/.../330026423000179_SEDENA (sheets HAS. MARIGUANA, HAS. AMAPOLA)', '47,358 and 24,397 rows.'),
+  S('GI-TOC tables (same register)', 1990, 2024, 'State, year', 'Hectares and plots, spraying against manual', 'bases/peter_mexico_drugs/raw/gitoc_viz/extracted_from_html', '2024 is January to June.'),
+  S('Informe de Gobierno annex, SEDENA table', 2005, 2024, 'National, year', 'Hectares of marijuana and poppy', 'bases/peter_mexico_drugs/raw/informes_gobierno (6th Informe, page 692)', ''),
+  S('SEDENA yearly public sheets', 2014, 2026, 'National, year', 'Plots and hectares, marijuana and poppy', 'bases/peter_mexico_drugs/raw/sedena_operaciones_narcotrafico', '2026 to September.')] },
+'1,1': { s: 'fine', l: 'Municipal, monthly', src: [
+  S('SEMAR answer to folio 330026623000117', 2006, 2022, 'Municipality, month', 'Plots, plants and square metres of poppy and marijuana; method', '.../330026623000117_SEMAR/ANEXO 1.xlsx (sheet PLANTÍOS)', '366 rows.'),
+  S('Informe de Gobierno annex, SEMAR table', 2005, 2024, 'National, year', 'Hectares', 'informes_gobierno (6th Informe, page 692)', 'No navy eradication in 2017, 2018 and 2020 to 2022.')] },
+'1,2': { s: 'fine', l: 'Municipal, monthly', src: [
+  S('Federal Police answer to folio 0413100015520', 2006, 2020, 'Municipality, month', 'Plots of poppy and marijuana; no hectares', '.../0413100015520_PF/0413100015520_PF_anexo.xlsx (sheet Plantíos)', 'December 2006 to January 2020.'),
+  S('Guardia Nacional answer, folio 332259822000079, Anexo I', 2019, 2021, 'Municipality, month', 'Plots of marijuana and poppy', '.../332259822000079_GN/Anexo I', 'July 2019 to December 2021: 26 marijuana and 4 poppy plots.'),
+  S('Guardia Nacional answer, Anexo II', 2020, 2021, 'State, month', 'Plots and hectares', '.../332259822000079_GN/Anexo II', 'Small hand-made tables.')] },
+'1,3': { s: 'coarse', l: 'State, yearly', src: [
+  S('INEGI federal prosecutor census (CNPJF)', 2016, 2024, 'State, year; national only in some years', 'Plots and hectares, marijuana and poppy', 'bases/peter_mexico_drugs/raw/inegi_cnpjf', 'Not the FGR' + "'" + 's own work: it repeats the national total of all federal agencies (Esfuerzo Nacional). Shown as comparison only.'),
+  S('FGR CENAPI answer, folio 0001700006421', 2000, 2020, 'State, year', 'Hectares; all agencies pooled', '.../0001700006421_FGR/Anexo 6421.pdf', 'Scanned; needs text recognition.')] },
+'1,4': N(),
+'1,5': { s: 'coarse', l: 'National, yearly', src: [S('Informe de Gobierno annex, Esfuerzo Nacional', 2005, 2024, 'National, year', 'Hectares of marijuana and poppy', 'informes_gobierno (6th Informe, page 691)', '2024 is January to June.')] },
+
+'2,0': { s: 'fine', l: 'Municipal, by drug', src: [
+  S('SEDENA answer to folio 330026423000179', 1990, 2022, 'Municipality, month', 'Drug produced: 2,681 meth, 23 heroin, 2 cocaine; the field has no fentanyl category', '.../330026423000179_SEDENA (sheet LABORATORIOS)', '2,706 labs.'),
+  S('GI-TOC tables (same register)', 1990, 2024, 'Municipality, year', 'Drug produced; 3,752 labs, none fentanyl', 'gitoc_viz/extracted_from_html', 'National counts identical to the folio in every year and drug from 1990 to 2022; runs to June 2024. The main SEDENA line in the labs dashboard.'),
+  S('Quinto Elemento lab map', 2018, 2023, 'Municipality, exact day', 'No drug', 'bases/peter_mexico_drugs/raw/quintoelab_labs_flourish', '2,133 labs. Identical to the register in 2018 to 2022.'),
+  S('SEDENA yearly public sheets', 2014, 2026, 'National, year', 'Count only', 'sedena_operaciones_narcotrafico', 'To September 2026. A separate sheet for October 2024 to December 2025 pools labs with "concentration areas".'),
+  S('SEDENA fentanyl pill sites, folio 330026424002985', 2019, 2024, 'Municipality', 'Fentanyl pill manufacturing sites: 26, April 2019 to October 2024 (22 in Culiacán, 3 in Tijuana, 1 in Guadalupe y Calvo)', 'not held: known from press reports (Grupo Animal, El Financiero)', 'Counted apart from the lab register, which has no fentanyl category. The file itself was not obtained. Its own line in the labs dashboard.')] },
+'2,1': { s: 'part', l: 'Press only', src: [S('SEMAR press release', 2025, 2025, 'One operation', 'Meth lab in Zacatecas', 'bases/peter_mexico_drugs/raw/semar_zacatecas', 'One release held.')] },
+'2,2': { s: 'fine', l: 'Municipal, monthly', src: [
+  S('Federal Police answer to folio 0413100015520', 2007, 2018, 'Municipality, month', 'No drug', '.../0413100015520_PF (sheet Laboratorios)', '438 labs; none after December 2018.'),
+  S('Guardia Nacional answer, Anexo I', 2019, 2021, 'Municipality, month', 'No drug', '.../332259822000079_GN/Anexo I', '2 labs, July 2019 to December 2021.'),
+  S('Guardia Nacional answer, Anexo II', 2020, 2021, 'State, month', 'Drug produced', '.../332259822000079_GN/Anexo II', '6 labs.'),
+  S('INEGI federal police census, Guardia Nacional', 2024, 2025, 'National, year', 'No drug', 'bases/detenciones_mx/raw/cnspf_2025 and cnspf_2026 (table 21)', '5 labs in 2024 and 29 in 2025; asked only from the 2025 edition.')] },
+'2,3': { s: 'coarse', l: 'State, yearly', src: [
+  S('INEGI federal prosecutor census (CNPJF)', 2015, 2024, 'State, year (national only for 2015 and 2016)', 'No drug', 'inegi_cnpjf', 'Printed national totals equal the sum of states in 2017 and 2018.'),
+  S('FGR CENAPI answer, folio 0001700006421', 2000, 2020, 'State, year', 'No drug; all agencies pooled', 'Anexo 6421.pdf', 'Scanned.')] },
+'2,4': { s: 'part', l: '2024 and 2025', src: [S('INEGI state police census (CNSPE)', 2024, 2025, 'State, year', 'No drug', 'bases/detenciones_mx/raw/cnspe_2025 and cnspe_2026 (table 21)', '8 labs in 2024 and 21 in 2025; most states report none.')] },
+'2,5': { s: 'coarse', l: 'National', src: [S('UNODC annual questionnaire, annex 9.1', 2020, 2024, 'National, year', 'By end product', 'bases/peter_mexico_drugs/raw/unodc_wdr2026', "Equal to the FGR census in 2020 to 2022, so they look like the federal prosecutors' labs.")] },
+
+'3,0': { s: 'fine', l: 'Municipal, monthly', src: [
+  S('SEDENA answer to folio 330026423000179 (main register)', 1990, 2022, 'Municipality, month', 'Marijuana, seeds, cocaine, opium gum, heroin, meth, fentanyl, in kilograms, pills and ampoules', 'bases/peter_mexico_drugs/raw/mucd_acciones_antidrogas/.../330026423000179_SEDENA (sheet DROGA ASEGURADA)', 'The most detailed SEDENA register. The main SEDENA source in the dashboard.'),
+  S("Alejandro's extract of the same register", 2000, 2025, 'Municipality, year', '8 drugs', 'code/2026/peter/data/drogas_sedena_detalle.csv', 'Same register pulled later; runs to early 2025 (2025 partial). Folio unknown.'),
+  S('GI-TOC tables, SEDENA folio 330026424002125', 1990, 2024, 'National, year, with seizure events; municipality by decade', 'By drug and form', 'bases/peter_mexico_drugs/raw/gitoc_viz', 'To June 2024. The only army source that counts seizure events.'),
+  S('InSight Crime, SEDENA fentanyl request (folio 330026422001780)', 2013, 2022, 'Municipality, year', 'Fentanyl only', 'bases/peter_mexico_drugs/raw/insightcrime_fentanyl_2022', 'To June 2022.'),
+  S('SEDENA yearly public sheets', 2014, 2026, 'National, year', 'By drug; no fentanyl line', 'bases/peter_mexico_drugs/raw/sedena_operaciones_narcotrafico', 'To September 2026. Marijuana counts seized plus incinerated, so it runs well above the register.'),
+  S('Informe de Gobierno annex, SEDENA table', 1995, 2024, 'National, year', 'Marijuana and cocaine', 'bases/peter_mexico_drugs/raw/informes_gobierno', '2024 is January to June.')] },
+'3,1': { s: 'fine', l: 'Event, daily', src: [
+  S('SEMAR answer to folio 330026623000117 (main register)', 2006, 2022, 'One row per seizure event, by day and municipality', 'Marijuana, seed, cocaine, meth (kilograms and litres), heroin; no fentanyl column', '.../330026623000117_SEMAR/ANEXO 1.xlsx (sheet DROGA)', '2,098 events, December 2006 to December 2022.'),
+  S('Informe de Gobierno annex, SEMAR table', 1995, 2024, 'National, year', 'Marijuana and cocaine', 'bases/peter_mexico_drugs/raw/informes_gobierno', ''),
+  S('InSight Crime, SEMAR fentanyl', 2019, 2022, 'Event', 'Fentanyl, about 10 events', 'insightcrime_fentanyl_2022/SEMAR-Fentanilo.pdf', 'PDF; not in the dashboard.')] },
+'3,2': { s: 'fine', l: 'Municipal, monthly', src: [
+  S('Federal Police answer to folio 0413100015520', 2006, 2020, 'Municipality, month', 'Cocaine, crystal, heroin, ICE, marijuana, meth, other; no fentanyl column', '.../0413100015520_PF (sheet Droga)', 'Federal Police December 2006 to June 2019, then Guardia Nacional rows to January 2020.'),
+  S('Guardia Nacional answer, folio 332259822000079, Anexo I', 2019, 2021, 'Municipality, month', 'Including fentanyl', '.../332259822000079_GN/Anexo I', 'Specialized units, July 2019 to December 2021.'),
+  S('Guardia Nacional answer, Anexo II', 2020, 2021, 'National, month', 'Including fentanyl', '.../332259822000079_GN/Anexo II', 'State coordinations. Adds to Anexo I; July to December 2019 are blank.'),
+  S('InSight Crime, Guardia Nacional fentanyl', 2020, 2022, 'National, month', 'Fentanyl only', 'bases/peter_mexico_drugs/raw/insightcrime_fentanyl_2022', 'Same series as Anexo II.'),
+  S('INEGI federal police census (CNSPF)', 2019, 2025, 'Municipality, year (to 2023)', 'Many drugs, fentanyl included, in kilograms and pills', 'bases/detenciones_mx/raw/cnspf_2020 to cnspf_2026', 'What the Guardia Nacional seized itself. The only Guardia Nacional source after 2021. Data year is the census edition minus one.')] },
+'3,3': { s: 'coarse', l: 'State, yearly', src: [
+  S('INEGI federal prosecutor census (CNPJF)', 2016, 2024, 'State, year; municipality from 2022', 'Kilograms and pills, fentanyl included', 'bases/peter_mexico_drugs/raw/inegi_cnpjf', 'No table for 2020 and 2021. The wording of what counts changes across editions.'),
+  S('InSight Crime, FGR fentanyl request', 2015, 2022, 'State, year', 'Fentanyl only', 'bases/peter_mexico_drugs/raw/insightcrime_fentanyl_2022', 'To May 2022. 2020 has a likely unit error (Mexico City 66,807 kg).'),
+  S('FGR CENAPI answer, folio 0001700006421', 2000, 2020, 'State, year', 'Cocaine, marijuana, meth, heroin; all agencies pooled', '.../0001700006421_FGR/Anexo 6421.pdf', 'Scanned PDF, needs text recognition; not in the dashboard.')] },
+'3,4': { s: 'fine', l: 'Municipal, yearly', src: [
+  S('INEGI state police census (CNSPE)', 2020, 2025, 'Municipality, year (to 2023)', 'Many drugs, fentanyl included', 'bases/detenciones_mx/raw/cnspe_2021 to cnspe_2026', 'Some states do not answer. Large outliers as printed.'),
+  S('INEGI state prosecutor census (CNPJE)', 2024, 2025, 'State, year; municipality for 2024', 'By drug and unit', 'bases/peter_mexico_drugs/raw/inegi_cnpje', 'Two years only.')] },
+'3,5': { s: 'coarse', l: 'National; state', src: [
+  S('Informe de Gobierno annex, Esfuerzo Nacional', 2000, 2024, 'National, year', 'Marijuana, cocaine, heroin, opium gum, psychotropics', 'bases/peter_mexico_drugs/raw/informes_gobierno', 'All federal agencies pooled. Never add it to agency series.'),
+  S('UNODC annual questionnaire', 2015, 2024, 'National, year', 'By drug', 'bases/peter_mexico_drugs/raw/unodc_wdr2026', "Mexico's answers to the UNODC questionnaire."),
+  S("Alejandro's compiled file", 2000, 2025, 'State, year', 'Five drugs, with SEDENA, FGR and Guardia Nacional columns', 'code/2026/peter/data/base_consolidada_VF.csv', 'A check only: duplicated rows, unknown FGR source after 2020.')] },
+
+'4,0': { s: 'fine', l: 'Municipal, monthly', src: [
+  S('SEDENA answer to folio 330026423000179', 1990, 2022, 'Municipality, month', 'Kilograms incinerated', '.../330026423000179_SEDENA (sheet DROGA INCINERADA)', '18,479 rows.'),
+  S('GI-TOC tables', 1990, 2024, 'National, year', 'By drug', 'gitoc_viz/extracted_from_html', '')] },
+'4,1': N(), '4,2': N(), '4,3': N(), '4,4': N(), '4,5': N(),
+
+'5,0': { s: 'coarse', l: 'National, yearly', src: [
+  S('Informe de Gobierno annex, SEDENA table', 2005, 2024, 'National, year', 'Count', 'informes_gobierno (page 692)', ''),
+  S('SEDENA yearly public sheets', 2014, 2026, 'National, year', 'Count (17 in 2025)', 'sedena_operaciones_narcotrafico', '')] },
+'5,1': { s: 'coarse', l: 'National, yearly', src: [S('Informe de Gobierno annex, SEMAR table', 2005, 2024, 'National, year', 'Count', 'informes_gobierno (page 692)', '')] },
+'5,2': N(),
+'5,3': { s: 'coarse', l: 'State, yearly', src: [S('INEGI federal prosecutor census (CNPJF)', 2015, 2024, 'State, year', 'Count', 'bases/peter_mexico_drugs/raw/inegi_cnpjf', 'States add up to the national totals printed in the 2017 to 2019 editions.')] },
+'5,4': N(), '5,5': N(),
+
+
+'6,0': { s: 'coarse', l: 'National, yearly', src: [
+  S('Informe de Gobierno annex, SEDENA table', 1995, 2024, 'National, year', 'People detained: drug crimes and the firearms law', 'bases/peter_mexico_drugs/raw/informes_gobierno (6th Informe, page 692)', '2024 is January to June.'),
+  S('SEDENA yearly public sheets', 2014, 2026, 'National, year', 'People detained in operations against drug trafficking; no crime or place', 'bases/peter_mexico_drugs/raw/sedena_operaciones_narcotrafico', 'To September 2026. Higher than the Informe from 2019.')] },
+'6,1': { s: 'coarse', l: 'National, yearly', src: [S('Informe de Gobierno annex, SEMAR table', 1995, 2024, 'National, year', 'People detained', 'bases/peter_mexico_drugs/raw/informes_gobierno (6th Informe, page 692)', 'The definition printed with the table was not checked.')] },
+'6,2': { s: 'coarse', l: 'National, yearly', src: [S('INEGI federal police census (CNSPF)', 2019, 2025, 'National, year; municipal tables 2021 to 2024 (not used)', 'Drug crimes of people the Guardia Nacional handed to a prosecutor: narcomenudeo and federal drug crimes by type; no substance', 'bases/detenciones_mx/raw', 'Counts crimes, not people. 2019 and 2020 only federal drug crimes as one group.')] },
+'6,3': { s: 'coarse', l: 'State; windows', src: [
+  S('INEGI federal prosecutor census (CNPJF), people detained', 2016, 2024, 'State, year; by nationality and sex', 'Drug and related crimes; no type, no substance', 'bases/peter_mexico_drugs/raw/inegi_cnpjf', 'Not the FGR' + "'" + 's own count: it matches the Esfuerzo Nacional total of all federal agencies (12,687 against 12,685 in 2020).'),
+  S('INEGI federal prosecutor census (CNPJF), crimes in case files', 2019, 2024, 'National, year', 'Narcomenudeo and federal drug crimes in FGR case files, by type of crime; no substance', 'bases/peter_mexico_drugs/raw/inegi_cnpjf', 'Accusatory system only. Counts crimes, not people.'),
+  S('PGR detainees by arresting authority (window)', 2015, 2016, 'State, month; sex and age', 'All federal crimes, drug subtypes; names the arresting authority', 'bases/peter_mexico_drugs/raw/pgr_detenidos_opendata', 'October 2015 to October 2016: 13,864 people, about 4,300 for drug crimes. Not charted.'),
+  S('FGR case files opened with a detainee (window)', 2017, 2019, 'FGR office, month', 'Case files, not people, by crime (drug subtypes)', 'bases/peter_mexico_drugs/raw/fgr_opendata_archived', 'December 2017 missing. Not charted.'),
+  S('FGR seizure events with detainees (window)', 2019, 2019, 'Event, month', 'Substance, grams, men and women detained', 'bases/peter_mexico_drugs/raw/fgr_opendata_archived/NARCOTICOSEIDF.csv', 'January to August 2019, 66 events. Not charted.')] },
+'6,4': { s: 'fine', l: 'Municipal, yearly', src: [
+  S('INEGI state police census (CNSPE)', 2017, 2025, 'State, year; municipal tables 2020 to 2024 (not used)', 'Drug crimes of people state police handed to a prosecutor: narcomenudeo and federal drug crimes by type; no substance', 'bases/detenciones_mx/raw', 'Counts crimes, not people. Interventions up to 2019, handovers from 2020.'),
+  S('INEGI state prosecutor census (CNPJE), narcomenudeo', 2019, 2024, 'State, year', 'People charged and crimes, by type and (from 2020) by substance; no fentanyl category', 'code/2026/peter/data/inegi', 'People charged, detained or not.')] },
+'6,5': { s: 'coarse', l: 'National, yearly', src: [S('Informe de Gobierno annex, Esfuerzo Nacional', 2000, 2024, 'National, year', 'People handed over by all federal authorities for drug crimes and related crimes', 'bases/peter_mexico_drugs/raw/informes_gobierno (6th Informe, page 691)', 'All federal agencies pooled. 2024 is January to June.'),
+  S('INEGI prison censuses (state CNSIPEE, federal CNSIPEF)', 2019, 2024, 'State prisons by state; federal prisons national', 'Drug crimes of people held at year end, by legal status: mandatory or justified pretrial detention (state prisons, from 2022) or sentenced', 'bases/detenciones_mx/raw', 'People in prison, downstream of every agency; counted by crime.')] }
+};
+
+const Y0 = 1990, Y1 = 2026;
+const pct = y => ((y - Y0) / (Y1 - Y0 + 1)) * 100;
+const AMLO = { from: 2018.92, to: 2024.75 };
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
+
+
+// Website of a source, from the shared list in web.js
+const webOf = s => window.mxWebOf(s.n + ' ' + s.f);
+// Dashboards for the rows already harmonized, and the agency each column opens on
+const DASHES = { 0: ['precursors.html', 'precursors dashboard', ['army', null, null, 'fgr', null, null]],
+                 6: ['arrests.html', 'arrests dashboard', ['army', 'navy', 'federal_police_gn', 'totals', 'state_police', 'totals']],
+                 1: ['eradication.html', 'eradication dashboard', ['army', 'navy', 'federal_police_gn', 'totals', null, 'totals']],
+                 4: ['incineration.html', 'incineration dashboard', ['army', null, null, null, null, null]],
+                 5: ['airstrips.html', 'airstrips dashboard', ['army', 'navy', null, 'fgr', null, null]],
+                 3: ['seizures.html', 'seizures dashboard', ['army', 'navy', 'federal_police_gn', 'fgr', 'state_police', 'totals']],
+                 2: ['labs.html', 'labs dashboard', ['army', null, 'federal_police_gn', 'fgr', 'state_police', 'totals']] };
+
+// The grid. A row name with a dashboard links to it; a pending row is marked.
+// Every cell opens the panel below with the sources behind it.
+const mtx = document.getElementById('mtx'), panel = document.getElementById('panel');
+mtx.append(el('div'));
+C.forEach(c => mtx.append(el('div', 'h', c)));
+// Rows in the order of the site's tabs; the numbers keep the data keys unchanged
+const ORDER = [3, 0, 2, 6, 1, 4, 5];
+ORDER.forEach(i => {
+  const r = R[i];
+  const done = !!DASHES[i];
+  const rl = el('div', 'r');
+  if (done) {
+    const a = el('a', 'rowlink', r + ' ↗');
+    a.href = DASHES[i][0]; a.title = 'Open the ' + DASHES[i][1];
+    rl.append(a);
+  } else {
+    rl.append(document.createTextNode(r), el('span', 'pend', 'pending'));
+  }
+  mtx.append(rl);
+  C.forEach((c, j) => {
+    const d = D[i + ',' + j];
+    const b = el('button', 'cell ' + d.s + (done ? '' : ' pending'), d.l);
+    b.type = 'button';
+    b.dataset.k = i + ',' + j;
+    b.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-label', r + ', ' + c + ': ' + d.l + (done ? '' : ', pending'));
+    mtx.append(b);
+  });
+});
+
+// The detail panel for one cell
+function show(k, scroll) {
+  mtx.querySelectorAll('.cell').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.k === k)));
+  const [i, j] = k.split(',').map(Number), d = D[k];
+  const out = [el('h2', null, R[i] + ' · ' + C[j])];
+  if (!d.src.length) out.push(el('p', 'lead', d.t || 'Nothing held for this cell.'));
+  else out.push(el('p', 'lead', d.src.length === 1 ? 'One source.' : d.src.length + ' sources, the most detailed first.'));
+  if (DASHES[i] && d.src.length) {
+    const reg = DASHES[i][2][j];
+    const a = el('a', 'toDash', 'Open these sources in the ' + DASHES[i][1] + ' →');
+    a.href = DASHES[i][0] + (reg ? '?view=versions&register=' + reg : '');
+    out.push(a);
+  }
+  d.src.forEach(s => {
+    const box = el('div', 'src');
+    box.append(el('div', 'n', s.n), el('div', null, s.g + ' · ' + s.d));
+    const bar = el('div', 'bar');
+    const am = el('span', 'amlo'); am.style.left = pct(AMLO.from) + '%'; am.style.width = (pct(AMLO.to) - pct(AMLO.from)) + '%';
+    const cv = el('span', 'cov'); cv.style.left = pct(s.y0) + '%'; cv.style.width = Math.max(pct(s.y1 + 1) - pct(s.y0), 1.2) + '%';
+    bar.append(am, cv);
+    bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', 'Covers ' + (s.y0 === s.y1 ? s.y0 : s.y0 + ' to ' + s.y1));
+    const ax = el('div', 'ax'); ax.append(el('span', null, String(Y0)), el('b', null, s.y0 === s.y1 ? String(s.y0) : s.y0 + ' to ' + s.y1), el('span', null, String(Y1)));
+    box.append(bar, ax);
+    if (s.note) box.append(el('div', null, s.note));
+    const w = webOf(s);
+    if (w) { const a = el('a', 'web', w[2] + ' ↗'); a.href = w[1]; a.target = '_blank'; a.rel = 'noopener'; box.append(a); }
+    box.append(el('div', 'file', 'Where we hold it: ' + s.f));
+    out.push(box);
+  });
+  panel.replaceChildren(...out);
+  if (scroll) panel.scrollIntoView({ block: 'nearest', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+mtx.addEventListener('click', e => { const c = e.target.closest('button.cell'); if (c) show(c.dataset.k, true); });
+show(SEIZED_ROW + ',0', false);
+</script>
 </body>
 </html>

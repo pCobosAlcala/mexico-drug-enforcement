@@ -51,15 +51,19 @@ window.dash = (function () {
 <body>
 <div class="site-wrap">
 <nav class="site-nav" aria-label="Pages">
-  <a class="site-name" href="index.html">Mexico drug supply data</a>
-  <a class="tab" href="index.html">Seizures</a>
-  <a class="tab" href="labs.html">Labs</a>
+  <a class="site-name" href="index.html">Mexico drug enforcement data</a>
+  <a class="tab" href="index.html">What data exists</a>
+  <a class="tab" href="seizures.html">Seizures</a>
   <a class="tab" href="precursors.html">Precursors</a>
-  <a class="tab" href="eradication.html" aria-current="page">Eradication</a>
-  <a class="tab" href="incineration.html">Incineration</a>
-  <a class="tab" href="airstrips.html">Airstrips</a>
+  <a class="tab" href="labs.html">Labs</a>
   <a class="tab" href="arrests.html">Arrests</a>
-  <a class="tab" href="matrix.html">What data exists</a>
+  <a class="tab" href="eradication.html" aria-current="page">Eradication, incineration, airstrips</a>
+  <a class="tab" href="findings.html">Findings</a>
+</nav>
+<nav class="site-subnav" aria-label="Eradication, incineration and airstrips">
+  <a href="eradication.html" aria-current="page">Eradication</a>
+  <a href="incineration.html">Incineration</a>
+  <a href="airstrips.html">Airstrips</a>
 </nav>
 <main>
 <style>
@@ -612,7 +616,7 @@ dash.draw('coverage', box => {
 </script>
 
 </main>
-<footer class="site-foot">Working draft, November 2026. Data: <a href="data/eradication.csv">eradication by source</a> and <a href="data/eradication_sources.csv">source list</a>. See also <a href="matrix.html">what data exists</a>.</footer>
+<footer class="site-foot">Working draft, November 2026. Data: <a href="data/eradication.csv">eradication by source</a> and <a href="data/eradication_sources.csv">source list</a>. See also <a href="index.html">what data exists</a>.</footer>
 </div>
 </body>
 </html>

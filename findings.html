@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mexico drug findings</title>
+<meta name="description" content="Five findings from Mexico's drug enforcement data: what the national total really counts, seizure trends, labs, attrition from case files to sentences, and federal convictions by drug.">
+<link rel="stylesheet" href="site.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+.fd { display: flex; flex-direction: column; gap: 40px; }
+.fd-title { font-family: var(--font-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.fd-intro { margin: 8px 0 0; max-width: 70ch; line-height: 1.55; color: var(--color-fg-muted); }
+.fd-card { border-top: 1px solid var(--color-border-line); padding-top: 20px; display: flex; flex-direction: column; gap: 10px; }
+.fd-num { font-size: 13px; color: var(--color-fg-muted); }
+.fd-card h2 { font-size: 20px; font-weight: 600; margin: 0; max-width: 60ch; line-height: 1.3; }
+.fd-card p { margin: 0; max-width: 72ch; line-height: 1.55; }
+.fd-cap { font-size: 13px; color: var(--color-fg-muted); }
+.fd-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.fd-chart h3 { font-size: 14px; font-weight: 600; margin: 0 0 6px; }
+.fd-chart svg { display: block; overflow: visible; }
+.fd-chart text { font-family: var(--font-sans); font-size: 12px; fill: var(--color-fg); }
+.fd-chart .lab { fill: var(--color-fg-muted); }
+.fd-chart .tick text { fill: var(--cds-text-secondary); font-size: 12px; }
+.fd-chart .domain, .fd-chart .tick line { stroke: var(--cds-chart-axis); }
+.fd-chart .grid line { stroke: var(--cds-chart-grid); }
+.fd-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: 8px; padding: 6px 10px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.fd-wrap { position: relative; }
+.fd-link { font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="site-wrap">
+<nav class="site-nav" aria-label="Pages">
+  <a class="site-name" href="index.html">Mexico drug enforcement data</a>
+  <a class="tab" href="index.html">What data exists</a>
+  <a class="tab" href="seizures.html">Seizures</a>
+  <a class="tab" href="precursors.html">Precursors</a>
+  <a class="tab" href="labs.html">Labs</a>
+  <a class="tab" href="arrests.html">Arrests</a>
+  <a class="tab" href="eradication.html">Eradication, incineration, airstrips</a>
+  <a class="tab" href="findings.html" aria-current="page">Findings</a>
+</nav>
+<main class="fd">
+  <header>
+    <h1 class="fd-title">Findings</h1>
+    <p class="fd-intro">Five things the data show when the sources are read together. Every number comes from the data files behind the dashboards and carries its unit. Kilograms, people, crimes and rulings are different counts and are never added.</p>
+  </header>
+
+  <section class="fd-card" aria-labelledby="f1">
+    <div class="fd-num">Finding 1 · How to read the totals</div>
+    <h2 id="f1">The &ldquo;national total&rdquo; is the federal prosecutor&rsquo;s count, so adding the agencies counts the same drugs twice</h2>
+    <p>The army, the navy and the police hand what they seize to the federal prosecutor (FGR). The FGR&rsquo;s count matches what Mexico reports to UNODC and, closely, what the president&rsquo;s yearly report calls the national effort. For cocaine and heroin it is within a few kilograms of UNODC in most years. Adding the seizing agencies to it more than doubles the total. Methamphetamine is the exception: UNODC runs well above the FGR, for a reason we have not found.</p>
+    <div class="fd-charts"><div class="fd-chart fd-wrap" id="c1"><h3>Cocaine seized in 2018, kilograms</h3></div></div>
+    <p class="fd-cap">Sources: INEGI census of the FGR; UNODC; the army, navy and Federal Police own records (transparency answers). <a class="fd-link" href="seizures.html?view=agency&amp;drug=cocaine">See every year in the seizures dashboard</a>.</p>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f2">
+    <div class="fd-num">Finding 2 · Seizures</div>
+    <h2 id="f2">Marijuana seizures fell 97 percent from their 2010 peak; fentanyl seizures peaked in 2022</h2>
+    <p>The national total for marijuana went from 2,313,400 kilograms in 2010 to 71,538 kilograms in 2024. Fentanyl went from 362 kilograms in 2018 to 1,457 in 2022, then down to 782 in 2024. Cocaine moved the other way: 51,099 kilograms in 2024, the highest year in the series.</p>
+    <div class="fd-charts">
+      <div class="fd-chart fd-wrap" id="c2a"><h3>Marijuana, national total, kilograms</h3></div>
+      <div class="fd-chart fd-wrap" id="c2b"><h3>Fentanyl, national total, kilograms</h3></div>
+    </div>
+    <p class="fd-cap">National total: UNODC from 2015, joined to the president&rsquo;s yearly report for earlier years where they agree. Shaded: López Obrador&rsquo;s term. Point at a chart to read the values. <a class="fd-link" href="seizures.html?view=long&amp;drug=marijuana">See the long trends</a>.</p>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f3">
+    <div class="fd-num">Finding 3 · Labs</div>
+    <h2 id="f3">The army reports thousands of labs, the federal prosecutor hundreds, and the courts a few dozen</h2>
+    <p>From 2019 to 2023 the army reported 2,075 clandestine labs and the FGR 206. In the same years, about 25 federal sentences involved a lab, an estimate from reading the rulings. Lab counts carry no drug, so they cannot be split into methamphetamine and fentanyl.</p>
+    <div class="fd-charts"><div class="fd-chart fd-wrap" id="c3"><h3>Labs and lab sentences, 2019 to 2023 added</h3></div></div>
+    <p class="fd-cap">Sources: SEDENA (GI-TOC tables of the same register); INEGI census of the FGR; federal judiciary rulings (estimate, October memo). <a class="fd-link" href="labs.html">See the labs dashboard</a>.</p>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f4">
+    <div class="fd-num">Finding 4 · From case file to sentence</div>
+    <h2 id="f4">Few drug crimes reach a sentence: in 2024, state courts sentenced 4,588 street-dealing crimes, against 110,406 in prosecutors&rsquo; files</h2>
+    <p>Street dealing (narcomenudeo) is mostly a state matter. In 2024 state prosecutors recorded 110,406 narcomenudeo crimes in their case files, and state courts sentenced 4,588. On the federal side, the FGR recorded 6,057 federal drug crimes, and federal courts convicted 1,593 people of a drug crime. Files and sentences of the same year are not the same cases, so read the gap as an order of magnitude.</p>
+    <div class="fd-charts">
+      <div class="fd-chart fd-wrap" id="c4a"><h3>Narcomenudeo, state level, 2024</h3></div>
+      <div class="fd-chart fd-wrap" id="c4b"><h3>Federal drug crimes, 2024</h3></div>
+    </div>
+    <p class="fd-cap">Sources: INEGI censuses of state prosecutors, of the FGR and of state courts (crimes of the people sentenced, convicted or acquitted, control and trial courts); federal judiciary open data (people convicted). State courts are not yet in the arrests dashboard. <a class="fd-link" href="arrests.html">See the arrests dashboard</a>.</p>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f5">
+    <div class="fd-num">Finding 5 · Federal courts</div>
+    <h2 id="f5">Federal trafficking convictions fell by three quarters after 2021; fentanyl cases did not fall</h2>
+    <p>People convicted under the trafficking article (art. 194 of the federal criminal code) went from 508 in 2021 to 124 in 2024, and all federal drug convictions from 2,558 to 1,593. Rulings naming methamphetamine, cocaine and marijuana fell by 43 to 53 percent; rulings naming fentanyl went from 83 to 91.</p>
+    <div class="fd-charts"><div class="fd-chart fd-wrap" id="c5"><h3>Change in federal drug rulings by drug named, 2021 to 2024, percent</h3></div></div>
+    <p class="fd-cap">Source: federal judiciary open data (first-instance sentences, new court system). Drugs are read from the summary of facts, so each count is a lower bound. Sentence dates run about seven months after the offence. <a class="fd-link" href="arrests.html">See step 5 in the arrests dashboard</a>.</p>
+  </section>
+</main>
+<footer class="site-foot">Working draft, November 2026. Every number on this page was checked against the data files of the dashboards.</footer>
+</div>
+
+<script>
+// Horizontal bars with the value at the end of each bar
+function bars(id, data, opt) {
+  const box = document.getElementById(id);
+  const w = Math.max(280, box.clientWidth), rowH = 30, left = opt.left || 190, right = 70;
+  const h = data.length * rowH + 8;
+  const max = d3.max(data, d => Math.abs(d.v));
+  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', opt.label);
+  const signed = data.some(d => d.v < 0);
+  const x = signed ? d3.scaleLinear().domain([-max, max]).range([left, w - right]) : d3.scaleLinear().domain([0, max]).range([left, w - right]);
+  data.forEach((d, i) => {
+    const y = i * rowH + 4, x0 = x(0), x1 = x(d.v);
+    svg.append('text').attr('x', 0).attr('y', y + rowH / 2 - 2).attr('dominant-baseline', 'middle').text(d.n);
+    svg.append('rect').attr('x', Math.min(x0, x1)).attr('y', y + 6).attr('width', Math.max(2, Math.abs(x1 - x0))).attr('height', rowH - 16)
+      .attr('rx', 4).style('fill', d.c || 'var(--s1)').append('title').text(d.n + ': ' + opt.fmt(d.v));
+    svg.append('text').attr('class', 'lab').attr('x', d.v < 0 ? x1 - 6 : x1 + 6).attr('y', y + rowH / 2 - 2).attr('dominant-baseline', 'middle')
+      .attr('text-anchor', d.v < 0 ? 'end' : 'start').text(opt.fmt(d.v));
+  });
+  if (signed) svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 0).attr('y2', h).style('stroke', 'var(--cds-chart-axis)');
+}
+const kg = v => d3.format(',.0f')(v) + ' kg';
+const n0 = v => d3.format(',.0f')(v);
+const pct = v => (v > 0 ? '+' : '') + d3.format('.0f')(v) + '%';
+
+function drawBars() {
+  ['c1', 'c3', 'c4a', 'c4b', 'c5'].forEach(id => document.querySelectorAll('#' + id + ' svg').forEach(s => s.remove()));
+  bars('c1', [
+    { n: 'FGR (INEGI census)', v: 16490 }, { n: 'UNODC, national total', v: 16490 },
+    { n: 'SEDENA (army)', v: 4139, c: 'var(--s8)' }, { n: 'SEMAR (navy)', v: 14057, c: 'var(--s8)' }, { n: 'Federal Police', v: 2466, c: 'var(--s8)' },
+    { n: 'All four added', v: 37152, c: 'var(--s2)' }], { fmt: kg, label: 'Cocaine seized in 2018: FGR 16,490 kg, UNODC 16,490 kg, army 4,139, navy 14,057, Federal Police 2,466, all four added 37,152' });
+  bars('c3', [{ n: 'Labs, army', v: 2075 }, { n: 'Labs, FGR', v: 206 }, { n: 'Federal sentences with a lab', v: 25 }],
+    { fmt: v => (v === 25 ? 'about ' : '') + n0(v), label: 'Labs 2019 to 2023: army 2,075, FGR 206, federal sentences with a lab about 25' });
+  bars('c4a', [{ n: 'Crimes in prosecutors’ files', v: 110406 }, { n: 'Crimes sentenced in courts', v: 4588 }],
+    { fmt: n0, label: 'Narcomenudeo 2024: 110,406 crimes in state prosecutors files, 4,588 crimes sentenced in state courts' });
+  bars('c4b', [{ n: 'Crimes in FGR files', v: 6057 }, { n: 'People convicted', v: 1593 }],
+    { fmt: n0, label: 'Federal 2024: 6,057 federal drug crimes in FGR files, 1,593 people convicted of a drug crime in federal courts' });
+  bars('c5', [{ n: 'Fentanyl (83 to 91)', v: 9.6, c: 'var(--s3)' }, { n: 'Methamphetamine (891 to 512)', v: -42.5 },
+    { n: 'Cocaine (219 to 112)', v: -48.9 }, { n: 'Marijuana (494 to 232)', v: -53.0 }],
+    { fmt: pct, left: 210, label: 'Change 2021 to 2024 in federal rulings naming each drug: fentanyl plus 10 percent, methamphetamine minus 43, cocaine minus 49, marijuana minus 53' });
+}
+
+// Line of the national total, with a hover readout
+function lineChart(id, pts, label) {
+  const box = document.getElementById(id);
+  box.querySelectorAll('svg, .fd-tip').forEach(n => n.remove());
+  const w = Math.max(280, box.clientWidth), h = 200, m = { t: 8, r: 14, b: 24, l: 62 };
+  const x = d3.scaleLinear().domain(d3.extent(pts, d => d.y)).range([m.l, w - m.r]);
+  const yS = d3.scaleLinear().domain([0, d3.max(pts, d => d.v)]).nice().range([h - m.b, m.t]);
+  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', label);
+  svg.append('rect').attr('x', x(Math.max(2018.92, x.domain()[0]))).attr('width', Math.max(0, x(Math.min(2024.75, x.domain()[1])) - x(Math.max(2018.92, x.domain()[0]))))
+    .attr('y', m.t).attr('height', h - m.t - m.b).style('fill', 'var(--amlo-band)').style('opacity', 0.5);
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(yS).ticks(4).tickSize(-(w - m.l - m.r)).tickFormat('')).call(g => g.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(Math.min(6, pts.length)).tickFormat(d3.format('d')));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(yS).ticks(4).tickFormat(d3.format('~s'))).call(g => g.select('.domain').remove());
+  svg.append('path').datum(pts).attr('d', d3.line().x(d => x(d.y)).y(d => yS(d.v))).attr('fill', 'none').style('stroke', 'var(--s1)').attr('stroke-width', 2);
+  const dot = svg.append('circle').attr('r', 4).style('fill', 'var(--s1)').style('stroke', 'var(--color-bg)').attr('stroke-width', 2).style('display', 'none');
+  const tip = d3.select(box).append('div').attr('class', 'fd-tip').style('display', 'none');
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+    .on('mousemove', ev => {
+      const yr = Math.round(x.invert(d3.pointer(ev)[0])), p = pts.find(d => d.y === yr);
+      if (!p) return;
+      dot.style('display', null).attr('cx', x(p.y)).attr('cy', yS(p.v));
+      tip.style('display', null).style('left', (x(p.y) + 10) + 'px').style('top', (yS(p.v) + 10) + 'px').text(p.y + ': ' + kg(p.v));
+    })
+    .on('mouseleave', () => { dot.style('display', 'none'); tip.style('display', 'none'); });
+}
+let nat = null;
+function drawLines() {
+  if (!nat) return;
+  lineChart('c2a', nat.filter(d => d.drug === 'marijuana'), 'Marijuana, national total, kilograms, 2000 to 2024, peak 2,313,400 in 2010, 71,538 in 2024');
+  lineChart('c2b', nat.filter(d => d.drug === 'fentanyl'), 'Fentanyl, national total, kilograms, 2018 to 2024, peak 1,457 in 2022, 782 in 2024');
+}
+d3.csv('data/dash_seizures.csv?v=2026-11-30').then(rows => {
+  nat = rows.filter(r => r.source_id === 'long_national' && r.unit === 'kg' && (r.drug === 'marijuana' || r.drug === 'fentanyl'))
+    .map(r => ({ drug: r.drug, y: +r.year, v: +r.amount })).sort((a, b) => a.y - b.y);
+  drawLines();
+});
+drawBars();
+let t = null;
+window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { drawBars(); drawLines(); }, 150); });
+</script>
+</body>
+</html>
