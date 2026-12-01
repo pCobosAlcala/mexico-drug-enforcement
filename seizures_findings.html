@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Seizures findings</title>
-<meta name="description" content="Five findings from Mexico's drug seizure data, read across every source: what the national total counts, the drug mix under López Obrador, who seizes what, fentanyl pills, and how far the versions of the same records differ.">
+<meta name="description" content="Five findings from Mexico's drug seizure data: who counts what, which drugs rose and fell under López Obrador, who seizes, fentanyl pills, and how far the same agency's documents differ.">
 <link rel="stylesheet" href="site.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <style>
@@ -57,65 +57,69 @@
 <main class="fd">
   <header>
     <h1 class="fd-title">Seizures: findings</h1>
-    <p class="fd-intro">What the seizure records show when every source is read together. Each number comes from the data files of the other two tabs and carries its unit. National figures, in kilograms unless said otherwise.</p>
+    <p class="fd-intro">What the seizure records say when all the sources are read together. National figures, in kilograms unless said otherwise.</p>
     <ol class="fd-toc">
-      <li><a href="#f1">The national total is the federal prosecutor's count</a></li>
-      <li><a href="#f2">Under López Obrador, cocaine seizures doubled and marijuana fell by four fifths</a></li>
-      <li><a href="#f3">Seizures are military; the navy took the lead on cocaine</a></li>
-      <li><a href="#f4">Fentanyl moved to pills</a></li>
-      <li><a href="#f5">Versions of the same records can differ by more than half</a></li>
+      <li><a href="#f1">Army + navy + police ≈ FGR ≈ UNODC: the same drugs, counted at different points</a></li>
+      <li><a href="#f2">Under López Obrador, cocaine and fentanyl rose, marijuana and heroin fell</a></li>
+      <li><a href="#f3">Under López Obrador, the army took a bigger share of seizures</a></li>
+      <li><a href="#f4">Fentanyl is increasingly seized as pills</a></li>
+      <li><a href="#f5">The same agency can give very different numbers</a></li>
     </ol>
   </header>
 
   <section class="fd-card" aria-labelledby="f1">
-    <div class="fd-num">Finding 1 · What the totals count</div>
-    <h2 id="f1">The national total is the federal prosecutor&rsquo;s count, so adding the agencies counts the same drugs twice</h2>
-    <p>The army, the navy and the police hand what they seize to the federal prosecutor (FGR). For cocaine, heroin and marijuana, the INEGI census of the FGR is the figure Mexico reports to UNODC: the median ratio is 1.00, 1.00 and 0.99, within 5 percent in 5, 6 and 5 of 7 years. The three seizing agencies added up come close to the same total (1.24, 1.18 and 0.80 times UNODC). Adding the FGR on top more than doubles it (2.16, 2.24 and 1.71 times).</p>
-    <p>Methamphetamine and fentanyl are the exception, and a warning about UNODC: its figure runs well above the FGR&rsquo;s census (median ratio 0.60 and 0.73, never within 5 percent for methamphetamine). For these two drugs the national total is uncertain.</p>
+    <div class="fd-num">Finding 1 · Who counts what</div>
+    <h2 id="f1">Army + navy + police ≈ FGR ≈ UNODC: the same drugs, counted at different points</h2>
+    <p>The army, the navy and the police seize drugs and hand them to the federal prosecutor (FGR). The FGR&rsquo;s count is the number Mexico reports to UNODC. So the FGR and UNODC match almost exactly, and the three agencies added up land near them, sometimes above, sometimes below.</p>
+    <p>The rule that follows: use one of them, never their sum. Adding the FGR to the agencies counts the same drugs twice, roughly double (dashed line).</p>
+    <p>One warning: for methamphetamine, and for fentanyl in some years, UNODC&rsquo;s number is higher than the FGR&rsquo;s. For these two drugs the national total is less certain.</p>
     <div class="fd-legend" id="lg1"></div>
     <div class="fd-charts" id="c1"></div>
-    <p class="fd-cap">Each chart has its own scale. The three agencies are added only in years all three report. Sources: UNODC questionnaire; INEGI census of the FGR; each agency's records joined as in the Long trend tab. <a href="seizures.html?view=versions&amp;register=totals">See the totals in the By source tab</a>.</p>
+    <p class="fd-cap">Each chart has its own scale. The agencies are added only in years all of them report the drug (the navy reports no fentanyl). Sources: UNODC; INEGI census of the FGR; each agency's records as in the Long trend tab.</p>
   </section>
 
   <section class="fd-card" aria-labelledby="f2">
-    <div class="fd-num">Finding 2 · The drug mix</div>
-    <h2 id="f2">Under López Obrador, cocaine seizures doubled and marijuana fell by four fifths</h2>
-    <p>Comparing the yearly average of his term (2019 to 2024) with the four years before (2015 to 2018): cocaine rose from 12,389 to 26,606 kilograms a year, fentanyl from 362 (2018, the first year reported) to 870, and methamphetamine from 28,890 to 35,951 (a UNODC figure, see finding 1). Heroin fell from 461 to 224, and marijuana from 682,345 to 114,143.</p>
-    <p>The longer view shows these are trends that started earlier: marijuana peaked in 2010 at 2,313,400 kilograms and heroin in 2011 at 697. Cocaine kept rising to its highest year in the series, 51,099 kilograms in 2024.</p>
+    <div class="fd-num">Finding 2 · Which drugs</div>
+    <h2 id="f2">Under López Obrador, cocaine and fentanyl seizures rose, marijuana and heroin fell</h2>
+    <p>Yearly average under López Obrador (2019 to 2024) against 2015 to 2018: cocaine doubled, from 12 to 27 tonnes a year. Fentanyl more than doubled, from 362 kilograms (2018, its first year) to 870. Marijuana fell by four fifths, from 682 to 114 tonnes. Heroin halved, from 461 to 224 kilograms. Methamphetamine rose a quarter, but its total is uncertain (finding 1).</p>
+    <p>Marijuana and heroin were already falling before 2019: marijuana peaked in 2010 and heroin in 2011. Cocaine reached its highest year in 2024, 51 tonnes.</p>
     <div class="fd-charts">
       <div class="fd-chart" id="c2a"><h3>Change in the yearly average</h3><p class="unit">2019 to 2024 against 2015 to 2018, percent</p></div>
-      <div class="fd-chart" id="c2b"><h3>Index of the national total</h3><p class="unit">2015 = 100 (fentanyl: 2018 = 100), logarithmic scale</p></div>
     </div>
-    <p class="fd-cap">National total: UNODC from 2015, joined to the president's report for earlier years, where the two agree within 4 percent. Shaded: López Obrador's term. <a href="seizures_long.html?drug=cocaine">See the long trend by agency</a>.</p>
+    <div class="fd-charts" id="c2b"></div>
+    <p class="fd-cap">National total: UNODC from 2015, and the president's report before, where the two agree. Each chart has its own scale. Shaded: López Obrador's term.</p>
   </section>
 
   <section class="fd-card" aria-labelledby="f3">
     <div class="fd-num">Finding 3 · Who seizes</div>
-    <h2 id="f3">Seizures are military, before and after 2019; the navy took the lead on cocaine</h2>
-    <p>Among the federal seizing agencies, the army and the navy seized 86 to 94 percent of the cocaine and 93 to 94 percent of the methamphetamine both in 2010 to 2012 and in 2020 to 2022. What changed is the split between them: on cocaine the navy went from 41.6 to 53.4 percent and the army from 44.7 to 41.1. On marijuana the Guardia Nacional took 22.7 percent, where the Federal Police had 7.7. Fentanyl, reported from 2020 to 2022 by the army and the Guardia Nacional only, is 90.6 percent the army&rsquo;s.</p>
+    <h2 id="f3">Under López Obrador, the army took a bigger share of seizures</h2>
+    <p>Of what the three federal agencies seized, the army&rsquo;s share grew for every drug between Peña Nieto&rsquo;s term (2013 to 2018) and López Obrador&rsquo;s (2019 to 2022): from 32 to 44 percent of the cocaine, 54 to 76 percent of the methamphetamine, 68 to 73 percent of the marijuana and 66 to 74 percent of the heroin. The navy still seized about half of the cocaine. The Federal Police, and then the Guardia Nacional, lost share.</p>
     <div class="fd-legend" id="lg3"></div>
-    <div class="fd-charts"><div class="fd-chart" id="c3"><h3>Share of the kilograms seized by the federal agencies</h3><p class="unit">Percent, three years added</p></div></div>
-    <p class="fd-cap">State police are left out: their census starts in 2020. Sources: each agency's records joined as in the Long trend tab. <a href="seizures.html?view=agency&amp;drug=cocaine">See each agency in the By source tab</a>.</p>
+    <div class="fd-charts"><div class="fd-chart" id="c3"><h3>Share of the kilograms seized by the three federal agencies</h3><p class="unit">Percent of each period's total</p></div></div>
+    <p class="fd-cap">López Obrador's term is counted to 2022, the last year of the navy's records. The navy's 76 tonnes of methamphetamine in 2018, more than twice that year's national total, weigh on the earlier period. State police are left out: their census starts in 2020.</p>
   </section>
 
   <section class="fd-card" aria-labelledby="f4">
     <div class="fd-num">Finding 4 · Fentanyl</div>
-    <h2 id="f4">Fentanyl moved to pills: the army&rsquo;s pill count grew 44 times from 2018 to 2023, its kilograms 4 times</h2>
-    <p>The army seized 266,819 fentanyl pills in 2018 and 11,639,518 in 2023; the FGR&rsquo;s count went from 112,060 to 18,835,655. In kilograms the army went from 341 to 1,499. Pills are counted, not weighed, so the kilogram series alone understates fentanyl from about 2020. Both measures fell sharply in 2024: the army seized 5,223,487 pills and 341 kilograms.</p>
+    <h2 id="f4">Fentanyl is increasingly seized as pills</h2>
+    <p>From 2018 to 2023 the army&rsquo;s fentanyl pills went from about 270 thousand to 11.6 million, 44 times more. Its kilograms grew 4 times, from 341 to 1,499. Pills are counted, not weighed, so the kilograms alone understate fentanyl. Both fell sharply in 2024.</p>
     <div class="fd-charts">
       <div class="fd-chart" id="c4a"><h3>Fentanyl pills seized</h3><p class="unit">Pills</p></div>
       <div class="fd-chart" id="c4b"><h3>Fentanyl seized by weight</h3><p class="unit">Kilograms</p></div>
     </div>
-    <p class="fd-cap">The FGR's pills include those other agencies hand it. Pills and kilograms are never added. <a href="seizures_long.html?drug=fentanyl&amp;unit=pills">See fentanyl pills by agency</a>.</p>
+    <p class="fd-cap">The FGR's pills include those other agencies hand it. Pills and kilograms are never added.</p>
   </section>
 
   <section class="fd-card" aria-labelledby="f5">
-    <div class="fd-num">Finding 5 · How reliable is one source</div>
-    <h2 id="f5">Versions of the same records can differ by more than half, so one source is never enough</h2>
-    <p>We compared each version of an agency&rsquo;s records with the line built from its main source: 46 comparisons for the five main drugs, in kilograms, where the two share at least two years. 36 agree within 25 percent, and all 20 of the army&rsquo;s agreeing versions within 1 percent. Ten differ. The army&rsquo;s marijuana in the president&rsquo;s report is 132 percent off its register over 29 years, and its yearly public sheets 83 percent, since they add marijuana incinerated. The navy&rsquo;s cocaine in the president&rsquo;s report is 53 percent off over 16 years. The Guardia Nacional&rsquo;s partial answers cover only some of its units, so they run 60 to 217 percent off.</p>
-    <div class="fd-legend" id="lg5"></div>
-    <div class="fd-charts"><div class="fd-chart" id="c5"><h3>Median gap between a version and its agency&rsquo;s line</h3><p class="unit">Percent, over the years both cover; the line marks 25 percent</p></div></div>
-    <p class="fd-cap">The versions that differ are left out of the long trends. <a href="seizures_long.html">See how each line is built</a>.</p>
+    <div class="fd-num">Finding 5 · One number is not enough</div>
+    <h2 id="f5">The same agency can give very different numbers in different documents</h2>
+    <p>The army&rsquo;s own register says it seized 461,781 kilograms of marijuana in 2015. The president&rsquo;s report says 1,153,700 kilograms for the army that year, two and a half times more, and the army&rsquo;s yearly public sheets say about the same as the report; the sheets add marijuana incinerated. The navy goes the other way: its register says 9,803 kilograms of cocaine in 2020, the president&rsquo;s report 1,012.</p>
+    <p>Most versions do agree: of 46 comparisons between versions of the same agency&rsquo;s records, 36 are within 25 percent. The long trend joins only those.</p>
+    <div class="fd-charts">
+      <div class="fd-chart" id="c5a"><h3>Army, marijuana, three documents</h3><p class="unit">Kilograms</p></div>
+      <div class="fd-chart" id="c5b"><h3>Navy, cocaine, two documents</h3><p class="unit">Kilograms</p></div>
+    </div>
+    <p class="fd-cap"><a href="seizures_long.html">See how each long line is built</a>.</p>
   </section>
 </main>
 <footer class="site-foot">Working draft, November 2026. Data behind the charts: <a href="data/seizures_findings.csv">seizures_findings.csv</a>.</footer>
@@ -205,11 +209,11 @@ function draw() {
   const f = k => F.filter(r => r.finding === k);
   // 1: totals against their parts
   const S1 = [{ k: 'UNODC', n: 'UNODC (national total)', c: 'var(--color-fg)', w: 2.6 }, { k: 'FGR (INEGI census)', n: 'FGR, INEGI census', c: 'var(--s5)' },
-    { k: 'Army + navy + federal police', n: 'Army + navy + federal police', c: 'var(--s1)' }, { k: 'Those three + FGR', n: 'Those three + FGR (counted twice)', c: 'var(--s2)', dash: true }];
+    { k: 'Army + navy + federal police', n: 'Army + navy + police, added', c: 'var(--s1)' }, { k: 'Those three + FGR', n: 'Agencies + FGR (counted twice)', c: 'var(--s2)', dash: true }];
   legend('lg1', S1.map(s => ({ n: s.n, c: s.c, dash: s.dash })));
   const c1 = document.getElementById('c1'); c1.replaceChildren();
   // place the four boxes first, so each chart gets its column's width
-  const boxes = ['cocaine', 'heroin', 'marijuana', 'meth'].map(dr => {
+  const boxes = ['cocaine', 'heroin', 'marijuana', 'meth', 'fentanyl'].map(dr => {
     const div = document.createElement('div'); div.className = 'fd-chart';
     div.innerHTML = `<h3>${DRUG[dr]}</h3><p class="unit">Kilograms</p>`; c1.append(div); return [dr, div];
   });
@@ -221,8 +225,13 @@ function draw() {
   const ch = { cocaine: 115, fentanyl: 140, meth: 24, heroin: -51, marijuana: -83 };
   hbars(document.getElementById('c2a'), Object.keys(ch).sort((a, b) => ch[b] - ch[a]).map(d => ({ n: DRUG[d], v: ch[d], c: DCOL[d] })),
     { fmt: v => (v > 0 ? '+' : '') + v + '%', left: 130, label: 'Change in the yearly average, 2019 to 2024 against 2015 to 2018: cocaine plus 115 percent, fentanyl plus 140, methamphetamine plus 24, heroin minus 51, marijuana minus 83' });
-  const idx = Object.keys(DRUG).map(d => ({ n: DRUG[d], c: DCOL[d], pts: f('f2').filter(r => r.drug === d && r.series === 'index').map(r => ({ y: +r.year, v: +r.value })).sort((a, b) => a.y - b.y) }));
-  lines(document.getElementById('c2b'), idx, { log: true, x: [2000, 2024], r: 110, labelEnd: true, fmt: v => d3.format(',.0f')(v), label: 'Index of the national total, 2000 to 2024, 2015 equals 100, logarithmic scale, one line per drug' });
+  const c2b = document.getElementById('c2b'); c2b.replaceChildren();
+  const b2 = ['cocaine', 'fentanyl', 'meth', 'marijuana', 'heroin'].map(dr => {
+    const div = document.createElement('div'); div.className = 'fd-chart';
+    div.innerHTML = `<h3>${DRUG[dr]}, national total</h3><p class="unit">Kilograms</p>`; c2b.append(div); return [dr, div];
+  });
+  b2.forEach(([dr, div]) => lines(div, [{ n: DRUG[dr], c: DCOL[dr], pts: f('f2').filter(r => r.drug === dr && r.series === 'value' && +r.year >= 2005).map(r => ({ y: +r.year, v: +r.value })).sort((a, b) => a.y - b.y) }],
+    { x: [2005, 2024], h: 160, fmt: v => n0(v) + ' kg', label: DRUG[dr] + ', national total, kilograms, 2005 to 2024' }));
   // 3: shares
   const AG = [['Army (SEDENA)', 'var(--s1)'], ['Navy (SEMAR)', 'var(--s2)'], ['Federal Police / Guardia Nacional', 'var(--s3)']];
   legend('lg3', AG.map(a => ({ n: a[0], c: a[1], sq: true })));
@@ -233,21 +242,24 @@ function draw() {
     { x: [2015, 2025], r: 44, labelEnd: true, fmt: n0, label: 'Fentanyl pills seized by the army and the FGR, 2015 to 2024' });
   lines(document.getElementById('c4b'), [ser4('kg, national total', 'National', 'var(--color-fg)', 2.6), ser4('kg, army', 'Army', 'var(--s1)'), ser4('kg, FGR', 'FGR', 'var(--s5)')],
     { x: [2015, 2025], r: 64, labelEnd: true, fmt: v => n0(v) + ' kg', label: 'Fentanyl kilograms: national total, army and FGR, 2015 to 2024' });
-  // 5: gaps
-  legend('lg5', [{ n: 'Agrees: used in the long trend', c: 'var(--s8)', sq: true }, { n: 'Differs: left out', c: 'var(--s2)', sq: true }]);
-  dots(document.getElementById('c5'), f('f5'));
+  // 5: the same agency in different documents
+  const ex = (g, k, n, c, dash) => ({ n, c, dash, pts: f('f5ex').filter(r => r.group === g && r.series === k).map(r => ({ y: +r.year, v: +r.value })).sort((a, b) => a.y - b.y) });
+  lines(document.getElementById('c5a'), [ex('army_marijuana', 'Register (transparency answer)', 'Register', 'var(--s1)'), ex('army_marijuana', "President's report", "President's report", 'var(--s2)'), ex('army_marijuana', 'Yearly public sheets', 'Yearly sheets', 'var(--s3)', true)],
+    { x: [2005, 2024], r: 96, labelEnd: true, fmt: v => n0(v) + ' kg', label: 'Army marijuana seized, kilograms, in its register, the president report and its yearly sheets, 2005 to 2024' });
+  lines(document.getElementById('c5b'), [ex('navy_cocaine', 'Register (transparency answer)', 'Register', 'var(--s1)'), ex('navy_cocaine', "President's report", "President's report", 'var(--s2)')],
+    { x: [2005, 2024], r: 96, labelEnd: true, fmt: v => n0(v) + ' kg', label: 'Navy cocaine seized, kilograms, in its register and the president report, 2005 to 2024' });
 }
 
 function stacked(box, rows, AG) {
   box.querySelectorAll('svg').forEach(n => n.remove());
-  const drugs = ['cocaine', 'meth', 'marijuana', 'heroin', 'fentanyl'], periods = ['2010 to 2012', '2020 to 2022'];
+  const drugs = ['cocaine', 'meth', 'marijuana', 'heroin'], periods = ['2013 to 2018', '2019 to 2022'];
   const items = []; drugs.forEach(d => periods.forEach(p => { const r = rows.filter(x => x.drug === d && x.extra === p); if (r.length) items.push({ d, p, r }); }));
-  const w = Math.max(300, box.clientWidth), left = 210, right = 10, rowH = 30, h = items.length * rowH + 22;
+  const w = Math.max(300, box.clientWidth), left = Math.min(300, w * 0.45), right = 10, rowH = 30, h = items.length * rowH + 22;
   const x = d3.scaleLinear().domain([0, 100]).range([left, w - right]);
-  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', 'Share of kilograms seized by the army, the navy and the federal police, by drug, 2010 to 2012 and 2020 to 2022');
+  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', 'Share of kilograms seized by the army, the navy and the federal police, by drug, 2013 to 2018 and 2019 to 2022');
   items.forEach((it, i) => {
     const y = i * rowH;
-    svg.append('text').attr('x', 0).attr('y', y + rowH / 2).attr('dominant-baseline', 'middle').text(DRUG[it.d] + ', ' + it.p);
+    svg.append('text').attr('x', 0).attr('y', y + rowH / 2).attr('dominant-baseline', 'middle').text(DRUG[it.d] + ', ' + (it.p === periods[0] ? 'Peña Nieto' : 'López Obrador') + ' (' + it.p + ')');
     let acc = 0;
     AG.forEach(([ag, c]) => {
       const r = it.r.find(x => x.group === ag); if (!r) return;
@@ -261,25 +273,7 @@ function stacked(box, rows, AG) {
   svg.append('g').attr('transform', `translate(0,${h - 18})`).call(d3.axisBottom(x).ticks(5).tickFormat(d => d + '%')).call(g => g.select('.domain').remove());
 }
 
-function dots(box, rows) {
-  box.querySelectorAll('svg').forEach(n => n.remove());
-  rows = rows.map(r => ({ n: r.group + ' · ' + r.extra + ' · ' + DRUG[r.drug], v: +r.value, differs: r.series === 'differs', years: +r.year })).sort((a, b) => b.v - a.v);
-  const w = Math.max(300, box.clientWidth), left = Math.min(390, w * 0.58), right = 46, rowH = 17, h = rows.length * rowH + 24;
-  const x = d3.scaleLinear().domain([0, d3.max(rows, r => r.v)]).nice().range([left, w - right]);
-  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', 'Median gap between each version and its agency line, percent, 46 comparisons');
-  svg.append('line').attr('x1', x(25)).attr('x2', x(25)).attr('y1', 0).attr('y2', h - 20).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '3 3');
-  rows.forEach((r, i) => {
-    const y = i * rowH + rowH / 2;
-    svg.append('text').attr('x', left - 8).attr('y', y).attr('text-anchor', 'end').attr('dominant-baseline', 'middle').style('font-size', '11px').attr('class', r.differs ? '' : 'muted').text(r.n);
-    svg.append('line').attr('x1', x(0)).attr('x2', x(r.v)).attr('y1', y).attr('y2', y).style('stroke', 'var(--cds-chart-grid)');
-    svg.append('circle').attr('cx', x(r.v)).attr('cy', y).attr('r', 4.5).style('fill', r.differs ? 'var(--s2)' : 'var(--s8)')
-      .append('title').text(r.n + ': ' + r.v + '% over ' + r.years + ' years');
-    if (r.differs) svg.append('text').attr('x', x(r.v) + 8).attr('y', y).attr('dominant-baseline', 'middle').attr('class', 'muted').style('font-size', '11px').text(r.v + '%');
-  });
-  svg.append('g').attr('transform', `translate(0,${h - 20})`).call(d3.axisBottom(x).ticks(5).tickFormat(d => d + '%')).call(g => g.select('.domain').remove());
-}
-
-d3.csv('data/seizures_findings.csv?v=2026-11-30b').then(rows => { F = rows; draw(); });
+d3.csv('data/seizures_findings.csv?v=2026-11-30c').then(rows => { F = rows; draw(); });
 let rt = null;
 window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
 </script>

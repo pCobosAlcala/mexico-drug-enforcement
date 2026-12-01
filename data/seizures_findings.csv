@@ -110,6 +110,11 @@ f1,cocaine,2019,Army + navy + federal police,19208.093,"",""
 f1,cocaine,2020,Army + navy + federal police,26244.275,"",""
 f1,cocaine,2021,Army + navy + federal police,15973.215,"",""
 f1,cocaine,2022,Army + navy + federal police,42501.554,"",""
+f1,fentanyl,2020,Army + navy + federal police,467.728,"",""
+f1,fentanyl,2021,Army + navy + federal police,1152.157,"",""
+f1,fentanyl,2022,Army + navy + federal police,1442.118,"",""
+f1,fentanyl,2023,Army + navy + federal police,1710.801,"",""
+f1,fentanyl,2024,Army + navy + federal police,468.712,"",""
 f1,heroin,2015,Army + navy + federal police,541.747,"",""
 f1,heroin,2016,Army + navy + federal police,531.811,"",""
 f1,heroin,2018,Army + navy + federal police,620.13,"",""
@@ -140,6 +145,11 @@ f1,cocaine,2019,Those three + FGR,30254.703,"",""
 f1,cocaine,2020,Those three + FGR,31107.115,"",""
 f1,cocaine,2021,Those three + FGR,19588.526,"",""
 f1,cocaine,2022,Those three + FGR,63571.554,"",""
+f1,fentanyl,2020,Those three + FGR,791.548,"",""
+f1,fentanyl,2021,Those three + FGR,1949.12,"",""
+f1,fentanyl,2022,Those three + FGR,2190.118,"",""
+f1,fentanyl,2023,Those three + FGR,2908.821,"",""
+f1,fentanyl,2024,Those three + FGR,955.722,"",""
 f1,heroin,2015,Those three + FGR,1209.547,"",""
 f1,heroin,2016,Those three + FGR,1000.547,"",""
 f1,heroin,2018,Those three + FGR,1111.942,"",""
@@ -346,56 +356,60 @@ f2,meth,2021,index,175.490590357333,"",""
 f2,meth,2022,index,157.336954525951,"",""
 f2,meth,2023,index,272.627614838591,"",""
 f2,meth,2024,index,94.0836395983042,"",""
-f3,cocaine,,value,12152.597,Army (SEDENA),2010 to 2012
-f3,cocaine,,value,34837.171,Army (SEDENA),2020 to 2022
-f3,fentanyl,,value,2773.904,Army (SEDENA),2020 to 2022
-f3,heroin,,value,614.264,Army (SEDENA),2010 to 2012
-f3,heroin,,value,827.557,Army (SEDENA),2020 to 2022
-f3,marijuana,,value,2195760.748,Army (SEDENA),2010 to 2012
-f3,marijuana,,value,214121.814,Army (SEDENA),2020 to 2022
-f3,meth,,value,72099.597,Army (SEDENA),2010 to 2012
-f3,meth,,value,93667.036,Army (SEDENA),2020 to 2022
-f3,cocaine,,value,11299.846,Navy (SEMAR),2010 to 2012
-f3,cocaine,,value,45245.071,Navy (SEMAR),2020 to 2022
-f3,heroin,,value,4.753,Navy (SEMAR),2020 to 2022
-f3,marijuana,,value,213123.488,Navy (SEMAR),2010 to 2012
-f3,marijuana,,value,12899.742,Navy (SEMAR),2020 to 2022
-f3,meth,,value,1509.264,Navy (SEMAR),2010 to 2012
-f3,meth,,value,5844.514,Navy (SEMAR),2020 to 2022
-f3,cocaine,,value,3732.739,Federal Police / Guardia Nacional,2010 to 2012
-f3,cocaine,,value,4636.802,Federal Police / Guardia Nacional,2020 to 2022
-f3,fentanyl,,value,288.099,Federal Police / Guardia Nacional,2020 to 2022
-f3,heroin,,value,333.223,Federal Police / Guardia Nacional,2010 to 2012
-f3,heroin,,value,261.302,Federal Police / Guardia Nacional,2020 to 2022
-f3,marijuana,,value,200942.661,Federal Police / Guardia Nacional,2010 to 2012
-f3,marijuana,,value,66687.421,Federal Police / Guardia Nacional,2020 to 2022
-f3,meth,,value,5206.561,Federal Police / Guardia Nacional,2010 to 2012
-f3,meth,,value,6823.829,Federal Police / Guardia Nacional,2020 to 2022
-f3,cocaine,,share,44.7,Army (SEDENA),2010 to 2012
-f3,cocaine,,share,41.1,Army (SEDENA),2020 to 2022
-f3,fentanyl,,share,90.6,Army (SEDENA),2020 to 2022
-f3,heroin,,share,64.8,Army (SEDENA),2010 to 2012
-f3,heroin,,share,75.7,Army (SEDENA),2020 to 2022
-f3,marijuana,,share,84.1,Army (SEDENA),2010 to 2012
-f3,marijuana,,share,72.9,Army (SEDENA),2020 to 2022
-f3,meth,,share,91.5,Army (SEDENA),2010 to 2012
-f3,meth,,share,88.1,Army (SEDENA),2020 to 2022
-f3,cocaine,,share,41.6,Navy (SEMAR),2010 to 2012
-f3,cocaine,,share,53.4,Navy (SEMAR),2020 to 2022
-f3,heroin,,share,0.4,Navy (SEMAR),2020 to 2022
-f3,marijuana,,share,8.2,Navy (SEMAR),2010 to 2012
-f3,marijuana,,share,4.4,Navy (SEMAR),2020 to 2022
-f3,meth,,share,1.9,Navy (SEMAR),2010 to 2012
-f3,meth,,share,5.5,Navy (SEMAR),2020 to 2022
-f3,cocaine,,share,13.7,Federal Police / Guardia Nacional,2010 to 2012
-f3,cocaine,,share,5.5,Federal Police / Guardia Nacional,2020 to 2022
-f3,fentanyl,,share,9.4,Federal Police / Guardia Nacional,2020 to 2022
-f3,heroin,,share,35.2,Federal Police / Guardia Nacional,2010 to 2012
-f3,heroin,,share,23.9,Federal Police / Guardia Nacional,2020 to 2022
-f3,marijuana,,share,7.7,Federal Police / Guardia Nacional,2010 to 2012
-f3,marijuana,,share,22.7,Federal Police / Guardia Nacional,2020 to 2022
-f3,meth,,share,6.6,Federal Police / Guardia Nacional,2010 to 2012
-f3,meth,,share,6.4,Federal Police / Guardia Nacional,2020 to 2022
+f3,cocaine,,value,21673.509,Army (SEDENA),2013 to 2018
+f3,cocaine,,value,45448.014,Army (SEDENA),2019 to 2022
+f3,fentanyl,,value,470.102,Army (SEDENA),2013 to 2018
+f3,fentanyl,,value,2909.994,Army (SEDENA),2019 to 2022
+f3,heroin,,value,1999.362,Army (SEDENA),2013 to 2018
+f3,heroin,,value,1103.865,Army (SEDENA),2019 to 2022
+f3,marijuana,,value,1752512.061,Army (SEDENA),2013 to 2018
+f3,marijuana,,value,326850.566,Army (SEDENA),2019 to 2022
+f3,meth,,value,116422.971,Army (SEDENA),2013 to 2018
+f3,meth,,value,108181.304,Army (SEDENA),2019 to 2022
+f3,cocaine,,value,37769.996,Navy (SEMAR),2013 to 2018
+f3,cocaine,,value,52127.111,Navy (SEMAR),2019 to 2022
+f3,heroin,,value,24.327,Navy (SEMAR),2013 to 2018
+f3,heroin,,value,44.973,Navy (SEMAR),2019 to 2022
+f3,marijuana,,value,209036.984,Navy (SEMAR),2013 to 2018
+f3,marijuana,,value,43988.897,Navy (SEMAR),2019 to 2022
+f3,meth,,value,77166.505,Navy (SEMAR),2013 to 2018
+f3,meth,,value,24382.776,Navy (SEMAR),2019 to 2022
+f3,cocaine,,value,9125.383,Federal Police / Guardia Nacional,2013 to 2018
+f3,cocaine,,value,6352.012,Federal Police / Guardia Nacional,2019 to 2022
+f3,fentanyl,,value,288.099,Federal Police / Guardia Nacional,2019 to 2022
+f3,heroin,,value,1028.656,Federal Police / Guardia Nacional,2013 to 2018
+f3,heroin,,value,337.991,Federal Police / Guardia Nacional,2019 to 2022
+f3,marijuana,,value,633447.965,Federal Police / Guardia Nacional,2013 to 2018
+f3,marijuana,,value,78959.26,Federal Police / Guardia Nacional,2019 to 2022
+f3,meth,,value,20236.98,Federal Police / Guardia Nacional,2013 to 2018
+f3,meth,,value,9590.036,Federal Police / Guardia Nacional,2019 to 2022
+f3,cocaine,,share,31.6,Army (SEDENA),2013 to 2018
+f3,cocaine,,share,43.7,Army (SEDENA),2019 to 2022
+f3,fentanyl,,share,100,Army (SEDENA),2013 to 2018
+f3,fentanyl,,share,91,Army (SEDENA),2019 to 2022
+f3,heroin,,share,65.5,Army (SEDENA),2013 to 2018
+f3,heroin,,share,74.2,Army (SEDENA),2019 to 2022
+f3,marijuana,,share,67.5,Army (SEDENA),2013 to 2018
+f3,marijuana,,share,72.7,Army (SEDENA),2019 to 2022
+f3,meth,,share,54.4,Army (SEDENA),2013 to 2018
+f3,meth,,share,76.1,Army (SEDENA),2019 to 2022
+f3,cocaine,,share,55.1,Navy (SEMAR),2013 to 2018
+f3,cocaine,,share,50.2,Navy (SEMAR),2019 to 2022
+f3,heroin,,share,0.8,Navy (SEMAR),2013 to 2018
+f3,heroin,,share,3,Navy (SEMAR),2019 to 2022
+f3,marijuana,,share,8.1,Navy (SEMAR),2013 to 2018
+f3,marijuana,,share,9.8,Navy (SEMAR),2019 to 2022
+f3,meth,,share,36.1,Navy (SEMAR),2013 to 2018
+f3,meth,,share,17.2,Navy (SEMAR),2019 to 2022
+f3,cocaine,,share,13.3,Federal Police / Guardia Nacional,2013 to 2018
+f3,cocaine,,share,6.1,Federal Police / Guardia Nacional,2019 to 2022
+f3,fentanyl,,share,9,Federal Police / Guardia Nacional,2019 to 2022
+f3,heroin,,share,33.7,Federal Police / Guardia Nacional,2013 to 2018
+f3,heroin,,share,22.7,Federal Police / Guardia Nacional,2019 to 2022
+f3,marijuana,,share,24.4,Federal Police / Guardia Nacional,2013 to 2018
+f3,marijuana,,share,17.6,Federal Police / Guardia Nacional,2019 to 2022
+f3,meth,,share,9.5,Federal Police / Guardia Nacional,2013 to 2018
+f3,meth,,share,6.7,Federal Police / Guardia Nacional,2019 to 2022
 f4,fentanyl,2018,"kg, national total",362.024,"",""
 f4,fentanyl,2019,"kg, national total",213.441,"",""
 f4,fentanyl,2020,"kg, national total",284.494,"",""
@@ -487,3 +501,86 @@ f5,marijuana,15,"used, agrees",0,Federal Police / GN,"Compiled file, GN column"
 f5,meth,2,differs,217.4,Federal Police / GN,"Guardia Nacional, specialized units"
 f5,meth,2,differs,86.3,Federal Police / GN,"Guardia Nacional, state coordinations"
 f5,meth,14,"used, agrees",0,Federal Police / GN,"Compiled file, GN column"
+f5ex,marijuana,2005,Register (transparency answer),376626.476,army_marijuana,""
+f5ex,marijuana,2006,Register (transparency answer),312182.796,army_marijuana,""
+f5ex,marijuana,2007,Register (transparency answer),590765.638,army_marijuana,""
+f5ex,marijuana,2008,Register (transparency answer),477286.363,army_marijuana,""
+f5ex,marijuana,2009,Register (transparency answer),717247.395,army_marijuana,""
+f5ex,marijuana,2010,Register (transparency answer),866236.583,army_marijuana,""
+f5ex,marijuana,2011,Register (transparency answer),758993.336,army_marijuana,""
+f5ex,marijuana,2012,Register (transparency answer),570530.829,army_marijuana,""
+f5ex,marijuana,2013,Register (transparency answer),366792.612,army_marijuana,""
+f5ex,marijuana,2014,Register (transparency answer),365210.298,army_marijuana,""
+f5ex,marijuana,2015,Register (transparency answer),461780.868,army_marijuana,""
+f5ex,marijuana,2016,Register (transparency answer),255381.594,army_marijuana,""
+f5ex,marijuana,2017,Register (transparency answer),184433.766,army_marijuana,""
+f5ex,marijuana,2018,Register (transparency answer),118912.923,army_marijuana,""
+f5ex,marijuana,2019,Register (transparency answer),112728.752,army_marijuana,""
+f5ex,marijuana,2020,Register (transparency answer),114405.806,army_marijuana,""
+f5ex,marijuana,2021,Register (transparency answer),52935.164,army_marijuana,""
+f5ex,marijuana,2022,Register (transparency answer),46780.844,army_marijuana,""
+f5ex,marijuana,2005,President's report,1638200,army_marijuana,""
+f5ex,marijuana,2006,President's report,1748900,army_marijuana,""
+f5ex,marijuana,2007,President's report,2070100,army_marijuana,""
+f5ex,marijuana,2008,President's report,1532400,army_marijuana,""
+f5ex,marijuana,2009,President's report,1943000,army_marijuana,""
+f5ex,marijuana,2010,President's report,2013300,army_marijuana,""
+f5ex,marijuana,2011,President's report,1655100,army_marijuana,""
+f5ex,marijuana,2012,President's report,1192800,army_marijuana,""
+f5ex,marijuana,2013,President's report,752700,army_marijuana,""
+f5ex,marijuana,2014,President's report,685500,army_marijuana,""
+f5ex,marijuana,2015,President's report,1153700,army_marijuana,""
+f5ex,marijuana,2016,President's report,758000,army_marijuana,""
+f5ex,marijuana,2017,President's report,372800,army_marijuana,""
+f5ex,marijuana,2018,President's report,229700,army_marijuana,""
+f5ex,marijuana,2019,President's report,181400,army_marijuana,""
+f5ex,marijuana,2020,President's report,173600,army_marijuana,""
+f5ex,marijuana,2021,President's report,69600,army_marijuana,""
+f5ex,marijuana,2022,President's report,59700,army_marijuana,""
+f5ex,marijuana,2023,President's report,41200,army_marijuana,""
+f5ex,marijuana,2014,Yearly public sheets,684198,army_marijuana,""
+f5ex,marijuana,2015,Yearly public sheets,1116998,army_marijuana,""
+f5ex,marijuana,2016,Yearly public sheets,745462,army_marijuana,""
+f5ex,marijuana,2017,Yearly public sheets,372848,army_marijuana,""
+f5ex,marijuana,2018,Yearly public sheets,229680,army_marijuana,""
+f5ex,marijuana,2019,Yearly public sheets,188976,army_marijuana,""
+f5ex,marijuana,2020,Yearly public sheets,203895,army_marijuana,""
+f5ex,marijuana,2021,Yearly public sheets,71097,army_marijuana,""
+f5ex,marijuana,2022,Yearly public sheets,59957,army_marijuana,""
+f5ex,marijuana,2023,Yearly public sheets,52502,army_marijuana,""
+f5ex,marijuana,2024,Yearly public sheets,50104,army_marijuana,""
+f5ex,cocaine,2007,Register (transparency answer),29341.803,navy_cocaine,""
+f5ex,cocaine,2008,Register (transparency answer),13918.962,navy_cocaine,""
+f5ex,cocaine,2009,Register (transparency answer),15314.185,navy_cocaine,""
+f5ex,cocaine,2010,Register (transparency answer),7807.832,navy_cocaine,""
+f5ex,cocaine,2011,Register (transparency answer),3009.036,navy_cocaine,""
+f5ex,cocaine,2012,Register (transparency answer),482.978,navy_cocaine,""
+f5ex,cocaine,2013,Register (transparency answer),1581.21,navy_cocaine,""
+f5ex,cocaine,2014,Register (transparency answer),4052.627,navy_cocaine,""
+f5ex,cocaine,2015,Register (transparency answer),2497.988,navy_cocaine,""
+f5ex,cocaine,2016,Register (transparency answer),8433.805,navy_cocaine,""
+f5ex,cocaine,2017,Register (transparency answer),7147.038,navy_cocaine,""
+f5ex,cocaine,2018,Register (transparency answer),14057.328,navy_cocaine,""
+f5ex,cocaine,2019,Register (transparency answer),6882.04,navy_cocaine,""
+f5ex,cocaine,2020,Register (transparency answer),9802.767,navy_cocaine,""
+f5ex,cocaine,2021,Register (transparency answer),6080.22,navy_cocaine,""
+f5ex,cocaine,2022,Register (transparency answer),29362.084,navy_cocaine,""
+f5ex,cocaine,2005,President's report,21011.4,navy_cocaine,""
+f5ex,cocaine,2006,President's report,10775,navy_cocaine,""
+f5ex,cocaine,2007,President's report,2593.5,navy_cocaine,""
+f5ex,cocaine,2008,President's report,12789.4,navy_cocaine,""
+f5ex,cocaine,2009,President's report,15174.7,navy_cocaine,""
+f5ex,cocaine,2010,President's report,3138.1,navy_cocaine,""
+f5ex,cocaine,2011,President's report,1374.3,navy_cocaine,""
+f5ex,cocaine,2012,President's report,155.7,navy_cocaine,""
+f5ex,cocaine,2013,President's report,542.8,navy_cocaine,""
+f5ex,cocaine,2014,President's report,1923.1,navy_cocaine,""
+f5ex,cocaine,2015,President's report,36.9,navy_cocaine,""
+f5ex,cocaine,2016,President's report,4154,navy_cocaine,""
+f5ex,cocaine,2017,President's report,5882,navy_cocaine,""
+f5ex,cocaine,2018,President's report,10718.2,navy_cocaine,""
+f5ex,cocaine,2019,President's report,2992.1,navy_cocaine,""
+f5ex,cocaine,2020,President's report,1012.1,navy_cocaine,""
+f5ex,cocaine,2021,President's report,3756.6,navy_cocaine,""
+f5ex,cocaine,2022,President's report,27036.9,navy_cocaine,""
+f5ex,cocaine,2023,President's report,49539.8,navy_cocaine,""
