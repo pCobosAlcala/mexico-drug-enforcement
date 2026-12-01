@@ -1,0 +1,1010 @@
+panel,panel_label,drug,unit,year,amount,source,label,rank,partial
+fgr,FGR (federal prosecutors),cocaine,kg,2006,21357.18,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2007,48044.76,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2008,19563.41,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2009,21546.61,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2010,9893.41,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2011,11319.25,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2012,3417.83,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2013,6890.6,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2014,4834.69,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2015,9606.04,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2016,13046.216,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),cocaine,kg,2017,11996.223,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),cocaine,kg,2018,16489.829,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),cocaine,kg,2019,11046.61,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),cocaine,kg,2020,4862.84,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2021,3615.311,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),cocaine,kg,2022,21070,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),cocaine,kg,2023,38877.09,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),cocaine,kg,2024,40358.76,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),fentanyl,kg,2015,31.51,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,kg,2016,11.602,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,kg,2017,6.689,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,kg,2018,99.222,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,kg,2019,179.125,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),fentanyl,kg,2020,323.82,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),fentanyl,kg,2021,796.963,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,kg,2022,748,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),fentanyl,kg,2023,1198.02,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),fentanyl,kg,2024,487.01,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),fentanyl,litres,2019,3.31,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,litres,2020,12.029,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,litres,2021,38.095,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,litres,2022,28.09,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,1
+fgr,FGR (federal prosecutors),fentanyl,pills,2015,19068,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,pills,2016,5450,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,pills,2017,3147,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,pills,2018,112060,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,pills,2019,533052,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),fentanyl,pills,2020,1578885,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,pills,2021,5133050,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,0
+fgr,FGR (federal prosecutors),fentanyl,pills,2022,14176148,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),fentanyl,pills,2023,18835655,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),fentanyl,pills,2024,5829490,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),hashish,kg,2016,5.36,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),hashish,kg,2017,6.983,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),hashish,kg,2018,2.332,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),hashish,kg,2019,8.95,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),hashish,kg,2023,2.95,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),hashish,kg,2024,1.09,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),heroin,kg,2006,333.85,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2007,317.26,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2008,296.03,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2009,285.96,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2010,373.6,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2011,693.57,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2012,249.74,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2013,376.22,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2014,468.64,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2015,667.8,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2016,468.736,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),heroin,kg,2017,320.201,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),heroin,kg,2018,491.812,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),heroin,kg,2019,374.442,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),heroin,kg,2020,210.03,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2021,307.311,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),heroin,kg,2022,170,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),heroin,kg,2023,72.86,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),heroin,kg,2024,123.48,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),lsd,kg,2016,0.018,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),lsd,kg,2017,0,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),lsd,kg,2019,1.016,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),lsd,kg,2022,4,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),lsd,kg,2023,1.01,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),lsd,kg,2024,0.28,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana,kg,2006,1902318.94,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2007,2215014.98,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2008,1684073.16,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2009,2094695.81,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2010,2313566.95,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2011,1799985.83,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2012,1310833.6,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2013,979105.74,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2014,878775.49,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2015,1297007.68,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2016,911189.127,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana,kg,2017,399617.887,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana,kg,2018,206043.384,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana,kg,2019,218503.48,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana,kg,2020,101846.14,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2021,452242,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),marijuana,kg,2022,70843,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana,kg,2023,72143.33,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana,kg,2024,68793,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana_plant,kg,2024,7245,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana_seed,kg,2016,3704.854,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana_seed,kg,2017,1716.004,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana_seed,kg,2018,591.092,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana_seed,kg,2019,232.9,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana_seed,kg,2022,100,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana_seed,kg,2023,67.21,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),marijuana_seed,kg,2024,57.4,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,kg,2016,0.286,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,kg,2017,0.019,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,kg,2018,0.606,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,kg,2019,0.537,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,kg,2023,0.006,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,kg,2024,0.79,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,pills,2016,4277,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,pills,2017,1600,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,pills,2018,2414,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,pills,2019,770,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,pills,2022,10,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,pills,2023,30,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mda,pills,2024,155,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,kg,2016,1.177,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,kg,2017,1.456,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,kg,2018,0.351,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,kg,2019,0.046,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,kg,2023,0.86,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,kg,2024,0.23,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,pills,2016,3094,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,pills,2017,85,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,pills,2018,228,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,pills,2019,1774,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,pills,2022,265,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,pills,2023,2490,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),mdma,pills,2024,1919,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,kg,2006,753.46,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2007,805.04,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2008,223.83,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2009,8009.3,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2010,12934.8,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2011,30831.36,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2012,33204.44,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2013,15107.75,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2014,25172.5,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2015,37698.05,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2016,29532.193,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,kg,2017,10328.423,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,kg,2018,17554.706,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,kg,2019,19822.62,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,kg,2020,22139.03,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2021,37761.9,alejandro_consolidated|FGR,"Compiled file, FGR column",3,0
+fgr,FGR (federal prosecutors),meth,kg,2022,22383,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,kg,2023,18284.97,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,kg,2024,15829.76,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,pills,2016,2954,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,pills,2017,200,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,pills,2018,306,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,pills,2019,3489,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,pills,2022,503,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,pills,2023,391,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),meth,pills,2024,722,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),morphine,kg,2016,4.826,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),morphine,kg,2017,5.565,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),morphine,kg,2018,0.005,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),morphine,kg,2019,3.637,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),morphine,kg,2022,1,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),morphine,kg,2023,2.67,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),morphine,kg,2024,0.13,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),opium_gum,kg,2016,234.727,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),opium_gum,kg,2017,763.878,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),opium_gum,kg,2018,337.217,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),opium_gum,kg,2019,358.355,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),opium_gum,kg,2022,42,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),opium_gum,kg,2023,61.5,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),opium_gum,kg,2024,304.27,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),poppy_seed,kg,2016,1391.239,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),poppy_seed,kg,2017,1167.423,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),poppy_seed,kg,2018,529.439,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),poppy_seed,kg,2019,201.458,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),poppy_seed,kg,2022,141,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),poppy_seed,kg,2023,184.66,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),poppy_seed,kg,2024,8.03,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),psychotropics,pills,2016,55367,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),psychotropics,pills,2017,68882,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),psychotropics,pills,2018,59022.3,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),psychotropics,pills,2019,395981,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),psychotropics,pills,2022,55614,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),psychotropics,pills,2023,57379,fgr_cnpjf,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),psychotropics,pills,2024,60744,fgr_cnpjf,INEGI census of the FGR,1,0
+national,National total,cocaine,kg,2000,23200,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2001,30000,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2002,12600,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2003,21200,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2004,26800,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2005,30800,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2006,21300,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2007,48000,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2008,19600,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2009,21500,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2010,9900,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2011,11300,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2012,3400,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2013,6500,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2014,4700,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,cocaine,kg,2015,8099.743,unodc,UNODC questionnaire,1,0
+national,National total,cocaine,kg,2016,12970.193,unodc,UNODC questionnaire,1,0
+national,National total,cocaine,kg,2017,11997.538,unodc,UNODC questionnaire,1,0
+national,National total,cocaine,kg,2018,16489.829,unodc,UNODC questionnaire,1,0
+national,National total,cocaine,kg,2019,12430.311,unodc,UNODC questionnaire,1,0
+national,National total,cocaine,kg,2020,21151.66,unodc,UNODC questionnaire,1,0
+national,National total,cocaine,kg,2021,15001.171,unodc,UNODC questionnaire,1,0
+national,National total,cocaine,kg,2022,21068.926,unodc,UNODC questionnaire,1,0
+national,National total,cocaine,kg,2023,38882.392,unodc,UNODC questionnaire,1,0
+national,National total,cocaine,kg,2024,51099.42,unodc,UNODC questionnaire,1,0
+national,National total,fentanyl,kg,2018,362.024,unodc,UNODC questionnaire,1,0
+national,National total,fentanyl,kg,2019,213.441,unodc,UNODC questionnaire,1,0
+national,National total,fentanyl,kg,2020,284.494,unodc,UNODC questionnaire,1,0
+national,National total,fentanyl,kg,2021,1284.067,unodc,UNODC questionnaire,1,0
+national,National total,fentanyl,kg,2022,1456.614,unodc,UNODC questionnaire,1,0
+national,National total,fentanyl,kg,2023,1198.024,unodc,UNODC questionnaire,1,0
+national,National total,fentanyl,kg,2024,781.572,unodc,UNODC questionnaire,1,0
+national,National total,hashish,kg,2015,11.631,unodc,UNODC questionnaire,1,0
+national,National total,hashish,kg,2016,4.38,unodc,UNODC questionnaire,1,0
+national,National total,hashish,kg,2017,6.991,unodc,UNODC questionnaire,1,0
+national,National total,hashish,kg,2018,2.332,unodc,UNODC questionnaire,1,0
+national,National total,hashish,kg,2019,8.941,unodc,UNODC questionnaire,1,0
+national,National total,hashish,kg,2020,12.73,unodc,UNODC questionnaire,1,0
+national,National total,heroin,kg,2000,299.1,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2001,269.6,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2002,282.7,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2003,306.2,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2004,302.4,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2005,461.7,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2006,333.8,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2007,317.2,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2008,296,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2009,286,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2010,373.6,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2011,696.6,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2012,246.6,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2013,424.5,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2014,421.3,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,heroin,kg,2015,546.094,unodc,UNODC questionnaire,1,0
+national,National total,heroin,kg,2016,486.654,unodc,UNODC questionnaire,1,0
+national,National total,heroin,kg,2017,321.063,unodc,UNODC questionnaire,1,0
+national,National total,heroin,kg,2018,491.812,unodc,UNODC questionnaire,1,0
+national,National total,heroin,kg,2019,408.7,unodc,UNODC questionnaire,1,0
+national,National total,heroin,kg,2020,286.14,unodc,UNODC questionnaire,1,0
+national,National total,heroin,kg,2021,281.665,unodc,UNODC questionnaire,1,0
+national,National total,heroin,kg,2022,170.171,unodc,UNODC questionnaire,1,0
+national,National total,heroin,kg,2023,72.86,unodc,UNODC questionnaire,1,0
+national,National total,heroin,kg,2024,123.475,unodc,UNODC questionnaire,1,0
+national,National total,lsd,kg,2015,0.006,unodc,UNODC questionnaire,1,0
+national,National total,lsd,kg,2017,0,unodc,UNODC questionnaire,1,0
+national,National total,lsd,kg,2018,0.052,unodc,UNODC questionnaire,1,0
+national,National total,lsd,kg,2019,1.016,unodc,UNODC questionnaire,1,0
+national,National total,lsd,kg,2020,2.147,unodc,UNODC questionnaire,1,0
+national,National total,lsd,kg,2021,0.015,unodc,UNODC questionnaire,1,0
+national,National total,lsd,kg,2022,4.1,unodc,UNODC questionnaire,1,0
+national,National total,lsd,kg,2023,1.01,unodc,UNODC questionnaire,1,0
+national,National total,lsd,kg,2024,0.278,unodc,UNODC questionnaire,1,0
+national,National total,marijuana,kg,2000,2050800,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2001,1839400,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2002,1633300,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2003,2247800,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2004,2208400,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2005,1795700,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2006,1902100,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2007,2213400,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2008,1684000,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2009,2094700,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2010,2313400,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2011,1798900,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2012,1310700,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2013,972600,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2014,872300,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,marijuana,kg,2015,1246996.156,unodc,UNODC questionnaire,1,0
+national,National total,marijuana,kg,2016,844733.3,unodc,UNODC questionnaire,1,0
+national,National total,marijuana,kg,2017,403771.93,unodc,UNODC questionnaire,1,0
+national,National total,marijuana,kg,2018,233880.284,unodc,UNODC questionnaire,1,0
+national,National total,marijuana,kg,2019,219376.2,unodc,UNODC questionnaire,1,0
+national,National total,marijuana,kg,2020,158549.94,unodc,UNODC questionnaire,1,0
+national,National total,marijuana,kg,2021,91679.852,unodc,UNODC questionnaire,1,0
+national,National total,marijuana,kg,2022,70841.797,unodc,UNODC questionnaire,1,0
+national,National total,marijuana,kg,2023,72872.902,unodc,UNODC questionnaire,1,0
+national,National total,marijuana,kg,2024,71538.35,unodc,UNODC questionnaire,1,0
+national,National total,marijuana_seed,kg,2015,3490.786,unodc,UNODC questionnaire,1,0
+national,National total,marijuana_seed,kg,2016,3370.359,unodc,UNODC questionnaire,1,0
+national,National total,marijuana_seed,kg,2017,1716.024,unodc,UNODC questionnaire,1,0
+national,National total,marijuana_seed,kg,2018,609.092,unodc,UNODC questionnaire,1,0
+national,National total,marijuana_seed,kg,2019,235.4,unodc,UNODC questionnaire,1,0
+national,National total,marijuana_seed,kg,2020,316.93,unodc,UNODC questionnaire,1,0
+national,National total,marijuana_seed,kg,2021,108.985,unodc,UNODC questionnaire,1,0
+national,National total,marijuana_seed,kg,2022,100.16,unodc,UNODC questionnaire,1,0
+national,National total,marijuana_seed,kg,2023,67.209,unodc,UNODC questionnaire,1,0
+national,National total,marijuana_seed,kg,2024,57.402,unodc,UNODC questionnaire,1,0
+national,National total,mdma,kg,2015,0.619,unodc,UNODC questionnaire,1,0
+national,National total,mdma,kg,2016,1.95,unodc,UNODC questionnaire,1,0
+national,National total,mdma,kg,2017,1.48,unodc,UNODC questionnaire,1,0
+national,National total,mdma,kg,2018,0.351,unodc,UNODC questionnaire,1,0
+national,National total,mdma,kg,2019,0.5,unodc,UNODC questionnaire,1,0
+national,National total,mdma,kg,2020,0.63,unodc,UNODC questionnaire,1,0
+national,National total,mdma,kg,2021,0.806,unodc,UNODC questionnaire,1,0
+national,National total,mdma,kg,2022,0.292,unodc,UNODC questionnaire,1,0
+national,National total,mdma,kg,2023,1.482,unodc,UNODC questionnaire,1,0
+national,National total,mdma,kg,2024,0.732,unodc,UNODC questionnaire,1,0
+national,National total,meth,kg,2015,23555.039,unodc,UNODC questionnaire,1,0
+national,National total,meth,kg,2016,34766.953,unodc,UNODC questionnaire,1,0
+national,National total,meth,kg,2017,23374.482,unodc,UNODC questionnaire,1,0
+national,National total,meth,kg,2018,33865.286,unodc,UNODC questionnaire,1,0
+national,National total,meth,kg,2019,32026.672,unodc,UNODC questionnaire,1,0
+national,National total,meth,kg,2020,18905.03,unodc,UNODC questionnaire,1,0
+national,National total,meth,kg,2021,41336.877,unodc,UNODC questionnaire,1,0
+national,National total,meth,kg,2022,37060.781,unodc,UNODC questionnaire,1,0
+national,National total,meth,kg,2023,64217.541,unodc,UNODC questionnaire,1,0
+national,National total,meth,kg,2024,22161.438,unodc,UNODC questionnaire,1,0
+national,National total,morphine,kg,2015,80,unodc,UNODC questionnaire,1,0
+national,National total,morphine,kg,2016,49.827,unodc,UNODC questionnaire,1,0
+national,National total,morphine,kg,2017,5.604,unodc,UNODC questionnaire,1,0
+national,National total,morphine,kg,2018,0.105,unodc,UNODC questionnaire,1,0
+national,National total,morphine,kg,2019,443.708,unodc,UNODC questionnaire,1,0
+national,National total,opium_gum,kg,2000,469.4,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2001,516.5,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2002,309.9,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2003,198.5,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2004,464.7,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2005,276,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2006,123.5,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2007,307.6,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2008,217.6,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2009,816.3,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2010,1195.3,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2011,1451.9,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2012,1615.3,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2013,240.6,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2014,1633.3,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2015,1306.115,unodc,UNODC questionnaire,1,0
+national,National total,opium_gum,kg,2016,225.882,unodc,UNODC questionnaire,1,0
+national,National total,opium_gum,kg,2017,942.878,unodc,UNODC questionnaire,1,0
+national,National total,opium_gum,kg,2018,337.217,unodc,UNODC questionnaire,1,0
+national,National total,opium_gum,kg,2019,358.355,unodc,UNODC questionnaire,1,0
+national,National total,opium_gum,kg,2020,71.4,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,opium_gum,kg,2021,90.191,unodc,UNODC questionnaire,1,0
+national,National total,opium_gum,kg,2022,42.332,unodc,UNODC questionnaire,1,0
+national,National total,opium_gum,kg,2023,61.469,unodc,UNODC questionnaire,1,0
+national,National total,opium_gum,kg,2024,306.256,unodc,UNODC questionnaire,1,0
+national,National total,other,kg,2015,300.641,unodc,UNODC questionnaire,1,0
+national,National total,other,kg,2016,14.742,unodc,UNODC questionnaire,1,0
+national,National total,other,kg,2017,1.298,unodc,UNODC questionnaire,1,0
+national,National total,other,kg,2018,3.311,unodc,UNODC questionnaire,1,0
+national,National total,other,kg,2019,2.467,unodc,UNODC questionnaire,1,0
+national,National total,other,kg,2020,0.26,unodc,UNODC questionnaire,1,0
+national,National total,other,kg,2021,15.248,unodc,UNODC questionnaire,1,0
+national,National total,poppy_plant,kg,2015,17947.5,unodc,UNODC questionnaire,1,0
+national,National total,poppy_plant,kg,2016,16401,unodc,UNODC questionnaire,1,0
+national,National total,poppy_plant,kg,2017,20187.3,unodc,UNODC questionnaire,1,0
+national,National total,poppy_plant,kg,2019,7669.7,unodc,UNODC questionnaire,1,0
+national,National total,psychotropics,pills,2000,3418369,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2001,8350246,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2002,5343064,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2003,8414323,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2004,21631745,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2005,11360933,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2006,3364815,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2007,2657002,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2008,31848106,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2009,9106275,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2010,17382432,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2011,1026293,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2012,221677,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2013,1227543,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2014,421011,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2015,7784428,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2016,56547,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2017,74903,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2018,59061,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2019,395981,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2020,128816,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2021,36505,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2022,57722,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2023,79885,informe_esfuerzo,"President's report, all-agency table",2,0
+national,National total,psychotropics,pills,2024,53013,informe_esfuerzo,"President's report, all-agency table",2,1
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2006,0.002,alejandro_consolidated|GN,"Compiled file, GN column",7,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2007,24657.749,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2008,2929.065,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2009,2267.568,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2010,1181.96,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2011,2190.842,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2012,359.937,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2013,2038.525,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2014,460.366,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2015,1875.812,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2016,1144.966,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2017,1140.112,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2018,2465.602,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2019,1715.21,alejandro_consolidated|GN,"Compiled file, GN column",7,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2020,1041.407,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2021,2252.278,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2022,1343.117,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2023,2087.7,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2024,2960.63,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,kg,2025,8762.82,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",cocaine,pills,2025,1188,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,kg,2019,63.252,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,1
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,kg,2020,48.928,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,kg,2021,168.058,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,kg,2022,71.113,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,kg,2023,211.61,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,kg,2024,127.915,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,kg,2025,295.3,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,litres,2020,20,gn_insight_fentanyl,Guardia Nacional fentanyl request,5,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,litres,2025,0.01,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,pills,2019,218059,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,1
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,pills,2020,164072,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,pills,2021,557218,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,pills,2022,29596,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,pills,2023,7414,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",fentanyl,pills,2025,361064,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",hashish,kg,2019,42.271,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,1
+pfgn,"Federal Police, then Guardia Nacional",hashish,kg,2020,19.819,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",hashish,kg,2021,11.62,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",hashish,kg,2024,1.58,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",hashish,kg,2025,5.86,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",hashish,litres,2024,0.46,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",hashish,pills,2025,28,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2007,227.059,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2008,80.294,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2009,138.405,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2010,82.697,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2011,167.128,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2012,83.398,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2013,250.534,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2014,88.977,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2015,113.87,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2016,212.533,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2017,225.117,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2018,137.625,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2019,76.689,alejandro_consolidated|GN,"Compiled file, GN column",7,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2020,130.854,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2021,86.107,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2022,44.341,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2023,1.85,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,kg,2024,21.9,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",heroin,pills,2025,11,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",lsd,kg,2019,0.006,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,1
+pfgn,"Federal Police, then Guardia Nacional",lsd,kg,2020,0.171,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",lsd,kg,2023,0.12,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",lsd,kg,2024,0.05,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",lsd,kg,2025,0.23,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",lsd,pills,2025,2613,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2006,2885.688,alejandro_consolidated|GN,"Compiled file, GN column",7,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2007,169349.087,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2008,162039.104,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2009,51408.517,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2010,94590.028,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2011,55990.629,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2012,50362.004,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2013,99001.692,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2014,114701.761,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2015,111201.581,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2016,148392.835,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2017,93416.67,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2018,66733.426,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2019,12271.839,alejandro_consolidated|GN,"Compiled file, GN column",7,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2020,42085.595,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2021,15538.426,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2022,9063.4,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2023,5976.16,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2024,12425.051,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,kg,2025,30093.18,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,litres,2024,1594.15,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,litres,2025,207.21,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana,pills,2025,4638,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana_plant,kg,2019,0.35,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,1
+pfgn,"Federal Police, then Guardia Nacional",marijuana_plant,kg,2023,892.36,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana_seed,kg,2019,7.617,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,1
+pfgn,"Federal Police, then Guardia Nacional",marijuana_seed,kg,2020,2.591,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana_seed,kg,2021,8,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",marijuana_seed,kg,2025,34.63,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",mda,kg,2024,0.279,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",mda,kg,2025,0.2,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",mda,pills,2025,2624,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",mdma,kg,2021,0.771,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",mdma,kg,2023,0.11,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",mdma,pills,2021,1,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",mdma,pills,2022,1,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",mdma,pills,2023,98,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2006,0.52,alejandro_consolidated|GN,"Compiled file, GN column",7,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2007,495.103,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2008,50.75,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2009,321.922,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2010,780.537,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2011,3704.031,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2012,721.993,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2013,2240.101,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2014,2858.668,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2015,2169.129,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2016,2821.235,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2017,3144.805,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2018,7003.042,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2019,2766.207,alejandro_consolidated|GN,"Compiled file, GN column",7,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2020,1364.253,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2021,4747.494,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2022,712.082,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2023,1645.61,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2024,4802.47,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,kg,2025,28407.61,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,litres,2024,405,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,litres,2025,8028.75,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,pills,2019,20686,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,1
+pfgn,"Federal Police, then Guardia Nacional",meth,pills,2020,1115,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,pills,2021,1460,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,pills,2022,82,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,pills,2023,371,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",meth,pills,2025,430,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",morphine,kg,2021,2.056,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",opium_gum,kg,2019,342.376,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,1
+pfgn,"Federal Police, then Guardia Nacional",opium_gum,kg,2020,78.381,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",opium_gum,kg,2021,46,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",opium_gum,kg,2024,1.57,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",opium_gum,kg,2025,208.58,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2006,5,pf_folio|PF,Federal Police register,1,1
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2007,11535.925,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2008,8114.127,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2009,1678.414,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2010,105.776,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2011,136.363,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2012,69.228,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2013,264.118,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2014,165.076,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2015,1682.625,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2016,974.612,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2017,734.726,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2018,267.459,pf_folio|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2019,630.101,pf_folio|PF,Federal Police register,1,1
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2020,2752.88,gn_anexo1,"Guardia Nacional, specialized units",3,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2021,326.438,gn_anexo1,"Guardia Nacional, specialized units",3,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2024,248.283,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",other,kg,2025,6249.89,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",other,litres,2024,6.92,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",other,litres,2025,860.74,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",other,pills,2025,6551,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",poppy_plant,kg,2020,13,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",poppy_plant,kg,2025,23.63,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",poppy_plant,pills,2024,72,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",poppy_seed,kg,2021,0.97,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",poppy_seed,kg,2025,4,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",psychotropics,kg,2025,0.14,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",psychotropics,pills,2019,1124,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,1
+pfgn,"Federal Police, then Guardia Nacional",psychotropics,pills,2020,34567,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",psychotropics,pills,2021,7968,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+pfgn,"Federal Police, then Guardia Nacional",psychotropics,pills,2023,66830,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,0
+sedena,SEDENA (army),cocaine,kg,1990,2014.185,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,1991,6742.203,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,1992,1484.436,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,1993,2721.697,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,1994,624.451,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,1995,1753.645,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,1996,5061.31,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,1997,4857.548,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,1998,9549.74,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,1999,4878.98,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2000,3198.038,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2001,6358.738,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2002,5699.97,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2003,7859.41,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2004,7193.257,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2005,9227.585,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2006,7234.71,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2007,18460.776,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2008,4063.266,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2009,3256.252,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2010,2579.762,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2011,6981.854,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2012,2590.981,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2013,3051.132,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2014,1313.266,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2015,5616.76,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2016,2937.764,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2017,4615.178,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2018,4139.409,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2019,10610.843,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2020,15400.101,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2021,7640.717,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2022,11796.353,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,kg,2023,7493.599,sedena_gitoc,GI-TOC tables,2,0
+sedena,SEDENA (army),cocaine,kg,2024,10739,sedena_yearly_sheets,Yearly public sheets,3,0
+sedena,SEDENA (army),cocaine,kg,2025,10185,sedena_yearly_sheets,Yearly public sheets,3,0
+sedena,SEDENA (army),cocaine,kg,2026,5899,sedena_yearly_sheets,Yearly public sheets,3,1
+sedena,SEDENA (army),cocaine,pills,2023,117,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),cocaine,pills,2024,201,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),fentanyl,ampoules,2018,270,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,ampoules,2019,521,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,ampoules,2020,982,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,ampoules,2021,2070,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,ampoules,2023,33,sedena_gitoc,GI-TOC tables,2,0
+sedena,SEDENA (army),fentanyl,ampoules,2024,72,sedena_gitoc,GI-TOC tables,2,1
+sedena,SEDENA (army),fentanyl,kg,2013,0.454,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,kg,2015,15.931,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,kg,2016,10.6,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,kg,2017,102.381,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,kg,2018,340.736,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,kg,2019,136.09,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,kg,2020,418.8,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,kg,2021,984.099,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,kg,2022,1371.005,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,kg,2023,1499.191,sedena_gitoc,GI-TOC tables,2,0
+sedena,SEDENA (army),fentanyl,kg,2024,340.797,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),fentanyl,kg,2025,2,sedena_alejandro,Municipal extract,4,1
+sedena,SEDENA (army),fentanyl,pills,2017,35974,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,pills,2018,266819,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,pills,2019,396632,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,pills,2020,2440905,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,pills,2021,7524657,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,pills,2022,7530770,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),fentanyl,pills,2023,11639518,sedena_gitoc,GI-TOC tables,2,0
+sedena,SEDENA (army),fentanyl,pills,2024,5223487,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),fentanyl,pills,2025,1000,sedena_alejandro,Municipal extract,4,1
+sedena,SEDENA (army),heroin,kg,1990,1.035,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,1992,0.545,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,1995,0.94,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,1996,2.871,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,1997,0.588,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,1998,0.215,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,1999,4.755,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2000,4.069,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2001,62.141,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2002,50.885,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2003,37.992,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2004,117.391,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2005,124.16,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2006,91.462,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2007,123.756,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2008,203.751,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2009,74.78,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2010,144.013,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2011,378.305,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2012,91.946,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2013,182.244,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2014,293.468,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2015,421.827,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2016,318.278,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2017,312.954,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2018,470.591,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2019,276.308,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2020,322.67,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2021,329.828,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2022,175.059,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,kg,2023,108.255,sedena_gitoc,GI-TOC tables,2,0
+sedena,SEDENA (army),heroin,kg,2024,59,sedena_yearly_sheets,Yearly public sheets,3,0
+sedena,SEDENA (army),heroin,kg,2025,120,sedena_yearly_sheets,Yearly public sheets,3,0
+sedena,SEDENA (army),heroin,kg,2026,84,sedena_yearly_sheets,Yearly public sheets,3,1
+sedena,SEDENA (army),heroin,pills,2018,1120,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),marijuana,kg,1990,60997.854,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,1991,7457.216,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,1992,12475.158,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,1993,9458.501,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,1994,17169.671,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,1995,80417.61,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,1996,132296.991,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,1997,226619.798,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,1998,215899.429,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,1999,313796.368,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2000,454629.905,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2001,858984.448,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2002,373006.537,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2003,443511.075,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2004,471789.59,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2005,376626.476,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2006,312182.796,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2007,590765.638,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2008,477286.363,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2009,717247.395,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2010,866236.583,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2011,758993.336,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2012,570530.829,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2013,366792.612,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2014,365210.298,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2015,461780.868,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2016,255381.594,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2017,184433.766,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2018,118912.923,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2019,112728.752,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2020,114405.806,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2021,52935.164,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2022,46780.844,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana,kg,2023,41456.697,sedena_gitoc,GI-TOC tables,2,0
+sedena,SEDENA (army),marijuana,kg,2024,40610.97,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),marijuana,kg,2025,798.526,sedena_alejandro,Municipal extract,4,1
+sedena,SEDENA (army),marijuana_seed,kg,1990,553.531,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,1991,223.873,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,1992,153.338,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,1993,73.859,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,1994,112.25,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,1995,284.458,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,1996,270.837,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,1997,499.174,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,1998,1142.259,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,1999,679.079,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2000,2536.514,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2001,1628.717,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2002,367.61,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2003,347.097,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2004,395.802,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2005,134.423,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2006,552.055,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2007,907.268,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2008,1596.697,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2009,3274.816,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2010,3423.821,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2011,3309.554,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2012,2091.784,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2013,498.782,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2014,384.39,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2015,615.99,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2016,1115.958,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2017,478.214,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2018,100.712,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2019,82.572,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2020,218.117,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2021,147.238,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2022,85.203,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),marijuana_seed,kg,2023,61.332,sedena_gitoc,GI-TOC tables,2,0
+sedena,SEDENA (army),marijuana_seed,kg,2024,62.885,sedena_gitoc,GI-TOC tables,2,1
+sedena,SEDENA (army),meth,kg,2000,8.65,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2001,4.5,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2003,109.994,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2004,253.888,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2005,363.465,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2006,2895.619,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2007,213.624,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2008,81.251,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2009,7505.492,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2010,11873.18,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2011,29600.378,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2012,30626.039,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2013,11220.428,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2014,17564.848,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2015,35153.476,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2016,27561.608,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2017,7534.55,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2018,17388.061,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2019,14514.268,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2020,17100.581,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2021,37495.995,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2022,39070.46,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,kg,2023,32938.267,sedena_gitoc,GI-TOC tables,2,0
+sedena,SEDENA (army),meth,kg,2024,19847,sedena_yearly_sheets,Yearly public sheets,3,0
+sedena,SEDENA (army),meth,kg,2025,57639,sedena_yearly_sheets,Yearly public sheets,3,0
+sedena,SEDENA (army),meth,kg,2026,18027,sedena_yearly_sheets,Yearly public sheets,3,1
+sedena,SEDENA (army),meth,pills,2016,1027,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),meth,pills,2018,440,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),meth,pills,2019,18837,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),meth,pills,2020,853,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),meth,pills,2021,1402,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),meth,pills,2022,3303,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),meth,pills,2023,310,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),meth,pills,2024,279,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),opium_gum,kg,1990,20.745,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,1991,18.661,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,1992,9.585,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,1993,21.115,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,1994,6.713,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,1995,6.343,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,1996,44.268,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,1997,23.3,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,1998,32.84,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,1999,104.987,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2000,75.662,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2001,110.448,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2002,48.453,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2003,144.414,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2004,454.468,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2005,248.296,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2006,15.005,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2007,193.426,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2008,108.55,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2009,782.705,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2010,1074.971,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2011,1440.222,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2012,1591.848,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2013,200.546,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2014,1600.597,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2015,1234.996,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2016,225.025,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2017,759.325,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2018,331.573,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2019,333.938,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2020,95.31,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2021,191.501,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2022,110.854,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),opium_gum,kg,2023,56.02,sedena_gitoc,GI-TOC tables,2,0
+sedena,SEDENA (army),opium_gum,kg,2024,251,sedena_yearly_sheets,Yearly public sheets,3,0
+sedena,SEDENA (army),opium_gum,kg,2025,576,sedena_yearly_sheets,Yearly public sheets,3,0
+sedena,SEDENA (army),opium_gum,kg,2026,97,sedena_yearly_sheets,Yearly public sheets,3,1
+sedena,SEDENA (army),opium_gum,pills,2019,90,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),other,kg,2013,426.3,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),other,kg,2014,1755.352,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),other,kg,2015,277.11,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),other,kg,2018,3.235,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),poppy_plant,kg,2000,1.82,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),poppy_plant,pills,2024,72,sedena_alejandro,Municipal extract,4,0
+sedena,SEDENA (army),poppy_seed,kg,1990,94.19,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,1991,25.3,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,1992,13.865,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,1993,10.143,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,1994,9.925,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,1995,34.45,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,1996,73.407,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,1997,148.116,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,1998,86.204,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,1999,43.75,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2000,346.75,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2001,265.28,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2002,27.89,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2003,18.43,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2004,151.647,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2005,52.712,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2006,52.75,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2007,47.848,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2008,195.542,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2009,1225.48,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2010,645.492,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2011,1078.401,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2012,358.872,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2013,177.654,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2014,848.956,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2015,366.968,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2016,89.319,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2017,61.561,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2018,291.574,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2019,61.8,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2020,265.998,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2021,251.12,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2022,120.154,sedena_folio179,Register (transparency answer),1,0
+sedena,SEDENA (army),poppy_seed,kg,2023,135.189,sedena_gitoc,GI-TOC tables,2,0
+sedena,SEDENA (army),poppy_seed,kg,2024,5.534,sedena_gitoc,GI-TOC tables,2,1
+semar,SEMAR (navy),cocaine,kg,2006,2353.966,semar_folio,Register (transparency answer),1,1
+semar,SEMAR (navy),cocaine,kg,2007,29341.803,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2008,13918.962,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2009,15314.185,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2010,7807.832,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2011,3009.036,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2012,482.978,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2013,1581.21,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2014,4052.627,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2015,2497.988,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2016,8433.805,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2017,7147.038,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2018,14057.328,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2019,6882.04,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2020,9802.767,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2021,6080.22,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),cocaine,kg,2022,29362.084,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),heroin,kg,2013,0.145,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),heroin,kg,2014,5.218,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),heroin,kg,2015,6.05,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),heroin,kg,2016,1,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),heroin,kg,2018,11.914,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),heroin,kg,2019,40.22,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),heroin,kg,2020,2.753,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),heroin,kg,2022,2,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,1995,7800,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,1996,48900,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,1997,54100,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,1998,28400,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,1999,17200,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,2000,43100,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,2001,36900,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,2002,56400,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,2003,42900,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,2004,10800,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,2005,12200,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,2006,14600,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,2007,15666.828,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2008,27052.415,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2009,28037.991,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2010,131020.779,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2011,48398.903,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2012,33703.806,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2013,70716.728,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2014,39186.675,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2015,44461.025,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2016,28532.515,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2017,12350.855,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2018,13789.186,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2019,31089.155,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2020,6367.979,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2021,5278.839,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2022,1252.924,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana,kg,2023,36400,informe_semar,President's report,2,0
+semar,SEMAR (navy),marijuana,kg,2024,8000,informe_semar,President's report,2,1
+semar,SEMAR (navy),marijuana_seed,kg,2007,25.2,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana_seed,kg,2008,65,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana_seed,kg,2009,3.5,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana_seed,kg,2013,33.53,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana_seed,kg,2014,27.9,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana_seed,kg,2015,55.85,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana_seed,kg,2019,31.169,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana_seed,kg,2020,9.45,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana_seed,kg,2021,6.305,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),marijuana_seed,kg,2022,3,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2006,0.03,semar_folio,Register (transparency answer),1,1
+semar,SEMAR (navy),meth,kg,2010,107.96,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2011,185.171,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2012,1216.133,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2013,139.335,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2014,210.908,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2015,592.769,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2017,0.5,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2018,76222.993,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2019,18538.262,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2020,1403.754,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2021,3293.021,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,kg,2022,1147.739,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,litres,2018,8600,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,litres,2019,55615,semar_folio,Register (transparency answer),1,0
+semar,SEMAR (navy),meth,litres,2020,665.2,semar_folio,Register (transparency answer),1,0
+statepol,State police,cocaine,kg,2020,273.886,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,cocaine,kg,2021,3248.882,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,cocaine,kg,2022,2730.07,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,cocaine,kg,2024,9207.864,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,cocaine,kg,2025,14671.288,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,fentanyl,kg,2020,26.279,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,fentanyl,kg,2021,84.322,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,fentanyl,kg,2022,275.495,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,fentanyl,kg,2023,1025.43,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,fentanyl,kg,2024,227.157,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,fentanyl,kg,2025,206.71,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,fentanyl,pills,2020,45467,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,fentanyl,pills,2021,8905,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,fentanyl,pills,2022,435249,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,fentanyl,pills,2023,461474,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,fentanyl,pills,2025,12808,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,hashish,kg,2021,617.686,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,hashish,kg,2022,206.31,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,hashish,kg,2023,716.65,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,hashish,kg,2024,0.9,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,hashish,kg,2025,0.203,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,heroin,kg,2020,65.5,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,heroin,kg,2021,6.425,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,heroin,kg,2022,98.457,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,heroin,kg,2023,163.08,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,heroin,kg,2024,44.256,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,heroin,kg,2025,22.886,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,heroin,litres,2024,91,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,lsd,kg,2020,0.247,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,lsd,kg,2021,11.39,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,lsd,kg,2024,0.006,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,lsd,kg,2025,0.056,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,lsd,pills,2024,1,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,lsd,pills,2025,49,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,marijuana,kg,2020,43998.09,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,marijuana_plant,kg,2020,388081.19,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,marijuana_plant,kg,2021,387.967,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,marijuana_plant,kg,2022,329755.545,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,marijuana_plant,kg,2023,1164674,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,marijuana_seed,kg,2020,117.582,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,marijuana_seed,kg,2021,22.301,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,marijuana_seed,kg,2022,46.812,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,marijuana_seed,kg,2023,602.08,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,marijuana_seed,kg,2024,0.078,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,marijuana_seed,kg,2025,8.7,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mda,kg,2020,0.597,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mda,kg,2021,10,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mda,kg,2022,0.4,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mda,kg,2024,15548,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mda,pills,2020,33,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mda,pills,2022,324,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mda,pills,2023,120,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mdma,kg,2020,0.102,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mdma,kg,2021,8.032,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mdma,kg,2022,381.916,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mdma,kg,2023,0.25,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mdma,pills,2020,93,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mdma,pills,2021,890.8,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mdma,pills,2022,977,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,mdma,pills,2023,839,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,kg,2020,5093.212,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,kg,2021,2831.424,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,kg,2022,3889.589,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,kg,2023,9549.75,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,kg,2024,2600.334,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,kg,2025,10888.273,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,pills,2020,30036,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,pills,2021,18482,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,pills,2022,32596,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,pills,2023,14640,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,pills,2024,294,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,meth,pills,2025,32377,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,opium_gum,kg,2020,40.54,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,opium_gum,kg,2021,97.3,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,opium_gum,kg,2022,37.236,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,opium_gum,kg,2023,469.5,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,opium_gum,kg,2024,420.23,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,opium_gum,kg,2025,7.42,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,other,kg,2024,0.203,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,other,kg,2025,78.055,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,other,litres,2025,8095.5,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,other,pills,2024,145,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,poppy_plant,kg,2020,800000.766,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,poppy_plant,kg,2021,181,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,poppy_plant,kg,2022,53511,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,poppy_plant,kg,2024,205,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,poppy_seed,kg,2020,290.65,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,poppy_seed,kg,2021,43.18,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,poppy_seed,kg,2022,44,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,poppy_seed,kg,2023,27,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,poppy_seed,kg,2024,1.2,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,poppy_seed,kg,2025,1.84,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,psychotropics,kg,2024,0.001,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,psychotropics,pills,2020,45970,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,psychotropics,pills,2021,32839,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,psychotropics,pills,2022,16770.7,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,psychotropics,pills,2023,34159,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,psychotropics,pills,2024,41850,statepolice_inegi_cnspe,INEGI census of state police,1,0
+statepol,State police,psychotropics,pills,2025,8883,statepolice_inegi_cnspe,INEGI census of state police,1,0

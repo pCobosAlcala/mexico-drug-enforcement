@@ -83,3 +83,4 @@ select { font: inherit; font-size: 14px; color: var(--color-fg); background: var
 .site-subnav a { color: var(--color-fg-muted); text-decoration: none; padding: 3px 10px; border: 1px solid var(--color-border-line); border-radius: 999px; }
 .site-subnav a:hover { color: var(--color-fg); }
 .site-subnav a[aria-current="page"] { color: var(--color-bg); background: var(--color-fg); border-color: var(--color-fg); }
+.site-nav .site-sep { color: var(--color-fg-muted); margin: 0 -8px; }

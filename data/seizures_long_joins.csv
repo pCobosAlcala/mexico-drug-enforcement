@@ -1,153 +1,196 @@
-source_id,drug,unit,piece,source,source_label,status,first_year,last_year,overlap,median_gap
-long_gn,cocaine,kg,,gn_anexo1,Guardia Nacional · specialized units (Anexo I),too little overlap,2019,2021,2,12.2
-long_gn,cocaine,kg,,pf_folio|GN,Federal Police · main register (GN rows),too little overlap,2019,2020,0,
-long_gn,cocaine,kg,,gn_anexo2,Guardia Nacional · state coordinations (Anexo II),too little overlap,2020,2021,2,90.9
-long_gn,cocaine,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2025,,
-long_gn,cocaine,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2025,2025,,
-long_gn,fentanyl,kg,,gn_anexo1,Guardia Nacional · specialized units (Anexo I),too little overlap,2019,2021,2,59.8
-long_gn,fentanyl,kg,,gn_anexo2,Guardia Nacional · state coordinations (Anexo II),too little overlap,2021,2021,1,86.4
-long_gn,fentanyl,kg,,gn_insight_fentanyl,Guardia Nacional · fentanyl request (InSight),too little overlap,2021,2022,1,86.4
-long_gn,fentanyl,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2025,,
-long_gn,fentanyl,litres,,gn_insight_fentanyl,Guardia Nacional · fentanyl request (InSight),too little overlap,2020,2020,0,
-long_gn,fentanyl,litres,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2025,2025,,
-long_gn,fentanyl,pills,,gn_insight_fentanyl,Guardia Nacional · fentanyl request (InSight),too little overlap,2020,2022,2,100
-long_gn,fentanyl,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2025,,
-long_gn,hashish,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2025,,
-long_gn,hashish,litres,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2024,2024,,
-long_gn,hashish,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2025,2025,,
-long_gn,heroin,kg,,gn_anexo1,Guardia Nacional · specialized units (Anexo I),too little overlap,2019,2021,2,21.5
-long_gn,heroin,kg,,pf_folio|GN,Federal Police · main register (GN rows),too little overlap,2019,2020,0,
-long_gn,heroin,kg,,gn_anexo2,Guardia Nacional · state coordinations (Anexo II),too little overlap,2020,2021,2,98.8
-long_gn,heroin,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2024,,
-long_gn,heroin,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2025,2025,,
-long_gn,lsd,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2025,,
-long_gn,lsd,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2025,2025,,
-long_gn,marijuana,kg,,gn_anexo1,Guardia Nacional · specialized units (Anexo I),too little overlap,2019,2021,2,14
-long_gn,marijuana,kg,,pf_folio|GN,Federal Police · main register (GN rows),too little overlap,2019,2020,0,
-long_gn,marijuana,kg,,gn_anexo2,Guardia Nacional · state coordinations (Anexo II),too little overlap,2020,2021,2,86
-long_gn,marijuana,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2025,,
-long_gn,marijuana,litres,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2024,2025,,
-long_gn,marijuana,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2025,2025,,
-long_gn,marijuana_plant,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2023,,
-long_gn,marijuana_seed,kg,,gn_anexo2,Guardia Nacional · state coordinations (Anexo II),too little overlap,2020,2021,2,392.6
-long_gn,marijuana_seed,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2025,,
-long_gn,mda,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2024,2025,,
-long_gn,mda,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2025,2025,,
-long_gn,mdma,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2021,2023,,
-long_gn,mdma,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2021,2023,,
-long_gn,meth,kg,,gn_anexo1,Guardia Nacional · specialized units (Anexo I),too little overlap,2019,2021,2,217.4
-long_gn,meth,kg,,pf_folio|GN,Federal Police · main register (GN rows),too little overlap,2019,2020,0,
-long_gn,meth,kg,,gn_anexo2,Guardia Nacional · state coordinations (Anexo II),too little overlap,2020,2021,2,86.3
-long_gn,meth,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2025,,
-long_gn,meth,litres,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2024,2025,,
-long_gn,meth,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2025,,
-long_gn,morphine,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2021,2021,,
-long_gn,opium_gum,kg,,gn_anexo1,Guardia Nacional · specialized units (Anexo I),too little overlap,2019,2021,2,0.8
-long_gn,opium_gum,kg,,gn_anexo2,Guardia Nacional · state coordinations (Anexo II),too little overlap,2020,2021,2,83.5
-long_gn,opium_gum,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2025,,
-long_gn,other,kg,,gn_anexo1,Guardia Nacional · specialized units (Anexo I),too little overlap,2019,2021,0,
-long_gn,other,kg,,pf_folio|GN,Federal Police · main register (GN rows),too little overlap,2019,2020,0,
-long_gn,other,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2024,2025,,
-long_gn,other,litres,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2024,2025,,
-long_gn,other,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2025,2025,,
-long_gn,poppy_plant,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2020,2025,,
-long_gn,poppy_plant,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2024,2024,,
-long_gn,poppy_seed,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2021,2025,,
-long_gn,psychotropics,kg,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2025,2025,,
-long_gn,psychotropics,pills,1,gn_inegi_cnspf,Guardia Nacional · INEGI police census,base,2019,2023,,
-long_national,cocaine,kg,,fgr_cnpjf,FGR · INEGI prosecutor census,"agrees, adds no years",2016,2024,7,0
-long_national,cocaine,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2024,,
-long_national,cocaine,kg,2,informe_esfuerzo,All federal agencies · Informe annex (Esfuerzo Nacional),joined,2000,2014,7,3.4
-long_national,fentanyl,kg,,fgr_cnpjf,FGR · INEGI prosecutor census,differs,2019,2024,4,26.9
-long_national,fentanyl,kg,1,unodc,All agencies · UNODC questionnaire,base,2018,2024,,
-long_national,fentanyl,pills,1,fgr_cnpjf,FGR · INEGI prosecutor census,base,2019,2024,,
-long_national,hashish,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2020,,
-long_national,hashish,kg,2,fgr_cnpjf,FGR · INEGI prosecutor census,joined,2023,2024,4,0.1
-long_national,heroin,kg,,fgr_cnpjf,FGR · INEGI prosecutor census,"agrees, adds no years",2016,2024,7,0.1
-long_national,heroin,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2024,,
-long_national,heroin,kg,2,informe_esfuerzo,All federal agencies · Informe annex (Esfuerzo Nacional),joined,2000,2014,9,7.2
-long_national,lsd,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2024,,
-long_national,lsd,kg,2,fgr_cnpjf,FGR · INEGI prosecutor census,joined,2016,2016,4,0.4
-long_national,marijuana,kg,,fgr_cnpjf,FGR · INEGI prosecutor census,"agrees, adds no years",2016,2024,7,1
-long_national,marijuana,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2024,,
-long_national,marijuana,kg,2,informe_esfuerzo,All federal agencies · Informe annex (Esfuerzo Nacional),joined,2000,2014,8,2.5
-long_national,marijuana_plant,kg,1,fgr_cnpjf,FGR · INEGI prosecutor census,base,2024,2024,,
-long_national,marijuana_seed,kg,,fgr_cnpjf,FGR · INEGI prosecutor census,"agrees, adds no years",2016,2024,7,0.2
-long_national,marijuana_seed,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2024,,
-long_national,mda,kg,1,fgr_cnpjf,FGR · INEGI prosecutor census,base,2016,2024,,
-long_national,mda,pills,1,fgr_cnpjf,FGR · INEGI prosecutor census,base,2016,2024,,
-long_national,mdma,kg,,fgr_cnpjf,FGR · INEGI prosecutor census,differs,2016,2024,6,40.8
-long_national,mdma,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2024,,
-long_national,mdma,pills,1,fgr_cnpjf,FGR · INEGI prosecutor census,base,2016,2024,,
-long_national,meth,kg,,fgr_cnpjf,FGR · INEGI prosecutor census,differs,2016,2024,7,39.6
-long_national,meth,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2024,,
-long_national,meth,pills,1,fgr_cnpjf,FGR · INEGI prosecutor census,base,2016,2024,,
-long_national,morphine,kg,,fgr_cnpjf,FGR · INEGI prosecutor census,differs,2016,2024,4,92.8
-long_national,morphine,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2019,,
-long_national,opium_gum,kg,,fgr_cnpjf,FGR · INEGI prosecutor census,"agrees, adds no years",2016,2024,7,0.6
-long_national,opium_gum,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2024,,
-long_national,opium_gum,kg,2,informe_esfuerzo,All federal agencies · Informe annex (Esfuerzo Nacional),joined,2000,2020,8,3.9
-long_national,other,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2021,,
-long_national,poppy_plant,kg,1,unodc,All agencies · UNODC questionnaire,base,2015,2019,,
-long_national,poppy_seed,kg,1,fgr_cnpjf,FGR · INEGI prosecutor census,base,2016,2024,,
-long_national,psychotropics,pills,1,informe_esfuerzo,All federal agencies · Informe annex (Esfuerzo Nacional),base,2000,2024,,
-long_national,psychotropics,pills,2,fgr_cnpjf,FGR · INEGI prosecutor census,joined,2024,2024,6,2.9
-long_pf,cocaine,kg,1,pf_folio|PF,Federal Police · main register (PF rows),base,2006,2019,,
-long_pf,heroin,kg,1,pf_folio|PF,Federal Police · main register (PF rows),base,2007,2019,,
-long_pf,marijuana,kg,1,pf_folio|PF,Federal Police · main register (PF rows),base,2006,2019,,
-long_pf,meth,kg,1,pf_folio|PF,Federal Police · main register (PF rows),base,2006,2019,,
-long_pf,other,kg,1,pf_folio|PF,Federal Police · main register (PF rows),base,2006,2019,,
-long_sedena,cocaine,kg,,informe_sedena,SEDENA · Informe annex,"agrees, adds no years",1995,2024,29,0.1
-long_sedena,cocaine,kg,,sedena_alejandro,SEDENA · Alejandro's extract,"agrees, adds no years",2000,2025,25,0
-long_sedena,cocaine,kg,1,sedena_folio179,SEDENA · main register (folio 179),base,1990,2022,,
-long_sedena,cocaine,kg,2,sedena_gitoc,SEDENA · GI-TOC tables,joined,2023,2024,33,0
-long_sedena,cocaine,kg,3,sedena_yearly_sheets,SEDENA · yearly public sheets,joined,2024,2026,10,0.2
-long_sedena,cocaine,pills,1,sedena_alejandro,SEDENA · Alejandro's extract,base,2023,2024,,
-long_sedena,fentanyl,ampoules,,sedena_insight_fentanyl,SEDENA · fentanyl request (InSight),"agrees, adds no years",2018,2021,4,0
-long_sedena,fentanyl,ampoules,1,sedena_folio179,SEDENA · main register (folio 179),base,2018,2021,,
-long_sedena,fentanyl,ampoules,2,sedena_gitoc,SEDENA · GI-TOC tables,joined,2023,2024,4,0
-long_sedena,fentanyl,kg,,sedena_insight_fentanyl,SEDENA · fentanyl request (InSight),"agrees, adds no years",2013,2022,8,0
-long_sedena,fentanyl,kg,1,sedena_folio179,SEDENA · main register (folio 179),base,2013,2022,,
-long_sedena,fentanyl,kg,2,sedena_gitoc,SEDENA · GI-TOC tables,joined,2023,2024,9,0
-long_sedena,fentanyl,kg,3,sedena_alejandro,SEDENA · Alejandro's extract,joined,2024,2025,10,0
-long_sedena,fentanyl,pills,,sedena_insight_fentanyl,SEDENA · fentanyl request (InSight),"agrees, adds no years",2017,2022,5,0
-long_sedena,fentanyl,pills,1,sedena_folio179,SEDENA · main register (folio 179),base,2017,2022,,
-long_sedena,fentanyl,pills,2,sedena_gitoc,SEDENA · GI-TOC tables,joined,2023,2024,6,0.8
-long_sedena,fentanyl,pills,3,sedena_alejandro,SEDENA · Alejandro's extract,joined,2024,2025,7,0.6
-long_sedena,heroin,kg,,sedena_alejandro,SEDENA · Alejandro's extract,"agrees, adds no years",2000,2024,25,0
-long_sedena,heroin,kg,1,sedena_folio179,SEDENA · main register (folio 179),base,1990,2022,,
-long_sedena,heroin,kg,2,sedena_gitoc,SEDENA · GI-TOC tables,joined,2023,2024,30,0
-long_sedena,heroin,kg,3,sedena_yearly_sheets,SEDENA · yearly public sheets,joined,2024,2026,10,0.4
-long_sedena,heroin,pills,1,sedena_alejandro,SEDENA · Alejandro's extract,base,2018,2018,,
-long_sedena,marijuana,kg,,informe_sedena,SEDENA · Informe annex,differs,1995,2024,29,132.4
-long_sedena,marijuana,kg,,sedena_yearly_sheets,SEDENA · yearly public sheets,differs,2014,2026,10,82.8
-long_sedena,marijuana,kg,1,sedena_folio179,SEDENA · main register (folio 179),base,1990,2022,,
-long_sedena,marijuana,kg,2,sedena_gitoc,SEDENA · GI-TOC tables,joined,2023,2024,33,0
-long_sedena,marijuana,kg,3,sedena_alejandro,SEDENA · Alejandro's extract,joined,2024,2025,24,0
-long_sedena,marijuana_seed,kg,,sedena_yearly_sheets,SEDENA · yearly public sheets,differs,2014,2026,10,196
-long_sedena,marijuana_seed,kg,1,sedena_folio179,SEDENA · main register (folio 179),base,1990,2022,,
-long_sedena,marijuana_seed,kg,2,sedena_gitoc,SEDENA · GI-TOC tables,joined,2023,2024,33,0
-long_sedena,meth,kg,,sedena_alejandro,SEDENA · Alejandro's extract,"agrees, adds no years",2000,2025,24,0
-long_sedena,meth,kg,1,sedena_folio179,SEDENA · main register (folio 179),base,2000,2022,,
-long_sedena,meth,kg,2,sedena_gitoc,SEDENA · GI-TOC tables,joined,2023,2024,22,0
-long_sedena,meth,kg,3,sedena_yearly_sheets,SEDENA · yearly public sheets,joined,2024,2026,10,0.4
-long_sedena,meth,pills,1,sedena_alejandro,SEDENA · Alejandro's extract,base,2016,2024,,
-long_sedena,opium_gum,kg,,sedena_alejandro,SEDENA · Alejandro's extract,"agrees, adds no years",2000,2024,25,0
-long_sedena,opium_gum,kg,1,sedena_folio179,SEDENA · main register (folio 179),base,1990,2022,,
-long_sedena,opium_gum,kg,2,sedena_gitoc,SEDENA · GI-TOC tables,joined,2023,2024,33,0
-long_sedena,opium_gum,kg,3,sedena_yearly_sheets,SEDENA · yearly public sheets,joined,2024,2026,10,0.8
-long_sedena,opium_gum,pills,1,sedena_alejandro,SEDENA · Alejandro's extract,base,2019,2019,,
-long_sedena,other,kg,1,sedena_alejandro,SEDENA · Alejandro's extract,base,2013,2018,,
-long_sedena,poppy_plant,kg,1,sedena_alejandro,SEDENA · Alejandro's extract,base,2000,2000,,
-long_sedena,poppy_plant,pills,1,sedena_alejandro,SEDENA · Alejandro's extract,base,2024,2024,,
-long_sedena,poppy_seed,kg,,sedena_yearly_sheets,SEDENA · yearly public sheets,differs,2014,2026,10,116.1
-long_sedena,poppy_seed,kg,1,sedena_folio179,SEDENA · main register (folio 179),base,1990,2022,,
-long_sedena,poppy_seed,kg,2,sedena_gitoc,SEDENA · GI-TOC tables,joined,2023,2024,33,0
-long_semar,cocaine,kg,,informe_semar,SEMAR · Informe annex,differs,1995,2024,16,53.4
-long_semar,cocaine,kg,1,semar_folio,SEMAR · main register (events),base,2006,2022,,
-long_semar,heroin,kg,1,semar_folio,SEMAR · main register (events),base,2013,2022,,
-long_semar,marijuana,kg,,informe_semar,SEMAR · Informe annex,differs,1995,2024,15,14.3
-long_semar,marijuana,kg,1,semar_folio,SEMAR · main register (events),base,2006,2022,,
-long_semar,marijuana_seed,kg,1,semar_folio,SEMAR · main register (events),base,2007,2022,,
-long_semar,meth,kg,1,semar_folio,SEMAR · main register (events),base,2006,2022,,
-long_semar,meth,litres,1,semar_folio,SEMAR · main register (events),base,2018,2020,,
+panel,drug,unit,source,label,rank,status,years_used,first_used,last_used,overlap,median_gap
+national,cocaine,kg,unodc,UNODC questionnaire,1,base,10,2015,2024,,
+national,cocaine,kg,informe_esfuerzo,"President's report, all-agency table",2,"used, agrees",15,2000,2014,7,3.4
+national,heroin,kg,unodc,UNODC questionnaire,1,base,10,2015,2024,,
+national,heroin,kg,informe_esfuerzo,"President's report, all-agency table",2,"used, agrees",15,2000,2014,9,7.2
+national,marijuana,kg,unodc,UNODC questionnaire,1,base,10,2015,2024,,
+national,marijuana,kg,informe_esfuerzo,"President's report, all-agency table",2,"used, agrees",15,2000,2014,8,2.5
+national,opium_gum,kg,unodc,UNODC questionnaire,1,base,9,2015,2024,,
+national,opium_gum,kg,informe_esfuerzo,"President's report, all-agency table",2,"used, agrees",16,2000,2020,8,3.9
+national,psychotropics,pills,informe_esfuerzo,"President's report, all-agency table",2,base,25,2000,2024,,
+national,fentanyl,kg,unodc,UNODC questionnaire,1,base,7,2018,2024,,
+national,hashish,kg,unodc,UNODC questionnaire,1,base,6,2015,2020,,
+national,lsd,kg,unodc,UNODC questionnaire,1,base,9,2015,2024,,
+national,marijuana_seed,kg,unodc,UNODC questionnaire,1,base,10,2015,2024,,
+national,mdma,kg,unodc,UNODC questionnaire,1,base,10,2015,2024,,
+national,meth,kg,unodc,UNODC questionnaire,1,base,10,2015,2024,,
+national,morphine,kg,unodc,UNODC questionnaire,1,base,5,2015,2019,,
+national,other,kg,unodc,UNODC questionnaire,1,base,7,2015,2021,,
+national,poppy_plant,kg,unodc,UNODC questionnaire,1,base,4,2015,2019,,
+fgr,cocaine,kg,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,cocaine,kg,alejandro_consolidated|FGR,"Compiled file, FGR column",3,"used, agrees",12,2006,2021,7,13.5
+fgr,fentanyl,kg,fgr_cnpjf,INEGI census of the FGR,1,base,4,2019,2024,,
+fgr,fentanyl,kg,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,"used, not tested",5,2015,2021,1,66.3
+fgr,fentanyl,kg,alejandro_consolidated|FGR,"Compiled file, FGR column",3,"used, agrees",1,2020,2020,6,18.4
+fgr,heroin,kg,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,heroin,kg,alejandro_consolidated|FGR,"Compiled file, FGR column",3,"used, agrees",12,2006,2021,7,13.2
+fgr,marijuana,kg,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,marijuana,kg,alejandro_consolidated|FGR,"Compiled file, FGR column",3,"used, agrees",12,2006,2021,7,23.3
+fgr,meth,kg,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,meth,kg,alejandro_consolidated|FGR,"Compiled file, FGR column",3,"used, agrees",12,2006,2021,7,8.5
+fgr,fentanyl,pills,fgr_cnpjf,INEGI census of the FGR,1,base,4,2019,2024,,
+fgr,fentanyl,pills,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,"used, not tested",6,2015,2021,1,63.2
+fgr,hashish,kg,fgr_cnpjf,INEGI census of the FGR,1,base,6,2016,2024,,
+fgr,lsd,kg,fgr_cnpjf,INEGI census of the FGR,1,base,6,2016,2024,,
+fgr,marijuana_plant,kg,fgr_cnpjf,INEGI census of the FGR,1,base,1,2024,2024,,
+fgr,marijuana_seed,kg,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,mda,kg,fgr_cnpjf,INEGI census of the FGR,1,base,6,2016,2024,,
+fgr,mda,pills,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,mdma,kg,fgr_cnpjf,INEGI census of the FGR,1,base,6,2016,2024,,
+fgr,mdma,pills,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,meth,pills,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,morphine,kg,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,opium_gum,kg,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,poppy_seed,kg,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,psychotropics,pills,fgr_cnpjf,INEGI census of the FGR,1,base,7,2016,2024,,
+fgr,fentanyl,litres,fgr_insight_fentanyl,FGR fentanyl request (InSight Crime),2,base,4,2019,2022,,
+sedena,cocaine,kg,sedena_folio179,Register (transparency answer),1,base,33,1990,2022,,
+sedena,cocaine,kg,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,33,0
+sedena,cocaine,kg,sedena_yearly_sheets,Yearly public sheets,3,"used, agrees",3,2024,2026,10,0.2
+sedena,cocaine,kg,sedena_alejandro,Municipal extract,4,"agrees, adds no years",0,,,25,0
+sedena,cocaine,kg,informe_sedena,President's report,5,"agrees, adds no years",0,,,29,0.1
+sedena,cocaine,kg,alejandro_consolidated|SEDENA,"Compiled file, SEDENA column",7,"agrees, adds no years",0,,,25,0
+sedena,fentanyl,kg,sedena_folio179,Register (transparency answer),1,base,9,2013,2022,,
+sedena,fentanyl,kg,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,9,0
+sedena,fentanyl,kg,sedena_alejandro,Municipal extract,4,"used, agrees",2,2024,2025,10,0
+sedena,fentanyl,kg,sedena_insight_fentanyl,Fentanyl request (InSight Crime),6,"agrees, adds no years",0,,,8,0
+sedena,fentanyl,kg,alejandro_consolidated|SEDENA,"Compiled file, SEDENA column",7,"agrees, adds no years",0,,,11,0
+sedena,heroin,kg,sedena_folio179,Register (transparency answer),1,base,30,1990,2022,,
+sedena,heroin,kg,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,30,0
+sedena,heroin,kg,sedena_yearly_sheets,Yearly public sheets,3,"used, agrees",3,2024,2026,10,0.4
+sedena,heroin,kg,sedena_alejandro,Municipal extract,4,"agrees, adds no years",0,,,25,0
+sedena,heroin,kg,alejandro_consolidated|SEDENA,"Compiled file, SEDENA column",7,"agrees, adds no years",0,,,25,0
+sedena,marijuana,kg,sedena_folio179,Register (transparency answer),1,base,33,1990,2022,,
+sedena,marijuana,kg,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,33,0
+sedena,marijuana,kg,sedena_yearly_sheets,Yearly public sheets,3,differs,0,,,10,82.8
+sedena,marijuana,kg,sedena_alejandro,Municipal extract,4,"used, agrees",2,2024,2025,24,0
+sedena,marijuana,kg,informe_sedena,President's report,5,differs,0,,,29,132.4
+sedena,marijuana,kg,alejandro_consolidated|SEDENA,"Compiled file, SEDENA column",7,"agrees, adds no years",0,,,25,0
+sedena,meth,kg,sedena_folio179,Register (transparency answer),1,base,22,2000,2022,,
+sedena,meth,kg,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,22,0
+sedena,meth,kg,sedena_yearly_sheets,Yearly public sheets,3,"used, agrees",3,2024,2026,10,0.4
+sedena,meth,kg,sedena_alejandro,Municipal extract,4,"agrees, adds no years",0,,,24,0
+sedena,meth,kg,alejandro_consolidated|SEDENA,"Compiled file, SEDENA column",7,"agrees, adds no years",0,,,24,0
+sedena,cocaine,pills,sedena_alejandro,Municipal extract,4,base,2,2023,2024,,
+sedena,fentanyl,pills,sedena_folio179,Register (transparency answer),1,base,6,2017,2022,,
+sedena,fentanyl,pills,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,6,0.8
+sedena,fentanyl,pills,sedena_alejandro,Municipal extract,4,"used, agrees",2,2024,2025,7,0.6
+sedena,fentanyl,pills,sedena_insight_fentanyl,Fentanyl request (InSight Crime),6,"agrees, adds no years",0,,,5,0
+sedena,heroin,pills,sedena_alejandro,Municipal extract,4,base,1,2018,2018,,
+sedena,meth,pills,sedena_alejandro,Municipal extract,4,base,8,2016,2024,,
+sedena,opium_gum,kg,sedena_folio179,Register (transparency answer),1,base,33,1990,2022,,
+sedena,opium_gum,kg,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,33,0
+sedena,opium_gum,kg,sedena_yearly_sheets,Yearly public sheets,3,"used, agrees",3,2024,2026,10,0.8
+sedena,opium_gum,kg,sedena_alejandro,Municipal extract,4,"agrees, adds no years",0,,,25,0
+sedena,opium_gum,pills,sedena_alejandro,Municipal extract,4,base,1,2019,2019,,
+sedena,other,kg,sedena_alejandro,Municipal extract,4,base,4,2013,2018,,
+sedena,poppy_plant,kg,sedena_alejandro,Municipal extract,4,base,1,2000,2000,,
+sedena,poppy_plant,pills,sedena_alejandro,Municipal extract,4,base,1,2024,2024,,
+sedena,fentanyl,ampoules,sedena_folio179,Register (transparency answer),1,base,4,2018,2021,,
+sedena,fentanyl,ampoules,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,4,0
+sedena,fentanyl,ampoules,sedena_insight_fentanyl,Fentanyl request (InSight Crime),6,"agrees, adds no years",0,,,4,0
+sedena,marijuana_seed,kg,sedena_folio179,Register (transparency answer),1,base,33,1990,2022,,
+sedena,marijuana_seed,kg,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,33,0
+sedena,marijuana_seed,kg,sedena_yearly_sheets,Yearly public sheets,3,differs,0,,,10,196
+sedena,poppy_seed,kg,sedena_folio179,Register (transparency answer),1,base,33,1990,2022,,
+sedena,poppy_seed,kg,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,33,0
+sedena,poppy_seed,kg,sedena_yearly_sheets,Yearly public sheets,3,differs,0,,,10,116.1
+semar,cocaine,kg,semar_folio,Register (transparency answer),1,base,17,2006,2022,,
+semar,cocaine,kg,informe_semar,President's report,2,differs,0,,,16,53.4
+semar,marijuana,kg,semar_folio,Register (transparency answer),1,base,17,2006,2022,,
+semar,marijuana,kg,informe_semar,President's report,2,"used, agrees",14,1995,2024,15,14.3
+semar,heroin,kg,semar_folio,Register (transparency answer),1,base,8,2013,2022,,
+semar,marijuana_seed,kg,semar_folio,Register (transparency answer),1,base,10,2007,2022,,
+semar,meth,kg,semar_folio,Register (transparency answer),1,base,13,2006,2022,,
+semar,meth,litres,semar_folio,Register (transparency answer),1,base,3,2018,2020,,
+pfgn,cocaine,kg,pf_folio|PF,Federal Police register,1,base,14,2006,2019,,
+pfgn,cocaine,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,successor institution,6,2020,2025,0,
+pfgn,cocaine,kg,gn_anexo1,"Guardia Nacional, specialized units",3,"agrees, adds no years",0,,,2,12.2
+pfgn,cocaine,kg,gn_anexo2,"Guardia Nacional, state coordinations",4,differs,0,,,2,90.9
+pfgn,cocaine,kg,pf_folio|GN,"Federal Police register, GN rows",6,"agrees, adds no years",0,,,0,
+pfgn,cocaine,kg,alejandro_consolidated|GN,"Compiled file, GN column",7,"used, agrees",2,2006,2019,14,0
+pfgn,fentanyl,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,7,2019,2025,,
+pfgn,fentanyl,kg,gn_anexo1,"Guardia Nacional, specialized units",3,differs,0,,,2,59.8
+pfgn,fentanyl,kg,gn_anexo2,"Guardia Nacional, state coordinations",4,"agrees, adds no years",0,,,1,86.4
+pfgn,fentanyl,kg,gn_insight_fentanyl,Guardia Nacional fentanyl request,5,"agrees, adds no years",0,,,1,86.4
+pfgn,fentanyl,kg,alejandro_consolidated|GN,"Compiled file, GN column",7,differs,0,,,2,59.8
+pfgn,heroin,kg,pf_folio|PF,Federal Police register,1,base,13,2007,2019,,
+pfgn,heroin,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,successor institution,5,2020,2024,0,
+pfgn,heroin,kg,gn_anexo1,"Guardia Nacional, specialized units",3,"agrees, adds no years",0,,,2,21.5
+pfgn,heroin,kg,gn_anexo2,"Guardia Nacional, state coordinations",4,differs,0,,,2,98.8
+pfgn,heroin,kg,pf_folio|GN,"Federal Police register, GN rows",6,"agrees, adds no years",0,,,0,
+pfgn,heroin,kg,alejandro_consolidated|GN,"Compiled file, GN column",7,"used, agrees",1,2019,2019,14,0
+pfgn,marijuana,kg,pf_folio|PF,Federal Police register,1,base,14,2006,2019,,
+pfgn,marijuana,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,successor institution,6,2020,2025,0,
+pfgn,marijuana,kg,gn_anexo1,"Guardia Nacional, specialized units",3,"agrees, adds no years",0,,,2,14
+pfgn,marijuana,kg,gn_anexo2,"Guardia Nacional, state coordinations",4,differs,0,,,2,86
+pfgn,marijuana,kg,pf_folio|GN,"Federal Police register, GN rows",6,"agrees, adds no years",0,,,0,
+pfgn,marijuana,kg,alejandro_consolidated|GN,"Compiled file, GN column",7,"used, agrees",2,2006,2019,15,0
+pfgn,meth,kg,pf_folio|PF,Federal Police register,1,base,14,2006,2019,,
+pfgn,meth,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,successor institution,6,2020,2025,0,
+pfgn,meth,kg,gn_anexo1,"Guardia Nacional, specialized units",3,differs,0,,,2,217.4
+pfgn,meth,kg,gn_anexo2,"Guardia Nacional, state coordinations",4,differs,0,,,2,86.3
+pfgn,meth,kg,pf_folio|GN,"Federal Police register, GN rows",6,"agrees, adds no years",0,,,0,
+pfgn,meth,kg,alejandro_consolidated|GN,"Compiled file, GN column",7,"used, agrees",2,2006,2019,14,0
+pfgn,opium_gum,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,5,2019,2025,,
+pfgn,opium_gum,kg,gn_anexo1,"Guardia Nacional, specialized units",3,"agrees, adds no years",0,,,2,0.8
+pfgn,opium_gum,kg,gn_anexo2,"Guardia Nacional, state coordinations",4,differs,0,,,2,83.5
+pfgn,other,kg,pf_folio|PF,Federal Police register,1,base,14,2006,2019,,
+pfgn,other,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,successor institution,2,2024,2025,0,
+pfgn,other,kg,gn_anexo1,"Guardia Nacional, specialized units",3,"used, not tested",2,2020,2021,0,
+pfgn,other,kg,pf_folio|GN,"Federal Police register, GN rows",6,"agrees, adds no years",0,,,0,
+pfgn,marijuana_seed,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,4,2019,2025,,
+pfgn,marijuana_seed,kg,gn_anexo2,"Guardia Nacional, state coordinations",4,differs,0,,,2,392.6
+pfgn,cocaine,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2025,2025,,
+pfgn,fentanyl,litres,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2025,2025,,
+pfgn,fentanyl,litres,gn_insight_fentanyl,Guardia Nacional fentanyl request,5,"used, not tested",1,2020,2020,0,
+pfgn,fentanyl,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,6,2019,2025,,
+pfgn,fentanyl,pills,gn_insight_fentanyl,Guardia Nacional fentanyl request,5,differs,0,,,2,100
+pfgn,hashish,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,5,2019,2025,,
+pfgn,hashish,litres,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2024,2024,,
+pfgn,hashish,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2025,2025,,
+pfgn,heroin,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2025,2025,,
+pfgn,lsd,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,5,2019,2025,,
+pfgn,lsd,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2025,2025,,
+pfgn,marijuana,litres,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,2,2024,2025,,
+pfgn,marijuana,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2025,2025,,
+pfgn,marijuana_plant,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,2,2019,2023,,
+pfgn,mda,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,2,2024,2025,,
+pfgn,mda,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2025,2025,,
+pfgn,mdma,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,2,2021,2023,,
+pfgn,mdma,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,3,2021,2023,,
+pfgn,meth,litres,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,2,2024,2025,,
+pfgn,meth,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,6,2019,2025,,
+pfgn,morphine,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2021,2021,,
+pfgn,other,litres,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,2,2024,2025,,
+pfgn,other,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2025,2025,,
+pfgn,poppy_plant,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,2,2020,2025,,
+pfgn,poppy_plant,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2024,2024,,
+pfgn,poppy_seed,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,2,2021,2025,,
+pfgn,psychotropics,kg,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,1,2025,2025,,
+pfgn,psychotropics,pills,gn_inegi_cnspf,"Guardia Nacional, INEGI census",2,base,4,2019,2023,,
+statepol,cocaine,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,5,2020,2025,,
+statepol,fentanyl,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,6,2020,2025,,
+statepol,fentanyl,pills,statepolice_inegi_cnspe,INEGI census of state police,1,base,5,2020,2025,,
+statepol,hashish,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,5,2021,2025,,
+statepol,heroin,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,6,2020,2025,,
+statepol,heroin,litres,statepolice_inegi_cnspe,INEGI census of state police,1,base,1,2024,2024,,
+statepol,lsd,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,4,2020,2025,,
+statepol,lsd,pills,statepolice_inegi_cnspe,INEGI census of state police,1,base,2,2024,2025,,
+statepol,marijuana,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,1,2020,2020,,
+statepol,marijuana_plant,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,4,2020,2023,,
+statepol,marijuana_seed,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,6,2020,2025,,
+statepol,mda,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,4,2020,2024,,
+statepol,mda,pills,statepolice_inegi_cnspe,INEGI census of state police,1,base,3,2020,2023,,
+statepol,mdma,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,4,2020,2023,,
+statepol,mdma,pills,statepolice_inegi_cnspe,INEGI census of state police,1,base,4,2020,2023,,
+statepol,meth,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,6,2020,2025,,
+statepol,meth,pills,statepolice_inegi_cnspe,INEGI census of state police,1,base,6,2020,2025,,
+statepol,opium_gum,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,6,2020,2025,,
+statepol,other,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,2,2024,2025,,
+statepol,other,litres,statepolice_inegi_cnspe,INEGI census of state police,1,base,1,2025,2025,,
+statepol,other,pills,statepolice_inegi_cnspe,INEGI census of state police,1,base,1,2024,2024,,
+statepol,poppy_plant,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,4,2020,2024,,
+statepol,poppy_seed,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,6,2020,2025,,
+statepol,psychotropics,kg,statepolice_inegi_cnspe,INEGI census of state police,1,base,1,2024,2024,,
+statepol,psychotropics,pills,statepolice_inegi_cnspe,INEGI census of state police,1,base,6,2020,2025,,

@@ -36,7 +36,7 @@ window.dash = (function () {
     const load = (id, url) => d3.csv(url).then(
       rows => { store[id] = { status: 'ok', data: rows }; },
       err => { store[id] = { status: 'error', data: [] }; console.error(url, err); });
-    Promise.all([load('seizures', 'data/dash_seizures.csv?v=2026-11-30'), load('sources', 'data/dash_sources.csv?v=2026-11-30'), load('joins', 'data/seizures_long_joins.csv?v=2026-11-30')]).then(api.all);
+    Promise.all([load('seizures', 'data/dash_seizures.csv?v=2026-11-30'), load('sources', 'data/dash_sources.csv?v=2026-11-30')]).then(api.all);
     const chart = document.getElementById('chart');
     let lastW = chart ? chart.clientWidth : 0, timer = null;
     window.addEventListener('resize', () => {
@@ -53,12 +53,17 @@ window.dash = (function () {
 <nav class="site-nav" aria-label="Pages">
   <a class="site-name" href="index.html">Mexico drug enforcement data</a>
   <a class="tab" href="index.html">What data exists</a>
+  <span class="site-sep" aria-hidden="true">·</span>
   <a class="tab" href="seizures.html" aria-current="page">Seizures</a>
   <a class="tab" href="precursors.html">Precursors</a>
   <a class="tab" href="labs.html">Labs</a>
   <a class="tab" href="arrests.html">Arrests</a>
   <a class="tab" href="eradication.html">Eradication, incineration, airstrips</a>
-  <a class="tab" href="findings.html">Findings</a>
+</nav>
+<nav class="site-subnav" aria-label="Seizures">
+  <a href="seizures.html" aria-current="page">By source</a>
+  <a href="seizures_long.html">Long trend</a>
+  <a href="seizures_findings.html">Findings</a>
 </nav>
 <main>
 <style>
@@ -127,8 +132,6 @@ window.dash = (function () {
 .mx-axisyears { display: flex; justify-content: space-between; font-size: 11px; color: var(--color-fg-muted); margin-left: calc(17.1rem + 2 * var(--cds-gap-sm)); }
 .mx-notes { border-top: 1px solid var(--color-border-line); padding-top: var(--cds-pad-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); max-width: 72ch; }
 .mx-notes summary { cursor: pointer; color: var(--color-fg); }
-.mx-joins { display: flex; flex-direction: column; gap: 6px; font-size: var(--cds-font-size-caption); max-width: 80ch; line-height: 1.5; }
-.mx-joinline b { font-weight: var(--cds-font-weight-medium); }
 .mx-notes p { margin: var(--cds-gap-sm) 0 0; line-height: 1.55; }
 @media (prefers-reduced-motion: reduce) { .mx-caret { transition: none; } }
 @media (max-width: 600px) {
@@ -142,7 +145,7 @@ window.dash = (function () {
 <div class="mx">
   <header id="top">
     <h1 class="mx-title">Mexico drug seizures by source</h1>
-    <p class="mx-intro">How much of each drug Mexican agencies say they seized each year, from every government source we hold. Compare agencies, compare the different versions of one agency's own records, which do not always agree, or see each agency's long trend, joined from its sources where they agree.</p>
+    <p class="mx-intro">How much of each drug Mexican agencies say they seized each year, from every government source we hold. Compare agencies, or compare the different versions of one agency's own records, which do not always agree. The Long trend tab joins each agency's versions into one long line; the Findings tab reads them together.</p>
     <p class="mx-intro"><b>Two things to know first.</b> Kilograms and pills are different counts: pills are counted, not weighed, so they are never added to kilograms. And the &ldquo;national total&rdquo; (UNODC, and the all-agency table in the president&rsquo;s yearly report) is the federal prosecutor&rsquo;s (FGR) count of every drug put at its disposal, which already includes what the army, the navy and the police seized. Adding agencies to it, or to each other with the FGR, counts the same drugs twice.</p>
   </header>
 
@@ -150,10 +153,8 @@ window.dash = (function () {
     <div class="mx-views" role="group" aria-label="View">
       <button type="button" id="view-agency" data-view="agency" aria-pressed="true">One line per agency</button>
       <button type="button" id="view-versions" data-view="versions" aria-pressed="false">Versions of one agency's records</button>
-      <button type="button" id="view-long" data-view="long" aria-pressed="false">Long trend</button>
     </div>
     <p class="mx-viewhelp" id="help-agency">Each line is an agency's main source: the longest yearly series of its own records.</p>
-    <p class="mx-viewhelp" id="help-long" hidden>Each line joins the versions of one agency's records into one long national series, but only where they agree: at least three overlapping years and a median gap of 10 percent or less. Numbers are never rescaled, and values marked as errors are left out. The national total line is the FGR, UNODC and government-report series. Below the chart: how each line is built, and which sources were not joined.</p>
     <p class="mx-viewhelp" id="help-versions" hidden>Each line is one version of the same agency's records: an answer to a transparency request, a later pull of the same system, a yearly public sheet, or a table in the president's yearly report. The solid line is the main source.</p>
     <div class="mx-controls">
       <label class="mx-field" id="field-register" hidden>Agency
@@ -186,10 +187,6 @@ window.dash = (function () {
     <span data-draw="flag-toggle" hidden></span>
   </section>
 
-  <section id="joins-sec" aria-labelledby="joins-title" hidden>
-    <h2 class="mx-h2" id="joins-title">How each long line is built</h2>
-    <div class="mx-joins" data-draw="joins" data-source="joins"></div>
-  </section>
 
   <section id="table-sec" aria-labelledby="table-title">
     <h2 class="mx-h2" id="table-title">The same numbers, year by year</h2>
@@ -242,7 +239,7 @@ window.MX_STATE = window.MX_STATE || { view: 'agency', register: 'army', drug: '
   try {
     const q = new URLSearchParams(window.location.search);
     ['view', 'register', 'drug', 'unit', 'place'].forEach(k => { const v = q.get(k); if (v) window.MX_STATE[k] = v; });
-    if (!['agency', 'versions', 'long'].includes(window.MX_STATE.view)) window.MX_STATE.view = 'agency';
+    if (!['agency', 'versions'].includes(window.MX_STATE.view)) window.MX_STATE.view = 'agency';
   } catch (e) { /* no query string support: keep the defaults */ }
 })();
 </script>
@@ -325,16 +322,13 @@ window.MX = (function () {
 })();
 
 window.mxRedraw = function () {
-  ['register-select', 'unit-select', 'place-select', 'legend', 'chart', 'table', 'flag-toggle', 'sel-text', 'joins'].forEach(n => dash.draw(n));
+  ['register-select', 'unit-select', 'place-select', 'legend', 'chart', 'table', 'flag-toggle', 'sel-text'].forEach(n => dash.draw(n));
 };
 
 // Show the agency selector and the right help text for the view the page opens on
 document.querySelectorAll('#field-register').forEach(el => { el.hidden = window.MX_STATE.view !== 'versions'; });
 document.querySelectorAll('#help-agency').forEach(el => { el.hidden = window.MX_STATE.view !== 'agency'; });
 document.querySelectorAll('#help-versions').forEach(el => { el.hidden = window.MX_STATE.view !== 'versions'; });
-document.querySelectorAll('#help-long, #joins-sec').forEach(el => { el.hidden = window.MX_STATE.view !== 'long'; });
-document.querySelectorAll('#field-place').forEach(el => { el.hidden = window.MX_STATE.view === 'long'; });
-if (window.MX_STATE.view === 'long') window.MX_STATE.place = '00';
 // The view buttons, scale and years have fixed choices written in the HTML; scripts only listen
 document.querySelectorAll('[data-view]').forEach(btn => {
   btn.setAttribute('aria-pressed', String(btn.getAttribute('data-view') === window.MX_STATE.view));
@@ -346,9 +340,6 @@ document.querySelectorAll('[data-view]').forEach(btn => {
     document.querySelectorAll('#field-register').forEach(el => { el.hidden = v !== 'versions'; });
     document.querySelectorAll('#help-agency').forEach(el => { el.hidden = v !== 'agency'; });
     document.querySelectorAll('#help-versions').forEach(el => { el.hidden = v !== 'versions'; });
-    document.querySelectorAll('#help-long, #joins-sec').forEach(el => { el.hidden = v !== 'long'; });
-    document.querySelectorAll('#field-place').forEach(el => { el.hidden = v === 'long'; });
-    if (v === 'long') window.MX_STATE.place = '00';
     window.mxRedraw();
   });
 });
@@ -432,28 +423,6 @@ dash.draw('flag-toggle', el => {
 </script>
 
 <script>
-// How each long line was joined, for the drug and unit chosen
-dash.draw('joins', box => {
-  const d = dash.data('joins'), st = window.MX_STATE;
-  if (st.view !== 'long') { box.replaceChildren(); return; }
-  if (d.status !== 'ok') { box.textContent = 'Loading'; return; }
-  const ls = window.MX.lines() || [];
-  const out = ls.map(l => {
-    const J = d.data.filter(j => j.source_id === l.source_id && j.drug === st.drug && j.unit === st.unit);
-    const used = J.filter(j => j.status === 'base' || j.status === 'joined').sort((a, b) => +a.first_year - +b.first_year);
-    const notUsed = J.filter(j => j.status !== 'base' && j.status !== 'joined');
-    const div = document.createElement('div'); div.className = 'mx-joinline';
-    const h = document.createElement('b'); h.textContent = l.name + ': ';
-    const yrs = j => j.first_year === j.last_year ? j.first_year : j.first_year + ' to ' + j.last_year;
-    const t1 = used.map(j => yrs(j) + ', ' + j.source_label + (j.status === 'joined' ? ' (agrees: median gap ' + j.median_gap + '% over ' + j.overlap + ' years)' : '')).join('; ');
-    const desc = { 'differs': 'differs', 'too little overlap': 'too little overlap', 'agrees, adds no years': 'agrees, adds no years' };
-    const t2 = notUsed.length ? ' Not joined: ' + notUsed.map(j => j.source_label + ' (' + desc[j.status] + (j.status === 'differs' ? ', median gap ' + j.median_gap + '%' : '') + ')').join('; ') + '.' : '';
-    div.append(h, document.createTextNode(t1 + '.' + t2));
-    return div;
-  });
-  box.replaceChildren(...out);
-});
-
 // Names the current selection, over the chart and over the table
 dash.draw('sel-text', el => {
   const st = window.MX_STATE, L = window.MX_LABELS;
