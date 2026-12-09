@@ -89,7 +89,7 @@
     <h2 id="f1">Army + navy + police ≈ FGR ≈ UNODC: the same drugs, counted at different points</h2>
     <p>The army, the navy and the police seize drugs and hand them to the federal prosecutor (FGR). The FGR&rsquo;s count is the number Mexico reports to UNODC. So the FGR and UNODC match almost exactly, and the three agencies added up land near them, sometimes above, sometimes below.</p>
     <p>The rule that follows: use one of them, never their sum. Adding the FGR to the agencies counts the same drugs twice, roughly double (dashed line).</p>
-    <p>How close, year by year: the FGR is within 5 percent of UNODC in 5 to 6 of 7 years for cocaine, heroin and marijuana, and the two move together almost perfectly (correlation 0.98 to 1.00). The agencies added up are within 25 percent of UNODC in about half the years, and follow the same ups and downs (correlation 0.85 to 0.99). Adding the FGR to them gives at least one and a half times UNODC in 31 of 35 drug years.</p>
+    <p>How close, year by year: the FGR is within 5 percent of UNODC in 5 to 6 of 7 years for cocaine, heroin and marijuana, and the two move together almost perfectly (correlation 0.98 to 1.00). The agencies added up are within 25 percent of UNODC in about half the years, and follow the same ups and downs (correlation 0.85 to 0.99). Adding the FGR to them gives at least one and a half times UNODC in 31 of 35 comparisons (one drug in one year).</p>
     <p>One warning: for methamphetamine, and for fentanyl in some years, UNODC&rsquo;s number is higher than the FGR&rsquo;s (methamphetamine: 0 of 7 years within 5 percent). For these two drugs the national total is less certain.</p>
     <div class="fd-scroll"><table class="fd-measure" id="m1"></table></div>
     <div class="fd-legend" id="lg1"></div>
@@ -154,11 +154,11 @@
     <div class="fd-num">Finding 5 · One number is not enough</div>
     <h2 id="f5">The same agency can give very different numbers in different documents</h2>
     <p>The army&rsquo;s own register says it seized 461,781 kilograms of marijuana in 2015. The president&rsquo;s report says 1,153,700 kilograms for the army that year, two and a half times more, and the army&rsquo;s yearly public sheets say about the same as the report; the sheets add marijuana incinerated. The navy goes the other way: its register says 9,803 kilograms of cocaine in 2020, the president&rsquo;s report 1,012.</p>
-    <p>How often they differ: we compared every year in which two documents of the same agency both give a figure, 619 cases for the five main drugs. In 65 percent they agree within 1 percent, and in 15 percent they differ by more than 25 percent. The army&rsquo;s documents agree most (338 of 450 years within 1 percent); the navy&rsquo;s least (14 of 31 years more than 25 percent apart).</p>
+    <p>How often they differ: there is one comparison for every year in which two documents of the same agency both give a figure, 619 comparisons for the five main drugs. In 65 percent they agree within 1 percent, and in 15 percent they differ by more than 25 percent. The army&rsquo;s documents agree most (338 of 450 comparisons within 1 percent); the navy&rsquo;s least (14 of 31 comparisons more than 25 percent apart).</p>
     <div class="fd-legend" id="lg5"></div>
-    <div class="fd-charts"><div class="fd-chart" id="c5m"><h3>Years in which two documents of the same agency agree or differ</h3><p class="unit">Share of the years both give a figure, kilograms, five main drugs</p></div></div>
-    <p>It got worse over time. Documents of the same agency agree within 1 percent in 90 percent of the years up to 2006, 84 percent under Calderón, 68 percent under Peña Nieto and 30 percent under López Obrador. The years more than 25 percent apart went from about 1 in 10 to 28 percent. Without the army the drop is sharper: under López Obrador only 7 of 72 years agree within 1 percent. Part of this is that recent years have more kinds of documents (INEGI censuses, journalists&rsquo; requests), which differ more by nature.</p>
-    <div class="fd-charts"><div class="fd-chart" id="c5e"><h3>Agreement between documents of the same agency, by period</h3><p class="unit">Share of the years both give a figure</p></div></div>
+    <div class="fd-charts"><div class="fd-chart" id="c5m"><h3>Comparisons in which two documents of the same agency agree or differ</h3><p class="unit">Share of comparisons (one year, two documents), kilograms, five main drugs</p></div></div>
+    <p>It got worse over time. Documents of the same agency agree within 1 percent in 90 percent of the comparisons up to 2006, 84 percent under Calderón, 68 percent under Peña Nieto and 30 percent under López Obrador. The comparisons more than 25 percent apart went from about 1 in 10 to 28 percent. Without the army the drop is sharper: under López Obrador only 7 of 72 comparisons agree within 1 percent. Part of this is that recent years have more kinds of documents (INEGI censuses, journalists&rsquo; requests), which differ more by nature.</p>
+    <div class="fd-charts"><div class="fd-chart" id="c5e"><h3>Agreement between documents of the same agency, by period</h3><p class="unit">Share of comparisons (one year, two documents)</p></div></div>
     <div class="fd-charts">
       <div class="fd-chart" id="c5a"><h3>Army, marijuana, three documents</h3><p class="unit">Kilograms</p></div>
       <div class="fd-chart" id="c5b"><h3>Navy, cocaine, two documents</h3><p class="unit">Kilograms</p></div>
@@ -367,13 +367,13 @@ function bands(box, rows, BANDS, ROWS) {
   PAN.forEach(([k, name], i) => {
     const t = tot[k]; if (!t) return;
     const n = d3.sum(Object.values(t)); const y = i * rowH;
-    svg.append('text').attr('x', 0).attr('y', y + rowH / 2).attr('dominant-baseline', 'middle').style('font-weight', k === 'all' ? 600 : 400).text(name + ' (' + n + ' years)');
+    svg.append('text').attr('x', 0).attr('y', y + rowH / 2).attr('dominant-baseline', 'middle').style('font-weight', k === 'all' ? 600 : 400).text(name + ' (' + n + ' comparisons)');
     let acc = 0;
     BANDS.forEach(([key, lab, c]) => {
       const v = 100 * (t[key] || 0) / n; if (!v) return;
       const x0 = x(acc), x1 = x(acc + v);
       svg.append('rect').attr('x', x0 + 1).attr('y', y + 6).attr('width', Math.max(0, x1 - x0 - 2)).attr('height', rowH - 12).attr('rx', 3).style('fill', c)
-        .append('title').text(name + ', ' + lab + ': ' + (t[key] || 0) + ' of ' + n + ' years (' + d3.format('.0f')(v) + '%)');
+        .append('title').text(name + ', ' + lab + ': ' + (t[key] || 0) + ' of ' + n + ' comparisons (' + d3.format('.0f')(v) + '%)');
       if (x1 - x0 > 30) svg.append('text').attr('x', x0 + 6).attr('y', y + rowH / 2).attr('dominant-baseline', 'middle').style('fill', 'var(--color-bg)').style('font-size', '11px').text(d3.format('.0f')(v) + '%');
       acc += v;
     });
