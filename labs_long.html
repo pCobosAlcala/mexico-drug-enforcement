@@ -125,7 +125,7 @@ const fmt = v => d3.format(',.0f')(v);
 const intTicks = (y, n) => { const t = y.ticks(n).filter(Number.isInteger); return t.length ? t : [0]; };
 let P = null, J = null;
 
-Promise.all([d3.csv('data/labs_long_pieces.csv?v=2026-12-09'), d3.csv('data/labs_long_joins.csv?v=2026-12-09')]).then(([p, j]) => {
+Promise.all([d3.csv('data/labs_long_pieces.csv?v=2026-12-09b'), d3.csv('data/labs_long_joins.csv?v=2026-12-09b')]).then(([p, j]) => {
   P = p.map(r => ({ panel: r.panel, panelLabel: r.panel_label, drug: r.product, unit: 'labs', year: +r.year, v: +r.amount, source: r.source, label: r.label, rank: +r.rank, partial: r.partial === '1' }));
   J = j.map(x => Object.assign({}, x, { drug: x.product, unit: 'labs' }));
   controls(); draw();

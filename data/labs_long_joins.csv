@@ -10,6 +10,8 @@ sedena,all,sedena_gitoc_labs,GI-TOC tables,2,"used, agrees",2,2023,2024,25,0
 sedena,all,sedena_yearly_sheets_labs,Yearly public sheets,3,"used, agrees",3,2024,2026,10,0
 sedena,all,sedena_quinto_labs,Quinto Elemento lab map,4,"agrees, adds no years",0,,,6,0
 sedena,all,alejandro_consolidated_labs|SEDENA,"Compiled file, SEDENA column",5,"agrees, adds no years",0,,,19,0
+sedena,all,sedena_fentanyl_sites_labs,Fentanyl pill sites (transparency answer in the press),6,differs,0,,,5,98.9
+sedena,fentanyl,sedena_fentanyl_sites_labs,Fentanyl pill sites (transparency answer in the press),6,base,6,2019,2024,,
 sedena,cocaine,sedena_folio179_labs,Register (transparency answer),1,base,2,2021,2022,,
 sedena,cocaine,sedena_gitoc_labs,GI-TOC tables,2,"used, agrees",2,2023,2024,2,0
 sedena,heroin,sedena_folio179_labs,Register (transparency answer),1,base,11,2007,2019,,
