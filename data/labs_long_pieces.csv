@@ -1,0 +1,123 @@
+panel,panel_label,product,year,amount,source,label,rank,partial
+fgr,FGR (federal prosecutors),all,2006,31,alejandro_consolidated_labs|FGR,"Compiled file, FGR column",2,0
+fgr,FGR (federal prosecutors),all,2007,29,alejandro_consolidated_labs|FGR,"Compiled file, FGR column",2,0
+fgr,FGR (federal prosecutors),all,2008,58,alejandro_consolidated_labs|FGR,"Compiled file, FGR column",2,0
+fgr,FGR (federal prosecutors),all,2009,213,alejandro_consolidated_labs|FGR,"Compiled file, FGR column",2,0
+fgr,FGR (federal prosecutors),all,2010,158,alejandro_consolidated_labs|FGR,"Compiled file, FGR column",2,0
+fgr,FGR (federal prosecutors),all,2011,227,alejandro_consolidated_labs|FGR,"Compiled file, FGR column",2,0
+fgr,FGR (federal prosecutors),all,2012,270,alejandro_consolidated_labs|FGR,"Compiled file, FGR column",2,0
+fgr,FGR (federal prosecutors),all,2013,128,alejandro_consolidated_labs|FGR,"Compiled file, FGR column",2,0
+fgr,FGR (federal prosecutors),all,2014,142,alejandro_consolidated_labs|FGR,"Compiled file, FGR column",2,0
+fgr,FGR (federal prosecutors),all,2015,193,fgr_cnpjf_labs,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),all,2016,136,fgr_cnpjf_labs,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),all,2017,100,fgr_cnpjf_labs,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),all,2018,61,fgr_cnpjf_labs,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),all,2019,46,fgr_cnpjf_labs,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),all,2020,56,fgr_cnpjf_labs,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),all,2021,18,fgr_cnpjf_labs,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),all,2022,25,fgr_cnpjf_labs,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),all,2023,61,fgr_cnpjf_labs,INEGI census of the FGR,1,0
+fgr,FGR (federal prosecutors),all,2024,27,fgr_cnpjf_labs,INEGI census of the FGR,1,0
+national,UNODC (reported for the country),all,2020,56,unodc_labs,UNODC questionnaire,1,0
+national,UNODC (reported for the country),all,2021,18,unodc_labs,UNODC questionnaire,1,0
+national,UNODC (reported for the country),all,2022,25,unodc_labs,UNODC questionnaire,1,0
+national,UNODC (reported for the country),all,2023,101,unodc_labs,UNODC questionnaire,1,0
+national,UNODC (reported for the country),all,2024,13,unodc_labs,UNODC questionnaire,1,0
+national,UNODC (reported for the country),cocaine,2021,1,unodc_labs,UNODC questionnaire,1,0
+national,UNODC (reported for the country),heroin,2020,2,unodc_labs,UNODC questionnaire,1,0
+national,UNODC (reported for the country),meth,2020,54,unodc_labs,UNODC questionnaire,1,0
+national,UNODC (reported for the country),meth,2021,17,unodc_labs,UNODC questionnaire,1,0
+national,UNODC (reported for the country),meth,2022,25,unodc_labs,UNODC questionnaire,1,0
+national,UNODC (reported for the country),meth,2023,101,unodc_labs,UNODC questionnaire,1,0
+national,UNODC (reported for the country),meth,2024,13,unodc_labs,UNODC questionnaire,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2007,137,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2008,131,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2009,70,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2010,5,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2011,5,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2012,5,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2013,16,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2014,32,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2015,18,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2016,6,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2017,12,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2018,1,pf_folio_labs|PF,Federal Police register,1,0
+pfgn,"Federal Police, then Guardia Nacional",all,2019,0,gn_anexo1_labs,"Guardia Nacional, specialized units",2,1
+pfgn,"Federal Police, then Guardia Nacional",all,2020,2,gn_anexo1_labs,"Guardia Nacional, specialized units",2,0
+pfgn,"Federal Police, then Guardia Nacional",all,2021,0,gn_anexo1_labs,"Guardia Nacional, specialized units",2,0
+pfgn,"Federal Police, then Guardia Nacional",all,2024,5,gn_inegi_cnspf_labs,"Guardia Nacional, INEGI census",4,0
+pfgn,"Federal Police, then Guardia Nacional",all,2025,29,gn_inegi_cnspf_labs,"Guardia Nacional, INEGI census",4,0
+pfgn,"Federal Police, then Guardia Nacional",meth,2021,1,gn_anexo2_labs,"Guardia Nacional, state coordinations",3,0
+pfgn,"Federal Police, then Guardia Nacional",not_stated,2020,3,gn_anexo2_labs,"Guardia Nacional, state coordinations",3,0
+pfgn,"Federal Police, then Guardia Nacional",not_stated,2021,2,gn_anexo2_labs,"Guardia Nacional, state coordinations",3,0
+sedena,SEDENA (army),all,1990,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,1995,3,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,1996,3,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,1999,3,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2000,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2002,2,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2003,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2005,3,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2006,2,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2007,22,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2008,51,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2009,198,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2010,151,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2011,218,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2012,247,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2013,108,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2014,112,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2015,185,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2016,112,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2017,98,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2018,58,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2019,96,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2020,322,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2021,217,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2022,492,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),all,2023,948,sedena_gitoc_labs,GI-TOC tables,2,0
+sedena,SEDENA (army),all,2024,139,sedena_yearly_sheets_labs,Yearly public sheets,3,0
+sedena,SEDENA (army),all,2025,142,sedena_yearly_sheets_labs,Yearly public sheets,3,0
+sedena,SEDENA (army),all,2026,59,sedena_yearly_sheets_labs,Yearly public sheets,3,1
+sedena,SEDENA (army),cocaine,2021,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,2022,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),cocaine,2023,3,sedena_gitoc_labs,GI-TOC tables,2,0
+sedena,SEDENA (army),cocaine,2024,1,sedena_gitoc_labs,GI-TOC tables,2,1
+sedena,SEDENA (army),heroin,2007,4,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,2008,2,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,2009,2,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,2010,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,2011,3,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,2012,3,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,2013,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,2014,2,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,2015,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,2017,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),heroin,2019,3,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,1990,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,1995,3,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,1996,3,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,1999,3,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2000,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2002,2,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2003,1,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2005,3,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2006,2,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2007,18,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2008,49,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2009,196,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2010,150,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2011,215,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2012,244,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2013,107,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2014,110,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2015,184,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2016,112,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2017,97,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2018,58,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2019,93,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2020,322,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2021,216,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2022,491,sedena_folio179_labs,Register (transparency answer),1,0
+sedena,SEDENA (army),meth,2023,945,sedena_gitoc_labs,GI-TOC tables,2,0
+sedena,SEDENA (army),meth,2024,97,sedena_gitoc_labs,GI-TOC tables,2,1

@@ -1,0 +1,24 @@
+panel,product,source,label,rank,status,years_used,first_used,last_used,overlap,median_gap
+national,all,unodc_labs,UNODC questionnaire,1,base,5,2020,2024,,
+national,cocaine,unodc_labs,UNODC questionnaire,1,base,1,2021,2021,,
+national,heroin,unodc_labs,UNODC questionnaire,1,base,1,2020,2020,,
+national,meth,unodc_labs,UNODC questionnaire,1,base,5,2020,2024,,
+fgr,all,fgr_cnpjf_labs,INEGI census of the FGR,1,base,10,2015,2024,,
+fgr,all,alejandro_consolidated_labs|FGR,"Compiled file, FGR column",2,"used, agrees",9,2006,2014,10,1.3
+sedena,all,sedena_folio179_labs,Register (transparency answer),1,base,25,1990,2022,,
+sedena,all,sedena_gitoc_labs,GI-TOC tables,2,"used, agrees",2,2023,2024,25,0
+sedena,all,sedena_yearly_sheets_labs,Yearly public sheets,3,"used, agrees",3,2024,2026,10,0
+sedena,all,sedena_quinto_labs,Quinto Elemento lab map,4,"agrees, adds no years",0,,,6,0
+sedena,all,alejandro_consolidated_labs|SEDENA,"Compiled file, SEDENA column",5,"agrees, adds no years",0,,,19,0
+sedena,cocaine,sedena_folio179_labs,Register (transparency answer),1,base,2,2021,2022,,
+sedena,cocaine,sedena_gitoc_labs,GI-TOC tables,2,"used, agrees",2,2023,2024,2,0
+sedena,heroin,sedena_folio179_labs,Register (transparency answer),1,base,11,2007,2019,,
+sedena,heroin,sedena_gitoc_labs,GI-TOC tables,2,"agrees, adds no years",0,,,11,0
+sedena,meth,sedena_folio179_labs,Register (transparency answer),1,base,25,1990,2022,,
+sedena,meth,sedena_gitoc_labs,GI-TOC tables,2,"used, agrees",2,2023,2024,25,0
+pfgn,all,pf_folio_labs|PF,Federal Police register,1,base,12,2007,2018,,
+pfgn,all,gn_anexo1_labs,"Guardia Nacional, specialized units",2,successor institution,3,2019,2021,0,
+pfgn,all,gn_anexo2_labs,"Guardia Nacional, state coordinations",3,"agrees, adds no years",0,,,1,50
+pfgn,all,gn_inegi_cnspf_labs,"Guardia Nacional, INEGI census",4,"used, not tested",2,2024,2025,0,
+pfgn,meth,gn_anexo2_labs,"Guardia Nacional, state coordinations",3,base,1,2021,2021,,
+pfgn,not_stated,gn_anexo2_labs,"Guardia Nacional, state coordinations",3,base,2,2020,2021,,

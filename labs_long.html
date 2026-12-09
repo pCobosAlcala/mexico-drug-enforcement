@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labs long trend</title>
+<meta name="description" content="Clandestine labs dismantled in Mexico, each agency reconstructed over the longest period possible from all the versions of its records, colored by the document each year comes from.">
+<link rel="stylesheet" href="site.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+.lt { display: flex; flex-direction: column; gap: 28px; }
+.lt-title { font-family: var(--font-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.lt-intro { margin: 8px 0 0; max-width: 72ch; line-height: 1.55; color: var(--color-fg-muted); }
+.lt-panel { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 16px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: flex-end; }
+.lt-field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--color-fg-muted); }
+.lt-rule { font-size: 13px; color: var(--color-fg-muted); max-width: 72ch; margin: 0; flex-basis: 100%; line-height: 1.5; }
+.lt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 28px 24px; }
+.lt-card h2 { font-size: 15px; font-weight: 600; margin: 0 0 2px; }
+.lt-card .sub { font-size: 12px; color: var(--color-fg-muted); margin: 0 0 6px; }
+.lt-card svg { display: block; overflow: visible; }
+.lt-card .tick text { fill: var(--cds-text-secondary); font-size: 11px; font-family: var(--font-sans); }
+.lt-card .domain, .lt-card .tick line { stroke: var(--cds-chart-axis); }
+.lt-card .grid line { stroke: var(--cds-chart-grid); }
+.lt-leg { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+.lt-leg li { display: flex; gap: 7px; align-items: center; }
+.lt-sw { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.lt-leg .yrs { color: var(--color-fg-muted); }
+.lt-empty { font-size: 13px; color: var(--color-fg-muted); padding: 30px 0; }
+.lt-wrap { position: relative; }
+.lt-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: 8px; padding: 6px 10px; font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; z-index: 2; }
+.lt-h2 { font-size: 18px; font-weight: 600; margin: 0 0 8px; }
+.lt-tablewrap { overflow-x: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+.lt-table { border-collapse: collapse; font-size: 13px; width: 100%; }
+.lt-table th, .lt-table td { padding: 6px 10px; text-align: left; border-bottom: 1px solid var(--color-border-line); }
+.lt-table th { color: var(--color-fg-muted); font-weight: 600; }
+.lt-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.lt-table tr.no td { color: var(--color-fg-muted); }
+.lt-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.lt-chip { font: inherit; font-size: 13px; display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px 4px 8px; border-radius: 999px; border: 1px solid var(--color-border-line); background: var(--color-bg); color: var(--color-fg); cursor: pointer; }
+.lt-chip[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
+.lt-chip i { display: inline-block; width: 18px; border-top: 3px solid; }
+.lt-all svg { display: block; overflow: visible; }
+.lt-all .tick text { fill: var(--cds-text-secondary); font-size: 12px; font-family: var(--font-sans); }
+.lt-all .domain, .lt-all .tick line { stroke: var(--cds-chart-axis); }
+.lt-all .grid line { stroke: var(--cds-chart-grid); }
+.lt-tip.multi { white-space: normal; min-width: 270px; }
+.lt-tip .row { display: grid; grid-template-columns: 10px 1fr auto; gap: 2px 8px; align-items: baseline; }
+.lt-tip .row i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.lt-tip .src { grid-column: 2 / 4; color: var(--color-fg-muted); font-size: 11px; margin: 0 0 4px; }
+.lt-cap { font-size: 13px; color: var(--color-fg-muted); max-width: 72ch; line-height: 1.5; margin: 8px 0 0; }
+</style>
+</head>
+<body>
+<div class="site-wrap">
+<nav class="site-nav" aria-label="Pages">
+  <a class="site-name" href="index.html">Mexico drug enforcement data</a>
+  <a class="tab" href="index.html">What data exists</a>
+  <span class="site-sep" aria-hidden="true">·</span>
+  <a class="tab" href="seizures.html">Seizures</a>
+  <a class="tab" href="precursors.html">Precursors</a>
+  <a class="tab" href="labs.html" aria-current="page">Labs</a>
+  <a class="tab" href="arrests.html">Arrests</a>
+  <a class="tab" href="eradication.html">Eradication, incineration, airstrips</a>
+</nav>
+<nav class="site-subnav" aria-label="Labs">
+  <a href="labs.html">By source</a>
+  <a href="labs_long.html" aria-current="page">Long trend</a>
+</nav>
+<main class="lt">
+  <header>
+    <h1 class="lt-title">Labs: the long trend of each agency</h1>
+    <p class="lt-intro">Clandestine labs each agency says it dismantled, reconstructed over the longest period we can, as an idea of the trend rather than an exact figure. The same records reach us in several documents (transparency answers, yearly sheets, the GI-TOC tables, Quinto Elemento's map, compiled files), and each line joins them. First every agency in one chart, colored by agency; then one chart per agency, colored by the document each year comes from, each with its own scale.</p>
+  </header>
+
+  <section class="lt-panel" aria-label="What to show">
+    <label class="lt-field">Drug produced <select id="f-drug" aria-label="Drug produced"></select></label>
+    <label class="lt-field" hidden>Unit <select id="f-unit" aria-label="Unit"></select></label>
+    <label class="lt-field">Scale <select id="f-scale" aria-label="Scale"><option value="linear">Linear</option><option value="log">Logarithmic</option></select></label>
+    <p class="lt-rule">How a line is built: each year takes the agency's main source first. Another version fills the years it lacks only if the two agree within 25 percent (median gap over the years both cover); a version that differs more is left out and listed below. Numbers are never rescaled. Values marked as errors are left out. Hollow points: a year the source covers only in part. Shaded: López Obrador's term, December 2018 to September 2024.</p>
+  </section>
+
+  <section aria-labelledby="all-title">
+    <h2 class="lt-h2" id="all-title">All agencies in one chart</h2>
+    <div class="lt-chips" id="chips" aria-label="Agencies shown; click to hide or show"></div>
+    <div class="lt-all lt-wrap" id="all"></div>
+    <p class="lt-cap">One color per agency. Point at a year to see each agency's value and the document it comes from. Click a name to hide or show its line. UNODC's figure is the one Mexico reports for the whole country; it matches the FGR's count, not the army's. Drug produced: recorded mainly in the army's records, where almost every lab is a methamphetamine lab.</p>
+  </section>
+
+  <section aria-labelledby="sep-title">
+    <h2 class="lt-h2" id="sep-title">One chart per agency, colored by document</h2>
+    <div class="lt-grid" id="grid" aria-label="One chart per agency"></div>
+  </section>
+
+  <section aria-labelledby="t-title">
+    <h2 class="lt-h2" id="t-title">How each line is built</h2>
+    <div class="lt-tablewrap"><table class="lt-table" id="joins"></table></div>
+    <p class="lt-cap">Gap: the median difference, in percent, between a version and the line already built, over the years both cover. &ldquo;Not tested&rdquo;: the two share fewer than two years, so the version is used without a test. The Guardia Nacional continues the Federal Police, a different institution, so it is joined without a test.</p>
+  </section>
+</main>
+<footer class="site-foot">Working draft, November 2026.</footer>
+</div>
+
+<script>
+const LAB = {
+  drug: { all: 'All labs', meth: 'Methamphetamine', cocaine: 'Cocaine', heroin: 'Heroin', fentanyl: 'Fentanyl', not_stated: 'Drug not stated' },
+  unit: { labs: 'labs' },
+  unitShort: { labs: 'labs' },
+  panels: ['national', 'fgr', 'sedena', 'pfgn'],
+  panelSub: { national: 'The figure Mexico reports, 2020 on', fgr: 'Labs registered by the FGR', sedena: 'Its own records', pfgn: 'Federal Police to 2018, then its successor' },
+  status: { base: 'Main source', 'used, agrees': 'Used, agrees', 'used, not tested': 'Used, not tested', 'successor institution': 'Successor institution', 'agrees, adds no years': 'Agrees, adds no years', differs: 'Not used, differs' }
+};
+const ST = { drug: 'all', unit: 'labs', scale: 'linear' };
+try { const q = new URLSearchParams(location.search); ['drug', 'unit', 'scale'].forEach(k => { if (q.get(k)) ST[k] = q.get(k); }); } catch (e) {}
+const color = r => 'var(--s' + (((+r - 1) % 10) + 1) + ')';
+// one color per agency in the all-in-one chart, the site's agency colors
+const ACOL = { national: 'var(--color-fg)', fgr: 'var(--s5)', sedena: 'var(--s1)', pfgn: 'var(--s3)' };
+const ANAME = { national: 'UNODC (reported)', fgr: 'FGR', sedena: 'SEDENA (army)', pfgn: 'Federal Police, then Guardia Nacional' };
+const OFF = {};
+const fmt = v => d3.format(',.0f')(v);
+// whole-number ticks only: labs are counts
+const intTicks = (y, n) => { const t = y.ticks(n).filter(Number.isInteger); return t.length ? t : [0]; };
+let P = null, J = null;
+
+Promise.all([d3.csv('data/labs_long_pieces.csv?v=2026-12-09'), d3.csv('data/labs_long_joins.csv?v=2026-12-09')]).then(([p, j]) => {
+  P = p.map(r => ({ panel: r.panel, panelLabel: r.panel_label, drug: r.product, unit: 'labs', year: +r.year, v: +r.amount, source: r.source, label: r.label, rank: +r.rank, partial: r.partial === '1' }));
+  J = j.map(x => Object.assign({}, x, { drug: x.product, unit: 'labs' }));
+  controls(); draw();
+});
+
+function controls() {
+  const top = ['all', 'meth', 'cocaine', 'heroin', 'fentanyl', 'not_stated'];
+  const drugs = [...new Set(P.map(r => r.drug))];
+  const order = top.filter(d => drugs.includes(d)).concat(drugs.filter(d => !top.includes(d)).sort());
+  const ds = document.getElementById('f-drug');
+  ds.replaceChildren(...order.map(d => new Option(LAB.drug[d] || d, d)));
+  if (!drugs.includes(ST.drug)) ST.drug = order[0];
+  ds.value = ST.drug;
+  ds.onchange = () => { ST.drug = ds.value; units(); draw(); };
+  units();
+  const sc = document.getElementById('f-scale'); sc.value = ST.scale; sc.onchange = () => { ST.scale = sc.value; draw(); };
+}
+function units() {
+  const us = [...new Set(P.filter(r => r.drug === ST.drug).map(r => r.unit))].sort();
+  if (!us.includes(ST.unit)) ST.unit = us.includes('kg') ? 'kg' : us[0];
+  const u = document.getElementById('f-unit');
+  u.replaceChildren(...us.map(x => new Option(LAB.unit[x] || x, x)));
+  u.value = ST.unit;
+  u.onchange = () => { ST.unit = u.value; draw(); };
+}
+
+function draw() {
+  const rows = P.filter(r => r.drug === ST.drug && r.unit === ST.unit);
+  const x0 = d3.min(rows, r => r.year), x1 = d3.max(rows, r => r.year);
+  allChart(rows, x0, x1);
+  const grid = document.getElementById('grid');
+  grid.replaceChildren();
+  const later = [];
+  LAB.panels.forEach(pn => {
+    const pts = rows.filter(r => r.panel === pn).sort((a, b) => a.year - b.year);
+    const card = document.createElement('article'); card.className = 'lt-card';
+    const name = pts.length ? pts[0].panelLabel : { national: 'UNODC (reported for the country)', fgr: 'FGR (federal prosecutors)', sedena: 'SEDENA (army)', pfgn: 'Federal Police, then Guardia Nacional' }[pn];
+    const h = document.createElement('h2'); h.textContent = name;
+    const sub = document.createElement('p'); sub.className = 'sub'; sub.textContent = LAB.panelSub[pn] + ' · ' + (LAB.unit[ST.unit] || ST.unit);
+    card.append(h, sub);
+    grid.append(card);
+    later.push({ card, pts, name });
+  });
+  // draw once every card is in the grid, so each chart gets its column's width
+  later.forEach(({ card, pts, name }) => {
+    if (!pts.length) { const e = document.createElement('div'); e.className = 'lt-empty'; e.textContent = 'No data for this drug and unit.'; card.append(e); return; }
+    chart(card, pts, x0, x1, name);
+    // legend: each source with the years it gives
+    const ul = document.createElement('ul'); ul.className = 'lt-leg';
+    d3.groups(pts, p => p.rank).sort((a, b) => a[0] - b[0]).forEach(([rk, ps]) => {
+      const li = document.createElement('li');
+      const sw = document.createElement('span'); sw.className = 'lt-sw'; sw.style.background = color(rk);
+      const yrs = ps.map(p => p.year);
+      const t = document.createElement('span'); t.textContent = ps[0].label + ' ';
+      const y = document.createElement('span'); y.className = 'yrs'; y.textContent = compactYears(yrs);
+      li.append(sw, t, y); ul.append(li);
+    });
+    card.append(ul);
+  });
+  table();
+}
+// Every agency on one axis, colored by agency; the readout names each value's document
+function allChart(rows, x0, x1) {
+  const box = document.getElementById('all');
+  box.replaceChildren();
+  const chips = document.getElementById('chips');
+  const present = LAB.panels.filter(pn => rows.some(r => r.panel === pn));
+  chips.replaceChildren(...present.map(pn => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'lt-chip'; b.setAttribute('aria-pressed', String(!OFF[pn]));
+    const i = document.createElement('i'); i.style.borderTopColor = ACOL[pn];
+    b.append(i, document.createTextNode(ANAME[pn]));
+    b.onclick = () => { OFF[pn] = !OFF[pn]; allChart(rows, x0, x1); };
+    return b;
+  }));
+  const S = present.filter(pn => !OFF[pn]).map(pn => ({ pn, pts: rows.filter(r => r.panel === pn).sort((a, b) => a.year - b.year) }));
+  const all = S.flatMap(t => t.pts);
+  if (!all.length) { const e = document.createElement('div'); e.className = 'lt-empty'; e.textContent = 'Every agency is hidden.'; box.append(e); return; }
+  const w = Math.max(300, box.clientWidth), h = 320, m = { t: 10, r: 16, b: 24, l: 60 };
+  const x = d3.scaleLinear().domain([x0, Math.max(x1, x0 + 1)]).range([m.l, w - m.r]);
+  const pos = all.filter(p => p.v > 0);
+  const y = ST.scale === 'log' && pos.length ? d3.scaleLog().domain(d3.extent(pos, p => p.v)).nice().range([h - m.b, m.t])
+                                            : d3.scaleLinear().domain([0, d3.max(all, p => p.v) || 1]).nice().range([h - m.b, m.t]);
+  const Y = v => ST.scale === 'log' ? (v > 0 ? y(v) : null) : y(v);
+  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img')
+    .attr('aria-label', 'All agencies, ' + (LAB.drug[ST.drug] || ST.drug) + ', ' + (LAB.unit[ST.unit] || ST.unit) + ', one line per agency');
+  const a0 = Math.max(2018.92, x0), a1 = Math.min(2024.75, x1);
+  if (a1 > a0) svg.append('rect').attr('x', x(a0)).attr('width', x(a1) - x(a0)).attr('y', m.t).attr('height', h - m.t - m.b).style('fill', 'var(--amlo-band)').style('opacity', 0.45);
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 5)).tickSize(-(w - m.l - m.r)).tickFormat('')).call(g => g.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(8).tickFormat(d3.format('d')));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 5)).tickFormat(d3.format(',d'))).call(g => g.select('.domain').remove());
+  S.forEach(({ pn, pts }) => {
+    for (let i = 1; i < pts.length; i++) {
+      const a = pts[i - 1], b = pts[i];
+      if (b.year !== a.year + 1 || Y(a.v) === null || Y(b.v) === null) continue;
+      svg.append('line').attr('x1', x(a.year)).attr('y1', Y(a.v)).attr('x2', x(b.year)).attr('y2', Y(b.v))
+        .style('stroke', ACOL[pn]).attr('stroke-width', pn === 'national' ? 3 : 2).attr('stroke-linecap', 'round');
+    }
+    pts.forEach(p => { if (Y(p.v) !== null) svg.append('circle').attr('cx', x(p.year)).attr('cy', Y(p.v)).attr('r', 2.6)
+      .style('fill', p.partial ? 'var(--color-bg)' : ACOL[pn]).style('stroke', ACOL[pn]).attr('stroke-width', 1.2); });
+  });
+  const tip = d3.select(box).append('div').attr('class', 'lt-tip multi').style('display', 'none');
+  const rule = svg.append('line').attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').style('display', 'none');
+  const esc = t => String(t).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+    .on('mousemove', ev => {
+      const yr = Math.round(x.invert(d3.pointer(ev)[0]));
+      const vals = S.map(t => ({ pn: t.pn, p: t.pts.find(p => p.year === yr) })).filter(d => d.p).sort((a, b) => b.p.v - a.p.v);
+      if (!vals.length) { tip.style('display', 'none'); rule.style('display', 'none'); return; }
+      rule.style('display', null).attr('x1', x(yr)).attr('x2', x(yr));
+      const u = LAB.unitShort[ST.unit] || ST.unit;
+      tip.style('display', null).style('left', (x(yr) > w / 2 ? Math.max(0, x(yr) - 300) : x(yr) + 14) + 'px').style('top', '4px')
+        .html('<b>' + yr + '</b>' + vals.map(d => `<div class="row"><i style="background:${ACOL[d.pn]}"></i><span>${ANAME[d.pn]}</span><span>${fmt(d.p.v)} ${u}${d.p.partial ? ' (part of year)' : ''}</span><span class="src">${esc(d.p.label)}</span></div>`).join(''));
+    })
+    .on('mouseleave', () => { tip.style('display', 'none'); rule.style('display', 'none'); });
+}
+function compactYears(ys) {
+  ys = [...ys].sort((a, b) => a - b); const out = []; let s = ys[0], p = ys[0];
+  for (let i = 1; i <= ys.length; i++) {
+    if (ys[i] === p + 1) { p = ys[i]; continue; }
+    out.push(s === p ? String(s) : s + ' to ' + p); s = ys[i]; p = ys[i];
+  }
+  return out.join(', ');
+}
+function chart(card, pts, x0, x1, name) {
+  const wrap = document.createElement('div'); wrap.className = 'lt-wrap'; card.append(wrap);
+  const w = Math.max(300, card.clientWidth), h = 190, m = { t: 8, r: 10, b: 22, l: 52 };
+  const x = d3.scaleLinear().domain([x0, Math.max(x1, x0 + 1)]).range([m.l, w - m.r]);
+  const pos = pts.filter(p => p.v > 0);
+  const y = ST.scale === 'log' && pos.length
+    ? d3.scaleLog().domain([d3.min(pos, p => p.v), d3.max(pos, p => p.v)]).nice().range([h - m.b, m.t])
+    : d3.scaleLinear().domain([0, d3.max(pts, p => p.v) || 1]).nice().range([h - m.b, m.t]);
+  const Y = v => ST.scale === 'log' ? (v > 0 ? y(v) : null) : y(v);
+  const svg = d3.select(wrap).append('svg').attr('width', w).attr('height', h).attr('role', 'img')
+    .attr('aria-label', name + ', ' + (LAB.drug[ST.drug] || ST.drug) + ', ' + (LAB.unit[ST.unit] || ST.unit) + ', ' + pts[0].year + ' to ' + pts[pts.length - 1].year);
+  const a0 = Math.max(2018.92, x0), a1 = Math.min(2024.75, x1);
+  if (a1 > a0) svg.append('rect').attr('x', x(a0)).attr('width', x(a1) - x(a0)).attr('y', m.t).attr('height', h - m.t - m.b).style('fill', 'var(--amlo-band)').style('opacity', 0.45);
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 4)).tickSize(-(w - m.l - m.r)).tickFormat('')).call(g => g.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(6).tickFormat(d3.format('d')));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 4)).tickFormat(d3.format(',d'))).call(g => g.select('.domain').remove());
+  // runs of consecutive years; the line is drawn piece by piece in the color of the later year's source
+  for (let i = 1; i < pts.length; i++) {
+    const a = pts[i - 1], b = pts[i];
+    if (b.year !== a.year + 1 || Y(a.v) === null || Y(b.v) === null) continue;
+    svg.append('line').attr('x1', x(a.year)).attr('y1', Y(a.v)).attr('x2', x(b.year)).attr('y2', Y(b.v))
+      .style('stroke', color(b.rank)).attr('stroke-width', 2).attr('stroke-linecap', 'round');
+  }
+  pts.forEach(p => {
+    if (Y(p.v) === null) return;
+    svg.append('circle').attr('cx', x(p.year)).attr('cy', Y(p.v)).attr('r', 3.2)
+      .style('fill', p.partial ? 'var(--color-bg)' : color(p.rank)).style('stroke', color(p.rank)).attr('stroke-width', 1.4);
+  });
+  const tip = d3.select(wrap).append('div').attr('class', 'lt-tip').style('display', 'none');
+  const ring = svg.append('circle').attr('r', 6).style('fill', 'none').style('stroke', 'var(--color-fg)').attr('stroke-width', 1.2).style('display', 'none');
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+    .on('mousemove', ev => {
+      const yr = Math.round(x.invert(d3.pointer(ev)[0])), p = pts.find(d => d.year === yr);
+      if (!p || Y(p.v) === null) { tip.style('display', 'none'); ring.style('display', 'none'); return; }
+      ring.style('display', null).attr('cx', x(p.year)).attr('cy', Y(p.v));
+      const left = Math.min(x(p.year) + 10, w - 200);
+      tip.style('display', null).style('left', left + 'px').style('top', Math.max(0, Y(p.v) - 34) + 'px')
+        .text(p.year + ': ' + fmt(p.v) + ' ' + (LAB.unitShort[ST.unit] || ST.unit) + (p.partial ? ' (part of the year)' : '') + ' · ' + p.label);
+    })
+    .on('mouseleave', () => { tip.style('display', 'none'); ring.style('display', 'none'); });
+}
+function table() {
+  const t = document.getElementById('joins');
+  const rows = J.filter(j => j.drug === ST.drug && j.unit === ST.unit)
+    .sort((a, b) => LAB.panels.indexOf(a.panel) - LAB.panels.indexOf(b.panel) || (+a.rank) - (+b.rank));
+  const panelName = { national: 'UNODC (reported)', fgr: 'FGR', sedena: 'SEDENA (army)', pfgn: 'Federal Police, then GN' };
+  const head = '<thead><tr><th>Agency</th><th>Source</th><th>Status</th><th>Years it gives</th><th class="num">Years in common</th><th class="num">Gap</th></tr></thead>';
+  const esc = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  const body = rows.map(j => {
+    const yrs = j.first_used && j.first_used !== 'NA' ? (j.first_used === j.last_used ? j.first_used : j.first_used + ' to ' + j.last_used) : '·';
+    const gap = j.median_gap && j.median_gap !== 'NA' ? j.median_gap + '%' : '·';
+    const ov = j.overlap && j.overlap !== 'NA' ? j.overlap : '·';
+    return `<tr class="${j.status === 'differs' ? 'no' : ''}"><td>${esc(panelName[j.panel] || j.panel)}</td><td><span class="lt-sw" style="display:inline-block;margin-right:6px;background:${color(j.rank)}"></span>${esc(j.label)}</td><td>${esc(LAB.status[j.status] || j.status)}</td><td>${esc(yrs)}</td><td class="num">${esc(ov)}</td><td class="num">${esc(gap)}</td></tr>`;
+  }).join('');
+  t.innerHTML = head + '<tbody>' + body + '</tbody>';
+}
+let rt = null;
+window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (P) draw(); }, 150); });
+</script>
+</body>
+</html>

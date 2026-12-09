@@ -585,6 +585,8 @@ dash.draw('chart', {
       .attr('role', 'img').attr('aria-label', `${L.drug[st.drug] || st.drug}, ${L.unit[st.unit] || st.unit} per year, ${ls.length} lines`);
     let ticks = y.ticks(logOK ? 5 : 6);
     if (logOK && ticks.length > 8) ticks = ticks.filter(t => Math.abs(Math.log10(t) % 1) < 1e-9);
+    // counts: whole numbers only on the axis
+    if (true) { ticks = ticks.filter(Number.isInteger); if (!ticks.length) ticks = [0]; }
     const probe = svg.append('g').attr('class', 'tick');
     let wMax = 0;
     ticks.forEach(t => { const tx = probe.append('text').text(tickFmt(t)); wMax = Math.max(wMax, tx.node().getComputedTextLength()); });
