@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labs findings</title>
+<meta name="description" content="Five findings from Mexico's clandestine lab data: methamphetamine labs, the gap between the army's count and the official one, where the labs are, how they relate to methamphetamine seizures, and how far the documents agree.">
+<link rel="stylesheet" href="site.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+.fd { display: flex; flex-direction: column; gap: 44px; }
+.fd-title { font-family: var(--font-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.fd-intro { margin: 8px 0 0; max-width: 72ch; line-height: 1.55; color: var(--color-fg-muted); }
+.fd-toc { margin: 14px 0 0; padding-left: 20px; line-height: 1.7; font-size: 15px; }
+.fd-card { border-top: 1px solid var(--color-border-line); padding-top: 22px; display: flex; flex-direction: column; gap: 12px; }
+.fd-num { font-size: 13px; color: var(--color-fg-muted); letter-spacing: .02em; }
+.fd-card h2 { font-size: 21px; font-weight: 600; margin: 0; max-width: 62ch; line-height: 1.3; }
+.fd-card p { margin: 0; max-width: 74ch; line-height: 1.6; }
+.fd-cap { font-size: 13px; color: var(--color-fg-muted); }
+.fd-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px 28px; }
+.fd-chart { position: relative; min-width: 0; }
+.fd-chart h3 { font-size: 14px; font-weight: 600; margin: 0 0 4px; }
+.fd-chart .unit { font-size: 12px; color: var(--color-fg-muted); margin: 0 0 4px; }
+.fd-chart svg { display: block; overflow: visible; }
+.fd-chart text { font-family: var(--font-sans); font-size: 12px; fill: var(--color-fg); }
+.fd-chart .muted { fill: var(--color-fg-muted); }
+.fd-chart .tick text { fill: var(--cds-text-secondary); font-size: 11px; }
+.fd-chart .domain, .fd-chart .tick line { stroke: var(--cds-chart-axis); }
+.fd-chart .grid line { stroke: var(--cds-chart-grid); }
+.fd-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; margin: 2px 0 4px; }
+.fd-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.fd-legend i { display: inline-block; width: 18px; height: 0; border-top: 2.5px solid; }
+.fd-legend i.sq { width: 11px; height: 11px; border: 0; border-radius: 3px; }
+.fd-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: 8px; padding: 6px 10px; font-size: 12px; font-variant-numeric: tabular-nums; z-index: 2; min-width: 150px; }
+.fd-tip div { display: flex; justify-content: space-between; gap: 12px; }
+.fd-tip b { font-weight: 600; }
+.fd-views { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); overflow: hidden; align-self: flex-start; }
+.fd-views button { font: inherit; font-size: 13px; padding: 6px 12px; background: var(--color-bg); color: var(--color-fg); border: 0; cursor: pointer; }
+.fd-views button + button { border-left: 1px solid var(--color-border-line); }
+.fd-views button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); }
+.map-state { fill: var(--color-panel); stroke: var(--color-border-line); stroke-width: .7; }
+.fd-measure { border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+.fd-measure th, .fd-measure td { padding: 6px 12px; border-bottom: 1px solid var(--color-border-line); text-align: right; }
+.fd-measure th:first-child, .fd-measure td:first-child { text-align: left; }
+.fd-measure thead th { color: var(--color-fg-muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="site-wrap">
+<nav class="site-nav" aria-label="Pages">
+  <a class="site-name" href="index.html">Mexico drug enforcement data</a>
+  <a class="tab" href="index.html">What data exists</a>
+  <span class="site-sep" aria-hidden="true">·</span>
+  <a class="tab" href="seizures.html">Seizures</a>
+  <a class="tab" href="precursors.html">Precursors</a>
+  <a class="tab" href="labs.html" aria-current="page">Labs</a>
+  <a class="tab" href="arrests.html">Arrests</a>
+  <a class="tab" href="eradication.html">Eradication, incineration, airstrips</a>
+</nav>
+<nav class="site-subnav" aria-label="Labs">
+  <a href="labs.html">By source</a>
+  <a href="labs_long.html">Long trend</a>
+  <a href="labs_findings.html" aria-current="page">Findings</a>
+</nav>
+<main class="fd">
+  <header>
+    <h1 class="fd-title">Labs: findings</h1>
+    <p class="fd-intro">What the records of clandestine labs show when they are read together, and next to the seizures. Labs are counted one by one; methamphetamine in kilograms.</p>
+    <ol class="fd-toc">
+      <li><a href="#f1">Mexico&rsquo;s clandestine labs are methamphetamine labs</a></li>
+      <li><a href="#f2">The army&rsquo;s labs rose tenfold; the official count did not</a></li>
+      <li><a href="#f3">Nine in ten labs are in Sinaloa, half in one municipality</a></li>
+      <li><a href="#f4">Labs and methamphetamine seizures are in different places</a></li>
+      <li><a href="#f5">The army&rsquo;s lab documents agree; the FGR&rsquo;s do not always</a></li>
+    </ol>
+  </header>
+
+  <section class="fd-card" aria-labelledby="f1">
+    <div class="fd-num">Finding 1 · Which drug</div>
+    <h2 id="f1">Mexico&rsquo;s clandestine labs are methamphetamine labs</h2>
+    <p>Of the 1,800 labs in the army&rsquo;s register from 2013 to 2022, 1,790 made methamphetamine, 99 percent; the rest made heroin or cocaine. Fentanyl does not appear as labs at all. The army reports it separately, as 26 sites where fentanyl pills were pressed from 2019 to 2024 (from a transparency answer reported in the press).</p>
+    <div class="fd-charts"><div class="fd-chart" id="c1"><h3>Labs in the army's register, by drug produced</h3><p class="unit">Number of labs</p></div></div>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f2">
+    <div class="fd-num">Finding 2 · The gap</div>
+    <h2 id="f2">The army&rsquo;s labs rose tenfold; the official count did not</h2>
+    <p>Until 2018 the federal prosecutor (FGR) registered about as many labs as the army found: 193 against 185 in 2015, 61 against 58 in 2018. Then the two split. The army&rsquo;s count went from 58 in 2018 to 948 in 2023, while the FGR&rsquo;s stayed between 18 and 61 a year. From 2019 to 2023 the army reported 2,075 labs and the FGR 206, about one in ten.</p>
+    <p>The figure Mexico reports to UNODC is the FGR&rsquo;s (56, 18 and 25 labs in 2020 to 2022, exactly the FGR&rsquo;s count), so the official national number leaves out most of the labs the army says it dismantled. A likely reason, not checked: since 2019 the army destroys labs where it finds them without opening a case with the FGR.</p>
+    <div class="fd-legend" id="lg2"></div>
+    <div class="fd-charts"><div class="fd-chart" id="c2"><h3>Clandestine labs a year</h3><p class="unit">Number of labs</p></div></div>
+    <p class="fd-cap">Army: its register to 2022, then its other documents where they agree (Long trend tab). FGR: INEGI census from 2015, its compiled column before. Shaded: López Obrador's term.</p>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f3">
+    <div class="fd-num">Finding 3 · Where</div>
+    <h2 id="f3">Nine in ten labs are in Sinaloa, half in one municipality</h2>
+    <p>Under López Obrador (2019 to 2022), 1,004 of the army&rsquo;s 1,127 labs were in Sinaloa, 89 percent. Cosalá alone had 588 and Culiacán 362. Under Peña Nieto (2013 to 2018) the labs were more spread out: Sinaloa had 44 percent, Michoacán 27 and Jalisco 10.</p>
+    <div class="fd-views" role="group" aria-label="Period"><button type="button" data-period="2013 to 2018" aria-pressed="false">Peña Nieto, 2013 to 2018</button><button type="button" data-period="2019 to 2022" aria-pressed="true">López Obrador, 2019 to 2022</button></div>
+    <div class="fd-charts">
+      <div class="fd-chart" id="c3m"><h3>Labs by municipality</h3><p class="unit">Circle area: number of labs. Point at a circle to read it.</p></div>
+      <div class="fd-chart" id="c3s"><h3>Labs by state</h3><p class="unit">Number of labs</p></div>
+    </div>
+    <p class="fd-cap">The army's register, which names the municipality of each lab (2,706 labs from 1990 to 2022; 99.8 percent matched to an INEGI municipality). It ends in 2022.</p>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f4">
+    <div class="fd-num">Finding 4 · Labs and seizures</div>
+    <h2 id="f4">Labs and methamphetamine seizures are in different places</h2>
+    <p>Almost every lab is in a municipality where the army also seized methamphetamine: 94 percent of the labs in 2019 to 2022. But most methamphetamine is seized elsewhere. Those municipalities hold only 61 percent of the kilograms, and across municipalities the number of labs and the kilograms seized are unrelated (rank correlation 0.0).</p>
+    <p>Methamphetamine is made in the Sinaloa mountains and seized on the way north. Cosalá had 588 labs and 488 kilograms seized; Baja California had 12 labs and 36,925 kilograms, most of it in Ensenada (14,693) and Tijuana (13,134).</p>
+    <div class="fd-legend" id="lg4"></div>
+    <div class="fd-charts">
+      <div class="fd-chart" id="c4a"><h3>Labs</h3><p class="unit">Circle area: number of labs</p></div>
+      <div class="fd-chart" id="c4b"><h3>Methamphetamine seized</h3><p class="unit">Circle area: kilograms; municipalities with at least 1 kilogram</p></div>
+    </div>
+    <p class="fd-cap">Both from the army's own register, by municipality, for the period chosen above. The army is one of several agencies seizing methamphetamine; the navy and the police seize on the coasts and highways too.</p>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f5">
+    <div class="fd-num">Finding 5 · One number is enough here</div>
+    <h2 id="f5">The army&rsquo;s lab documents agree; the FGR&rsquo;s do not always</h2>
+    <p>Unlike seizures, the army&rsquo;s lab documents tell the same story. In the years where its register and another document (GI-TOC&rsquo;s tables, the yearly sheets, Quinto Elemento&rsquo;s map, the compiled file) both give a count, they agree within 1 percent in 50 of 56 years, and within 5 percent in all of them. The FGR&rsquo;s documents agree within 1 percent in 8 of 15 years; in 2023 the census says 61 labs and the compiled file and UNODC say 101.</p>
+    <div class="fd-scroll"><table class="fd-measure"><thead><tr><th>Agency</th><th>Years compared</th><th>Within 1%</th><th>Within 5%</th><th>More than 25% apart</th></tr></thead>
+      <tbody><tr><td>Army</td><td>56</td><td>50</td><td>56</td><td>0</td></tr><tr><td>FGR (and UNODC)</td><td>15</td><td>8</td><td>9</td><td>4</td></tr></tbody></table></div>
+    <p class="fd-cap">Each version compared with the agency's main document, every year both give a full-year count. <a href="labs_long.html">See how each line is built</a>.</p>
+  </section>
+</main>
+<footer class="site-foot">Working draft, December 2026.</footer>
+</div>
+
+<script>
+const n0 = v => d3.format(',.0f')(v);
+const AMLO = [2018.92, 2024.75];
+const intTicks = (y, n) => { const t = y.ticks(n).filter(Number.isInteger); return t.length ? t : [0]; };
+let PERIOD = '2019 to 2022', G = null, PTS = null, MUN = null, ST = null, LONG = null, NAMES = {};
+
+function legend(id, items) {
+  document.getElementById(id).replaceChildren(...items.map(it => {
+    const s = document.createElement('span'); const i = document.createElement('i');
+    if (it.sq) { i.className = 'sq'; i.style.background = it.c; } else { i.style.borderTopColor = it.c; }
+    s.append(i, document.createTextNode(it.n)); return s; }));
+}
+function lines(box, series, o) {
+  box.querySelectorAll('svg, .fd-tip').forEach(n => n.remove());
+  const w = Math.max(280, box.clientWidth), h = 240, m = { t: 8, r: 80, b: 22, l: 46 };
+  const all = series.flatMap(s => s.pts);
+  const x = d3.scaleLinear().domain(o.x).range([m.l, w - m.r]);
+  const y = d3.scaleLinear().domain([0, d3.max(all, p => p.v)]).nice().range([h - m.b, m.t]);
+  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', o.label);
+  svg.append('rect').attr('x', x(AMLO[0])).attr('width', x(Math.min(AMLO[1], o.x[1])) - x(AMLO[0])).attr('y', m.t).attr('height', h - m.t - m.b).style('fill', 'var(--amlo-band)').style('opacity', .45);
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 5)).tickSize(-(w - m.l - m.r)).tickFormat('')).call(g => g.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(6).tickFormat(d3.format('d')));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 5)).tickFormat(d3.format(',d'))).call(g => g.select('.domain').remove());
+  const ln = d3.line().x(p => x(p.y)).y(p => y(p.v));
+  const labs = [];
+  series.forEach(s => {
+    const segs = []; let cur = [];
+    s.pts.forEach((p, i) => { if (i && p.y !== s.pts[i - 1].y + 1) { segs.push(cur); cur = []; } cur.push(p); }); segs.push(cur);
+    segs.forEach(sg => { if (sg.length > 1) svg.append('path').datum(sg).attr('d', ln).attr('fill', 'none').style('stroke', s.c).attr('stroke-width', s.w || 2); });
+    s.pts.forEach(p => svg.append('circle').attr('cx', x(p.y)).attr('cy', y(p.v)).attr('r', 2.6).style('fill', p.partial ? 'var(--color-bg)' : s.c).style('stroke', s.c));
+    const last = s.pts[s.pts.length - 1]; labs.push({ n: s.n, x: x(last.y) + 6, y: y(last.v) });
+  });
+  labs.sort((a, b) => a.y - b.y); for (let i = 1; i < labs.length; i++) if (labs[i].y - labs[i - 1].y < 13) labs[i].y = labs[i - 1].y + 13;
+  labs.forEach(l => svg.append('text').attr('x', l.x).attr('y', l.y).attr('dominant-baseline', 'middle').text(l.n));
+  const tip = d3.select(box).append('div').attr('class', 'fd-tip').style('display', 'none');
+  const rule = svg.append('line').attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').style('display', 'none');
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+    .on('mousemove', ev => {
+      const yr = Math.round(x.invert(d3.pointer(ev)[0]));
+      const vals = series.map(s => ({ s, p: s.pts.find(p => p.y === yr) })).filter(d => d.p);
+      if (!vals.length) { tip.style('display', 'none'); rule.style('display', 'none'); return; }
+      rule.style('display', null).attr('x1', x(yr)).attr('x2', x(yr));
+      tip.style('display', null).style('left', Math.min(x(yr) + 12, w - 190) + 'px').style('top', '0px')
+        .html('<b>' + yr + '</b>' + vals.map(d => `<div><span>${d.s.n}</span><span>${n0(d.p.v)}${d.p.partial ? ' (part)' : ''}</span></div>`).join(''));
+    })
+    .on('mouseleave', () => { tip.style('display', 'none'); rule.style('display', 'none'); });
+}
+function hbars(box, rows, o) {
+  box.querySelectorAll('svg').forEach(n => n.remove());
+  const w = Math.max(280, box.clientWidth), rowH = 24, left = o.left || 150, right = 56, h = rows.length * rowH + 6;
+  const x = d3.scaleLinear().domain([0, d3.max(rows, r => r.v) || 1]).range([left, w - right]);
+  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', o.label);
+  rows.forEach((r, i) => {
+    const y = i * rowH + 3;
+    svg.append('text').attr('x', 0).attr('y', y + rowH / 2).attr('dominant-baseline', 'middle').text(r.n);
+    svg.append('rect').attr('x', x(0)).attr('y', y + 5).attr('width', Math.max(2, x(r.v) - x(0))).attr('height', rowH - 10).attr('rx', 3).style('fill', r.c || 'var(--s1)');
+    svg.append('text').attr('class', 'muted').attr('x', x(r.v) + 6).attr('y', y + rowH / 2).attr('dominant-baseline', 'middle').text(n0(r.v));
+  });
+}
+// Mexico with proportional circles at municipalities
+function bubbleMap(box, rows, valueKey, color, label, unit, rmax) {
+  box.querySelectorAll('svg, .fd-tip').forEach(n => n.remove());
+  const w = Math.max(280, box.clientWidth), h = Math.round(w * 0.66);
+  const proj = d3.geoMercator().fitSize([w, h], G);
+  const path = d3.geoPath(proj);
+  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', label);
+  svg.append('g').selectAll('path').data(G.features).join('path').attr('class', 'map-state').attr('d', path);
+  const vmax = d3.max(rows, r => r[valueKey]) || 1;
+  const r = d3.scaleSqrt().domain([0, rmax || vmax]).range([0, Math.min(34, w / 16)]);
+  const tip = d3.select(box).append('div').attr('class', 'fd-tip').style('display', 'none');
+  const data = rows.filter(d => d[valueKey] >= (valueKey === 'meth_kg' ? 1 : 0.5) && PTS[d.key]).sort((a, b) => b[valueKey] - a[valueKey]);
+  svg.append('g').selectAll('circle').data(data).join('circle')
+    .attr('cx', d => proj(PTS[d.key])[0]).attr('cy', d => proj(PTS[d.key])[1]).attr('r', d => Math.max(1.6, r(d[valueKey])))
+    .style('fill', color).style('fill-opacity', .55).style('stroke', color).style('stroke-width', 1)
+    .on('mousemove', (ev, d) => { const [px, py] = d3.pointer(ev, box); tip.style('display', null).style('left', Math.min(px + 12, w - 180) + 'px').style('top', (py + 12) + 'px')
+      .html(`<b>${d.name}, ${NAMES[d.cve_ent] || ''}</b><div><span>${unit}</span><span>${n0(d[valueKey])}</span></div>`); })
+    .on('mouseleave', () => tip.style('display', 'none'));
+  // size key
+  const keys = [rmax || vmax].concat([(rmax || vmax) / 4]).map(v => +d3.format('.2~r')(v));
+  const kg = svg.append('g').attr('transform', `translate(${Math.max(40, w * 0.08)},${h - 12})`);
+  keys.forEach(k => { kg.append('circle').attr('cy', -r(k)).attr('r', r(k)).style('fill', 'none').style('stroke', 'var(--color-fg-muted)');
+    kg.append('text').attr('class', 'muted').attr('x', r(keys[0]) + 4).attr('y', -2 * r(k)).attr('dominant-baseline', 'middle').style('font-size', '11px').text(n0(k)); });
+}
+
+function draw() {
+  if (!G || !MUN || !LONG) return;
+  // 1: drug produced, from the register by period
+  const per = MUN.reduce((a, d) => { const k = d.period; a[k] = a[k] || { labs: 0, meth: 0 }; a[k].labs += d.labs; a[k].meth += d.labs_meth; return a; }, {});
+  hbars(document.getElementById('c1'), [
+    { n: 'Methamphetamine, 2013 to 2018', v: 668, c: 'var(--s5)' }, { n: 'Other drugs, 2013 to 2018', v: 5, c: 'var(--s8)' },
+    { n: 'Methamphetamine, 2019 to 2022', v: 1122, c: 'var(--s5)' }, { n: 'Other drugs, 2019 to 2022', v: 5, c: 'var(--s8)' }],
+    { left: 210, label: 'Labs in the army register by drug produced: methamphetamine 668 and other 5 in 2013 to 2018; methamphetamine 1,122 and other 5 in 2019 to 2022' });
+  // 2: army, FGR, UNODC
+  const ser = (p, n, c, w) => ({ n, c, w, pts: LONG.filter(r => r.panel === p && r.product === 'all' && +r.year >= 2010 && +r.year <= 2025).map(r => ({ y: +r.year, v: +r.amount, partial: r.partial === '1' })).sort((a, b) => a.y - b.y) });
+  const S2 = [ser('sedena', 'Army', 'var(--s1)'), ser('fgr', 'FGR', 'var(--s5)'), ser('national', 'UNODC', 'var(--color-fg)', 2.6)];
+  legend('lg2', S2.map(s => ({ n: s.n === 'UNODC' ? 'UNODC (the official national figure)' : s.n, c: s.c })));
+  lines(document.getElementById('c2'), S2, { x: [2010, 2025], label: 'Clandestine labs a year, 2010 to 2025: army, FGR and UNODC' });
+  // 3: maps and states
+  const rows = MUN.filter(d => d.period === PERIOD);
+  const rmaxLabs = d3.max(MUN, d => d.labs);
+  bubbleMap(document.getElementById('c3m'), rows, 'labs', 'var(--s1)', 'Labs by municipality, ' + PERIOD, 'Labs', rmaxLabs);
+  const sts = ST.filter(d => d.period === PERIOD).sort((a, b) => b.labs - a.labs).slice(0, 10);
+  hbars(document.getElementById('c3s'), sts.map(d => ({ n: NAMES[d.cve_ent] || d.cve_ent, v: d.labs, c: 'var(--s1)' })), { left: 140, label: 'Labs by state, ' + PERIOD });
+  // 4: labs against methamphetamine seized
+  legend('lg4', [{ n: 'Labs', c: 'var(--s1)', sq: true }, { n: 'Methamphetamine seized by the army', c: 'var(--s5)', sq: true }]);
+  bubbleMap(document.getElementById('c4a'), rows, 'labs', 'var(--s1)', 'Labs by municipality, ' + PERIOD, 'Labs', rmaxLabs);
+  bubbleMap(document.getElementById('c4b'), rows, 'meth_kg', 'var(--s5)', 'Methamphetamine seized by the army by municipality, ' + PERIOD, 'Kilograms', d3.max(MUN, d => d.meth_kg));
+}
+
+document.querySelectorAll('[data-period]').forEach(b => b.addEventListener('click', () => {
+  PERIOD = b.dataset.period;
+  document.querySelectorAll('[data-period]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  draw();
+}));
+Promise.all([d3.json('data/geo_states.json?v=2026-12-09'), d3.csv('data/geo_mun_points.csv?v=2026-12-09'), d3.csv('data/labs_map_mun.csv?v=2026-12-09'),
+             d3.csv('data/labs_map_state.csv?v=2026-12-09'), d3.csv('data/labs_long_pieces.csv?v=2026-12-09')]).then(([g, p, m, s, l]) => {
+  G = g; G.features.forEach(f => { NAMES[f.properties.CVE_ENT] = f.properties.name; });
+  PTS = {}; p.forEach(d => { PTS[d.cve_ent + d.cve_mun] = [+d.lon, +d.lat]; });
+  MUN = m.map(d => ({ key: d.cve_ent.padStart(2, '0') + d.cve_mun.padStart(3, '0'), cve_ent: d.cve_ent.padStart(2, '0'), name: d.name, period: d.period, labs: +d.labs, labs_meth: +d.labs_meth, meth_kg: +d.meth_kg }));
+  ST = s.map(d => ({ cve_ent: d.cve_ent.padStart(2, '0'), period: d.period, labs: +d.labs, meth_kg: +d.meth_kg }));
+  LONG = l;
+  draw();
+});
+let rt = null;
+window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
+</script>
+</body>
+</html>

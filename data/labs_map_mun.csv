@@ -1,0 +1,862 @@
+cve_ent,cve_mun,period,labs,labs_meth,meth_kg,name
+25,006,2013 to 2018,170,169,44584.7895,Culiacán
+10,034,2013 to 2018,38,37,9699.0399,Tamazula
+25,005,2013 to 2018,36,36,2490.595,Cosalá
+16,064,2013 to 2018,31,31,131.555,Parácuaro
+25,013,2013 to 2018,27,27,6538.4127,Mocorito
+16,002,2013 to 2018,21,21,972.45,Aguililla
+25,003,2013 to 2018,21,21,1379.4963,Badiraguato
+25,008,2013 to 2018,21,21,2667.9384,Elota
+16,006,2013 to 2018,20,20,204.0573,Apatzingán
+16,012,2013 to 2018,17,17,5.0407,Buenavista
+25,016,2013 to 2018,15,15,2115.3488,San Ignacio
+14,049,2013 to 2018,11,11,150,Jilotlán de los Dolores
+16,053,2013 to 2018,10,10,361.9434,Morelia
+14,118,2013 to 2018,8,8,457.8573,Yahualica de González Gallo
+16,010,2013 to 2018,8,8,66.2742,Arteaga
+12,032,2013 to 2018,7,6,0,General Heliodoro Castillo
+16,035,2013 to 2018,7,7,6.24,La Huacana
+16,102,2013 to 2018,7,7,1.0785,Uruapan
+12,016,2013 to 2018,6,6,1848.2145,Coahuayutla de José María Izazaga
+12,068,2013 to 2018,6,6,1060.69,La Unión de Isidoro Montes de Oca
+16,034,2013 to 2018,6,6,400,Hidalgo
+16,075,2013 to 2018,6,6,188.611,Los Reyes
+32,034,2013 to 2018,6,6,0.48,Nochistlán de Mejía
+12,040,2013 to 2018,5,5,0,Leonardo Bravo
+16,058,2013 to 2018,5,5,139.994,Nuevo Parangaricutiro
+16,089,2013 to 2018,5,5,0.868,Tepalcatepec
+14,026,2013 to 2018,4,4,0,Concepción de Buenos Aires
+14,087,2013 to 2018,4,4,1075,Tecalitlán
+16,033,2013 to 2018,4,4,1.445,Gabriel Zamora
+16,096,2013 to 2018,4,4,1.1432,Tumbiscatío
+06,009,2013 to 2018,3,3,0.9069,Tecomán
+06,010,2013 to 2018,3,3,1.5943,Villa de Álvarez
+14,056,2013 to 2018,3,3,0,Santa María del Oro
+16,083,2013 to 2018,3,3,9.9848,Tancítaro
+20,327,2013 to 2018,3,3,0,San Pedro Tapanatepec
+02,004,2013 to 2018,2,2,5702.8507,Tijuana
+12,029,2013 to 2018,2,2,0,Chilpancingo de los Bravo
+12,073,2013 to 2018,2,1,0.014,Zirándaro
+14,006,2013 to 2018,2,2,0.1323,Ameca
+14,043,2013 to 2018,2,2,58.7,La Huerta
+14,058,2013 to 2018,2,2,0,Mascota
+14,068,2013 to 2018,2,2,504.43,Villa Purificación
+14,085,2013 to 2018,2,2,0.27,Tamazula de Gordiano
+14,086,2013 to 2018,2,2,0.172,Tapalpa
+14,094,2013 to 2018,2,2,0,Tequila
+14,099,2013 to 2018,2,2,0,Tolimán
+14,103,2013 to 2018,2,2,0.3,Tonila
+14,122,2013 to 2018,2,2,0,Zapotitlán de Vadillo
+16,001,2013 to 2018,2,2,0,Acuitzio
+16,015,2013 to 2018,2,2,0.011,Coalcomán de Vázquez Pallares
+16,031,2013 to 2018,2,2,0.017,Epitacio Huerta
+16,073,2013 to 2018,2,2,0,Quiroga
+16,099,2013 to 2018,2,2,0,Tuzantla
+22,001,2013 to 2018,2,2,284.235,Amealco de Bonfil
+22,005,2013 to 2018,2,2,224.17,Colón
+22,008,2013 to 2018,2,2,51.49,Huimilpan
+25,004,2013 to 2018,2,2,0.3873,Concordia
+25,017,2013 to 2018,2,2,3.024,Sinaloa
+02,001,2013 to 2018,1,1,9492.881,Ensenada
+02,003,2013 to 2018,1,1,2385.9131,Tecate
+06,003,2013 to 2018,1,1,0.4273,Comala
+07,052,2013 to 2018,1,1,0,Las Margaritas
+07,097,2013 to 2018,1,1,0,Tonalá
+08,065,2013 to 2018,1,1,0,Urique
+11,003,2013 to 2018,1,1,0,San Miguel de Allende
+11,009,2013 to 2018,1,1,0.0694,Comonfort
+11,019,2013 to 2018,1,1,0,Jerécuaro
+11,020,2013 to 2018,1,1,1.6346,León
+11,023,2013 to 2018,1,1,0.25,Pénjamo
+11,035,2013 to 2018,1,1,0,Santa Cruz de Juventino Rosas
+11,037,2013 to 2018,1,1,1.2699,Silao de la Victoria
+11,046,2013 to 2018,1,1,0.1,Yuriria
+12,035,2013 to 2018,1,1,0,Iguala de la Independencia
+12,038,2013 to 2018,1,1,0.215,Zihuatanejo de Azueta
+12,048,2013 to 2018,1,1,0.5,Petatlán
+12,050,2013 to 2018,1,1,0.04,Pungarabato
+12,051,2013 to 2018,1,1,0,Quechultenango
+12,057,2013 to 2018,1,1,0,Técpan de Galeana
+13,031,2013 to 2018,1,1,0,Jacala de Ledezma
+13,044,2013 to 2018,1,1,0,Nopala de Villagrán
+14,012,2013 to 2018,1,1,4.9897,Atenguillo
+14,015,2013 to 2018,1,1,0.0514,Autlán de Navarro
+14,027,2013 to 2018,1,1,0.018,Cuautitlán de García Barragán
+14,028,2013 to 2018,1,1,0,Cuautla
+14,029,2013 to 2018,1,1,9.4424,Cuquío
+14,032,2013 to 2018,1,1,0,Chiquilistlán
+14,034,2013 to 2018,1,1,0.5,Ejutla
+14,045,2013 to 2018,1,1,0,Ixtlahuacán del Río
+14,054,2013 to 2018,1,1,0,El Limón
+14,071,2013 to 2018,1,1,0.025,San Cristóbal de la Barranca
+14,077,2013 to 2018,1,1,0.085,San Martín Hidalgo
+14,079,2013 to 2018,1,1,0,Gómez Farías
+14,092,2013 to 2018,1,1,0,Teocuitatlán de Corona
+14,102,2013 to 2018,1,1,0,Tonaya
+14,108,2013 to 2018,1,1,0,Tuxpan
+15,003,2013 to 2018,1,1,0,Aculco
+15,008,2013 to 2018,1,1,0.0034,Amatepec
+15,045,2013 to 2018,1,1,56.0165,Jilotepec
+15,048,2013 to 2018,1,1,147.1,Jocotitlán
+15,079,2013 to 2018,1,1,0,Soyaniquilpan de Juárez
+16,014,2013 to 2018,1,1,0.06,Coahuayana
+16,022,2013 to 2018,1,1,0,Charo
+16,025,2013 to 2018,1,1,0,Chilchota
+16,029,2013 to 2018,1,1,0,Churumuco
+16,032,2013 to 2018,1,1,0,Erongarícuaro
+16,036,2013 to 2018,1,1,0.9,Huandacareo
+16,052,2013 to 2018,1,1,443.417,Lázaro Cárdenas
+16,055,2013 to 2018,1,1,0.039,Múgica
+16,066,2013 to 2018,1,1,0,Pátzcuaro
+16,068,2013 to 2018,1,1,0,Peribán
+16,070,2013 to 2018,1,1,0.082,Purépero
+16,085,2013 to 2018,1,1,0.058,Tangancícuaro
+16,090,2013 to 2018,1,1,0,Tingambato
+16,092,2013 to 2018,1,1,255,Tiquicheo de Nicolás Romero
+16,097,2013 to 2018,1,1,0,Turicato
+16,101,2013 to 2018,1,1,0,Tzitzio
+16,108,2013 to 2018,1,1,0.862,Zamora
+18,002,2013 to 2018,1,1,142.26,Ahuacatlán
+18,008,2013 to 2018,1,1,0.02,Xalisco
+20,198,2013 to 2018,1,1,0,San Juan Guichicovi
+20,207,2013 to 2018,1,1,0,San Juan Mazatlán
+22,004,2013 to 2018,1,1,413.9019,Cadereyta de Montes
+22,017,2013 to 2018,1,1,226.86,Tequisquiapan
+22,018,2013 to 2018,1,1,0,Tolimán
+24,028,2013 to 2018,1,1,0.019,San Luis Potosí
+25,010,2013 to 2018,1,1,200.8582,El Fuerte
+25,012,2013 to 2018,1,0,54.9121,Mazatlán
+25,018,2013 to 2018,1,1,2277.6664,Navolato
+26,037,2013 to 2018,1,1,0,Mazatán
+26,042,2013 to 2018,1,1,3.5587,Navojoa
+26,049,2013 to 2018,1,1,0,Quiriego
+26,050,2013 to 2018,1,1,1.1762,Rayón
+26,067,2013 to 2018,1,1,0,Villa Hidalgo
+01,001,2013 to 2018,0,0,63.3281,Aguascalientes
+01,004,2013 to 2018,0,0,22.7921,Cosío
+01,005,2013 to 2018,0,0,0.0095,Jesús María
+02,002,2013 to 2018,0,0,1301.7072,Mexicali
+02,005,2013 to 2018,0,0,1071.5436,Playas de Rosarito
+03,"",2013 to 2018,0,0,360.4305,
+03,001,2013 to 2018,0,0,2.3996,Comondú
+03,002,2013 to 2018,0,0,107.8894,Mulegé
+03,003,2013 to 2018,0,0,304.2505,La Paz
+03,008,2013 to 2018,0,0,0.4051,Los Cabos
+03,009,2013 to 2018,0,0,254.7092,Loreto
+04,002,2013 to 2018,0,0,0.0019,Campeche
+04,010,2013 to 2018,0,0,0.6971,Calakmul
+05,003,2013 to 2018,0,0,0.4275,Allende
+05,017,2013 to 2018,0,0,0.41,Matamoros
+05,025,2013 to 2018,0,0,1.48,Piedras Negras
+05,035,2013 to 2018,0,0,0.0599,Torreón
+06,001,2013 to 2018,0,0,0.487,Armería
+06,002,2013 to 2018,0,0,2.5764,Colima
+06,004,2013 to 2018,0,0,0.113,Coquimatlán
+06,005,2013 to 2018,0,0,0.032,Cuauhtémoc
+06,006,2013 to 2018,0,0,0.023,Ixtlahuacán
+06,007,2013 to 2018,0,0,1.0905,Manzanillo
+06,008,2013 to 2018,0,0,0.038,Minatitlán
+07,034,2013 to 2018,0,0,11.5,Frontera Comalapa
+07,114,2013 to 2018,0,0,0.001,Benemérito de las Américas
+08,019,2013 to 2018,0,0,0.0227,Chihuahua
+08,021,2013 to 2018,0,0,0.7255,Delicias
+08,032,2013 to 2018,0,0,2.02,Hidalgo del Parral
+08,037,2013 to 2018,0,0,58.7626,Juárez
+08,050,2013 to 2018,0,0,0.015,Nuevo Casas Grandes
+08,055,2013 to 2018,0,0,0.015,Rosales
+10,002,2013 to 2018,0,0,0.03,Canelas
+10,003,2013 to 2018,0,0,0.001,Coneto de Comonfort
+10,005,2013 to 2018,0,0,43.3404,Durango
+10,007,2013 to 2018,0,0,0.282,Gómez Palacio
+10,008,2013 to 2018,0,0,0.0068,Guadalupe Victoria
+10,012,2013 to 2018,0,0,0.098,Lerdo
+10,014,2013 to 2018,0,0,0.35,Mezquital
+10,023,2013 to 2018,0,0,0.6214,Pueblo Nuevo
+10,032,2013 to 2018,0,0,10,Santiago Papasquiaro
+10,038,2013 to 2018,0,0,0.38,Vicente Guerrero
+10,039,2013 to 2018,0,0,0.037,Nuevo Ideal
+11,007,2013 to 2018,0,0,123.048,Celaya
+11,008,2013 to 2018,0,0,1.732,Manuel Doblado
+11,011,2013 to 2018,0,0,0.018,Cortazar
+11,012,2013 to 2018,0,0,0.064,Cuerámaro
+11,014,2013 to 2018,0,0,0.01,Dolores Hidalgo Cuna de la Independencia Nacional
+11,015,2013 to 2018,0,0,0.018,Guanajuato
+11,017,2013 to 2018,0,0,1.049,Irapuato
+11,025,2013 to 2018,0,0,0.0685,Purísima del Rincón
+11,027,2013 to 2018,0,0,0.7186,Salamanca
+11,030,2013 to 2018,0,0,0.5107,San Felipe
+11,031,2013 to 2018,0,0,0.4707,San Francisco del Rincón
+11,041,2013 to 2018,0,0,0.007,Uriangato
+11,042,2013 to 2018,0,0,0.096,Valle de Santiago
+11,044,2013 to 2018,0,0,0.055,Villagrán
+12,001,2013 to 2018,0,0,1.1225,Acapulco de Juárez
+12,003,2013 to 2018,0,0,0.72,Ajuchitlán del Progreso
+12,011,2013 to 2018,0,0,0.02,Atoyac de Álvarez
+12,021,2013 to 2018,0,0,0.007,Coyuca de Benítez
+12,022,2013 to 2018,0,0,0.002,Coyuca de Catalán
+12,053,2013 to 2018,0,0,0.028,San Marcos
+13,064,2013 to 2018,0,0,0.001,Tepetitlán
+13,076,2013 to 2018,0,0,0.018,Tula de Allende
+13,077,2013 to 2018,0,0,0.005,Tulancingo de Bravo
+14,002,2013 to 2018,0,0,1.587,Acatlán de Juárez
+14,004,2013 to 2018,0,0,0.021,Amacueca
+14,014,2013 to 2018,0,0,0.2,Atoyac
+14,016,2013 to 2018,0,0,0.052,Ayotlán
+14,017,2013 to 2018,0,0,0.031,Ayutla
+14,018,2013 to 2018,0,0,0.0741,La Barca
+14,021,2013 to 2018,0,0,0.0367,Casimiro Castillo
+14,022,2013 to 2018,0,0,0.1755,Cihuatlán
+14,023,2013 to 2018,0,0,44.44,Zapotlán el Grande
+14,024,2013 to 2018,0,0,0.005,Cocula
+14,033,2013 to 2018,0,0,0.0105,Degollado
+14,035,2013 to 2018,0,0,0.2061,Encarnación de Díaz
+14,037,2013 to 2018,0,0,0.0473,El Grullo
+14,039,2013 to 2018,0,0,1.0106,Guadalajara
+14,042,2013 to 2018,0,0,0.078,Huejuquilla el Alto
+14,046,2013 to 2018,0,0,0.092,Jalostotitlán
+14,047,2013 to 2018,0,0,0.4113,Jamay
+14,048,2013 to 2018,0,0,0.0015,Jesús María
+14,050,2013 to 2018,0,0,0.0125,Jocotepec
+14,053,2013 to 2018,0,0,0.4527,Lagos de Moreno
+14,063,2013 to 2018,0,0,0.411,Ocotlán
+14,067,2013 to 2018,0,0,0.248,Puerto Vallarta
+14,072,2013 to 2018,0,0,0.021,San Diego de Alejandría
+14,073,2013 to 2018,0,0,0.095,San Juan de los Lagos
+14,078,2013 to 2018,0,0,0.9882,San Miguel el Alto
+14,080,2013 to 2018,0,0,0.3442,San Sebastián del Oeste
+14,082,2013 to 2018,0,0,0.0465,Sayula
+14,083,2013 to 2018,0,0,0.017,Tala
+14,084,2013 to 2018,0,0,0.04,Talpa de Allende
+14,093,2013 to 2018,0,0,0.3325,Tepatitlán de Morelos
+14,096,2013 to 2018,0,0,0.2192,Tizapán el Alto
+14,097,2013 to 2018,0,0,0.3866,Tlajomulco de Zúñiga
+14,098,2013 to 2018,0,0,0.2365,San Pedro Tlaquepaque
+14,100,2013 to 2018,0,0,0.5,Tomatlán
+14,101,2013 to 2018,0,0,0.003,Tonalá
+14,104,2013 to 2018,0,0,0.0053,Totatiche
+14,105,2013 to 2018,0,0,0.001,Tototlán
+14,110,2013 to 2018,0,0,0.081,Unión de Tula
+14,113,2013 to 2018,0,0,3.615,San Gabriel
+14,120,2013 to 2018,0,0,0.5039,Zapopan
+15,025,2013 to 2018,0,0,0.005,Chalco
+15,033,2013 to 2018,0,0,0.115,Ecatepec de Morelos
+15,046,2013 to 2018,0,0,73.201,Jilotzingo
+15,058,2013 to 2018,0,0,0.005,Nezahualcóyotl
+15,082,2013 to 2018,0,0,0.8,Tejupilco
+15,105,2013 to 2018,0,0,0.05,Tlatlaya
+15,118,2013 to 2018,0,0,0.05,Zinacantepec
+15,123,2013 to 2018,0,0,0.3,Luvianos
+16,008,2013 to 2018,0,0,0.02,Aquila
+16,009,2013 to 2018,0,0,0.6773,Ario
+16,019,2013 to 2018,0,0,0.0125,Cotija
+16,042,2013 to 2018,0,0,0.387,Ixtlán
+16,043,2013 to 2018,0,0,0.011,Jacona
+16,045,2013 to 2018,0,0,0.1035,Jiquilpan
+16,054,2013 to 2018,0,0,0.015,Morelos
+16,062,2013 to 2018,0,0,0.005,Pajacuarán
+16,063,2013 to 2018,0,0,47.3998,Panindícuaro
+16,069,2013 to 2018,0,0,0.9561,La Piedad
+16,071,2013 to 2018,0,0,0.0216,Puruándiro
+16,076,2013 to 2018,0,0,0.006,Sahuayo
+16,077,2013 to 2018,0,0,0.151,San Lucas
+16,082,2013 to 2018,0,0,0.44,Tacámbaro
+16,084,2013 to 2018,0,0,1.3,Tangamandapio
+16,095,2013 to 2018,0,0,0.029,Tocumbo
+16,106,2013 to 2018,0,0,0.1959,Yurécuaro
+16,107,2013 to 2018,0,0,0.2933,Zacapu
+16,111,2013 to 2018,0,0,0.04,Ziracuaretiro
+16,112,2013 to 2018,0,0,0.005,Zitácuaro
+17,008,2013 to 2018,0,0,0.1,Emiliano Zapata
+17,017,2013 to 2018,0,0,0.0639,Puente de Ixtla
+17,018,2013 to 2018,0,0,0.0092,Temixco
+18,004,2013 to 2018,0,0,0.0377,Compostela
+18,007,2013 to 2018,0,0,0.0446,Jala
+18,009,2013 to 2018,0,0,0.002,Del Nayar
+18,011,2013 to 2018,0,0,0.007,Ruíz
+18,017,2013 to 2018,0,0,0.911,Tepic
+18,020,2013 to 2018,0,0,0.181,Bahía de Banderas
+19,014,2013 to 2018,0,0,0.033,Doctor Arroyo
+19,017,2013 to 2018,0,0,397.0574,Galeana
+19,018,2013 to 2018,0,0,0.025,García
+19,020,2013 to 2018,0,0,5.0683,General Bravo
+19,033,2013 to 2018,0,0,11.8507,Linares
+19,039,2013 to 2018,0,0,17.692,Monterrey
+19,046,2013 to 2018,0,0,0.007,San Nicolás de los Garza
+19,049,2013 to 2018,0,0,0.25,Santiago
+20,"",2013 to 2018,0,0,0.008,
+20,333,2013 to 2018,0,0,0.01,San Pedro Totolápam
+20,385,2013 to 2018,0,0,0.013,Santa Cruz Xoxocotlán
+20,401,2013 to 2018,0,0,0.015,Santa María Colotepec
+20,469,2013 to 2018,0,0,0.004,Santiago Juxtlahuaca
+20,515,2013 to 2018,0,0,0.036,Santo Domingo Tehuantepec
+20,551,2013 to 2018,0,0,0.5,Tlacolula de Matamoros
+21,001,2013 to 2018,0,0,0.15,Acajete
+21,010,2013 to 2018,0,0,0.4,Ajalpan
+21,154,2013 to 2018,0,0,0.002,Tecamachalco
+21,174,2013 to 2018,0,0,0.019,Teziutlán
+21,205,2013 to 2018,0,0,0.0428,Yehualtepec
+22,011,2013 to 2018,0,0,40.1678,El Marqués
+22,014,2013 to 2018,0,0,4.9155,Querétaro
+23,005,2013 to 2018,0,0,0.3191,Benito Juárez
+24,011,2013 to 2018,0,0,0.002,Ciudad Fernández
+24,016,2013 to 2018,0,0,0.0019,Ebano
+24,019,2013 to 2018,0,0,0.031,Lagunillas
+24,020,2013 to 2018,0,0,13.989,Matehuala
+24,024,2013 to 2018,0,0,0.16,Rioverde
+24,035,2013 to 2018,0,0,136.5473,Soledad de Graciano Sánchez
+24,037,2013 to 2018,0,0,0.02,Tamazunchale
+24,051,2013 to 2018,0,0,1.9897,Villa Hidalgo
+24,056,2013 to 2018,0,0,33.6897,Villa de Arista
+25,001,2013 to 2018,0,0,119.1477,Ahome
+25,007,2013 to 2018,0,0,0.0236,Choix
+25,009,2013 to 2018,0,0,0.8936,Escuinapa
+25,011,2013 to 2018,0,0,8.1896,Guasave
+25,014,2013 to 2018,0,0,0.01,Rosario
+25,015,2013 to 2018,0,0,4.4382,Salvador Alvarado
+26,002,2013 to 2018,0,0,0.8631,Agua Prieta
+26,003,2013 to 2018,0,0,0.5511,Alamos
+26,007,2013 to 2018,0,0,0.04,Atil
+26,012,2013 to 2018,0,0,0.834,Bácum
+26,017,2013 to 2018,0,0,599.824,Caborca
+26,018,2013 to 2018,0,0,31.2745,Cajeme
+26,019,2013 to 2018,0,0,0.03,Cananea
+26,025,2013 to 2018,0,0,50.026,Empalme
+26,026,2013 to 2018,0,0,0.016,Etchojoa
+26,029,2013 to 2018,0,0,11.1572,Guaymas
+26,030,2013 to 2018,0,0,760.3325,Hermosillo
+26,033,2013 to 2018,0,0,16.8899,Huatabampo
+26,043,2013 to 2018,0,0,737.4578,Nogales
+26,045,2013 to 2018,0,0,2675.9987,Opodepe
+26,047,2013 to 2018,0,0,20.4,Pitiquito
+26,048,2013 to 2018,0,0,87.99,Puerto Peñasco
+26,055,2013 to 2018,0,0,6013.6783,San Luis Río Colorado
+26,058,2013 to 2018,0,0,70.5,Santa Ana
+26,060,2013 to 2018,0,0,0.005,Sáric
+26,066,2013 to 2018,0,0,0.0077,Ures
+26,069,2013 to 2018,0,0,0.21,Yécora
+26,070,2013 to 2018,0,0,221.559,General Plutarco Elías Calles
+26,072,2013 to 2018,0,0,593.8,San Ignacio Río Muerto
+28,003,2013 to 2018,0,0,0.018,Altamira
+28,010,2013 to 2018,0,0,45.1584,Cruillas
+28,016,2013 to 2018,0,0,0.6,Hidalgo
+28,017,2013 to 2018,0,0,30.4337,Jaumave
+28,021,2013 to 2018,0,0,0.005,El Mante
+28,022,2013 to 2018,0,0,13.0893,Matamoros
+28,027,2013 to 2018,0,0,139.7997,Nuevo Laredo
+28,032,2013 to 2018,0,0,7.6526,Reynosa
+28,033,2013 to 2018,0,0,0.0857,Río Bravo
+28,039,2013 to 2018,0,0,0.207,Tula
+28,041,2013 to 2018,0,0,11.4316,Victoria
+29,006,2013 to 2018,0,0,0.004,Calpulalpan
+30,044,2013 to 2018,0,0,0.245,Córdoba
+30,087,2013 to 2018,0,0,0.03,Xalapa
+30,123,2013 to 2018,0,0,0.01,Pánuco
+30,142,2013 to 2018,0,0,0.003,San Juan Evangelista
+30,161,2013 to 2018,0,0,0.001,Tempoal
+30,189,2013 to 2018,0,0,6.994,Tuxpan
+31,102,2013 to 2018,0,0,3.1799,Valladolid
+32,004,2013 to 2018,0,0,15.237,Benito Juárez
+32,010,2013 to 2018,0,0,0.838,Fresnillo
+32,017,2013 to 2018,0,0,0.0504,Guadalupe
+32,022,2013 to 2018,0,0,0.119,Juan Aldama
+32,031,2013 to 2018,0,0,0.003,Monte Escobedo
+32,035,2013 to 2018,0,0,9e-04,Noria de Ángeles
+32,039,2013 to 2018,0,0,1,Río Grande
+32,042,2013 to 2018,0,0,0.016,Sombrerete
+32,046,2013 to 2018,0,0,0.15,Tepetongo
+32,048,2013 to 2018,0,0,0.1031,Tlaltenango de Sánchez Román
+32,049,2013 to 2018,0,0,0.501,Valparaíso
+32,056,2013 to 2018,0,0,0.018,Zacatecas
+32,057,2013 to 2018,0,0,0.5,Trancoso
+25,005,2019 to 2022,588,588,488.1502,Cosalá
+25,006,2019 to 2022,362,361,26889.3173,Culiacán
+10,034,2019 to 2022,37,37,1917.046,Tamazula
+25,008,2019 to 2022,33,33,0,Elota
+02,001,2019 to 2022,9,9,14693.3424,Ensenada
+16,096,2019 to 2022,9,9,0,Tumbiscatío
+25,013,2019 to 2022,5,5,307.343,Mocorito
+14,049,2019 to 2022,4,4,1069.755,Jilotlán de los Dolores
+16,012,2019 to 2022,4,4,23.59,Buenavista
+16,066,2019 to 2022,4,4,0.017,Pátzcuaro
+16,009,2019 to 2022,3,3,0.079,Ario
+16,097,2019 to 2022,3,3,0.012,Turicato
+25,003,2019 to 2022,3,3,223.7548,Badiraguato
+25,010,2019 to 2022,3,3,11.7456,El Fuerte
+25,016,2019 to 2022,3,3,0,San Ignacio
+02,002,2019 to 2022,2,2,3229.069,Mexicali
+12,011,2019 to 2022,2,0,0.017,Atoyac de Álvarez
+12,029,2019 to 2022,2,2,11.5066,Chilpancingo de los Bravo
+14,065,2019 to 2022,2,2,16.89,Pihuamo
+14,087,2019 to 2022,2,2,0,Tecalitlán
+14,094,2019 to 2022,2,2,8.8855,Tequila
+16,064,2019 to 2022,2,2,5.2,Parácuaro
+25,015,2019 to 2022,2,2,0,Salvador Alvarado
+25,018,2019 to 2022,2,2,0.1212,Navolato
+26,055,2019 to 2022,2,2,9243.6317,San Luis Río Colorado
+02,003,2019 to 2022,1,1,3995.7324,Tecate
+06,008,2019 to 2022,1,1,0.0714,Minatitlán
+11,007,2019 to 2022,1,1,4.7224,Celaya
+11,020,2019 to 2022,1,1,112.6216,León
+12,022,2019 to 2022,1,1,157.398,Coyuca de Catalán
+12,032,2019 to 2022,1,0,0,General Heliodoro Castillo
+12,048,2019 to 2022,1,1,0,Petatlán
+13,035,2019 to 2022,1,1,0,Metepec
+14,005,2019 to 2022,1,1,909.03,Amatitán
+14,006,2019 to 2022,1,1,72.9891,Ameca
+14,024,2019 to 2022,1,1,0,Cocula
+14,026,2019 to 2022,1,1,1,Concepción de Buenos Aires
+14,036,2019 to 2022,1,1,324.7798,Etzatlán
+14,045,2019 to 2022,1,1,0,Ixtlahuacán del Río
+14,056,2019 to 2022,1,1,0,Santa María del Oro
+14,083,2019 to 2022,1,1,0.3736,Tala
+14,085,2019 to 2022,1,1,0.12,Tamazula de Gordiano
+14,092,2019 to 2022,1,1,0,Teocuitatlán de Corona
+15,007,2019 to 2022,1,1,0,Amanalco
+16,002,2019 to 2022,1,1,0,Aguililla
+16,010,2019 to 2022,1,1,0.023,Arteaga
+16,026,2019 to 2022,1,1,0,Chinicuila
+16,038,2019 to 2022,1,1,0.009,Huetamo
+16,049,2019 to 2022,1,1,0.0025,Madero
+16,054,2019 to 2022,1,1,0,Morelos
+16,068,2019 to 2022,1,1,0.032,Peribán
+16,079,2019 to 2022,1,1,0.047,Salvador Escalante
+16,101,2019 to 2022,1,1,0.045,Tzitzio
+17,004,2019 to 2022,1,0,0,Ayala
+21,157,2019 to 2022,1,1,0,Tehuitzingo
+22,014,2019 to 2022,1,1,1.785,Querétaro
+22,016,2019 to 2022,1,1,400.5878,San Juan del Río
+25,017,2019 to 2022,1,1,1.3021,Sinaloa
+26,018,2019 to 2022,1,1,499.5764,Cajeme
+26,070,2019 to 2022,1,1,1246.9301,General Plutarco Elías Calles
+01,001,2019 to 2022,0,0,126.6129,Aguascalientes
+01,003,2019 to 2022,0,0,0.036,Calvillo
+01,004,2019 to 2022,0,0,0.197,Cosío
+01,005,2019 to 2022,0,0,0.239,Jesús María
+01,006,2019 to 2022,0,0,0.015,Pabellón de Arteaga
+01,007,2019 to 2022,0,0,0.016,Rincón de Romos
+01,009,2019 to 2022,0,0,0.015,Tepezalá
+01,010,2019 to 2022,0,0,0.056,El Llano
+02,004,2019 to 2022,0,0,13134.0311,Tijuana
+02,005,2019 to 2022,0,0,1488.1618,Playas de Rosarito
+02,006,2019 to 2022,0,0,384.6299,
+02,007,2019 to 2022,0,0,0.0246,
+03,"",2019 to 2022,0,0,0.4,
+03,001,2019 to 2022,0,0,0.052,Comondú
+03,002,2019 to 2022,0,0,730.2495,Mulegé
+03,003,2019 to 2022,0,0,879.0218,La Paz
+03,008,2019 to 2022,0,0,0.083,Los Cabos
+03,009,2019 to 2022,0,0,675.5182,Loreto
+04,002,2019 to 2022,0,0,0.041,Campeche
+04,003,2019 to 2022,0,0,0.4,Carmen
+05,002,2019 to 2022,0,0,43.421,Acuña
+05,003,2019 to 2022,0,0,99.8622,Allende
+05,009,2019 to 2022,0,0,0.161,Francisco I. Madero
+05,012,2019 to 2022,0,0,3.1373,Guerrero
+05,017,2019 to 2022,0,0,0.416,Matamoros
+05,018,2019 to 2022,0,0,0.075,Monclova
+05,020,2019 to 2022,0,0,0.0402,Múzquiz
+05,025,2019 to 2022,0,0,0.015,Piedras Negras
+05,029,2019 to 2022,0,0,0.025,Sacramento
+05,030,2019 to 2022,0,0,0.0529,Saltillo
+05,035,2019 to 2022,0,0,1.4367,Torreón
+06,001,2019 to 2022,0,0,0.338,Armería
+06,002,2019 to 2022,0,0,22.6902,Colima
+06,003,2019 to 2022,0,0,0.017,Comala
+06,004,2019 to 2022,0,0,0.433,Coquimatlán
+06,005,2019 to 2022,0,0,0.242,Cuauhtémoc
+06,006,2019 to 2022,0,0,0.016,Ixtlahuacán
+06,007,2019 to 2022,0,0,3.1408,Manzanillo
+06,009,2019 to 2022,0,0,2.2325,Tecomán
+06,010,2019 to 2022,0,0,2.0926,Villa de Álvarez
+07,089,2019 to 2022,0,0,0.9181,Tapachula
+08,001,2019 to 2022,0,0,0.008,Ahumada
+08,002,2019 to 2022,0,0,0.004,Aldama
+08,007,2019 to 2022,0,0,0.015,Balleza
+08,017,2019 to 2022,0,0,0.0968,Cuauhtémoc
+08,019,2019 to 2022,0,0,2.725,Chihuahua
+08,021,2019 to 2022,0,0,0.057,Delicias
+08,032,2019 to 2022,0,0,87.679,Hidalgo del Parral
+08,037,2019 to 2022,0,0,423.3066,Juárez
+08,050,2019 to 2022,0,0,37.3193,Nuevo Casas Grandes
+08,053,2019 to 2022,0,0,0.05,Praxedis G. Guerrero
+08,067,2019 to 2022,0,0,0.1,Valle de Zaragoza
+09,005,2019 to 2022,0,0,0.118,Gustavo A. Madero
+09,007,2019 to 2022,0,0,0.165,Iztapalapa
+09,012,2019 to 2022,0,0,0.1,Tlalpan
+09,014,2019 to 2022,0,0,0.5,Benito Juárez
+09,015,2019 to 2022,0,0,1.25,Cuauhtémoc
+10,004,2019 to 2022,0,0,73.9921,Cuencamé
+10,005,2019 to 2022,0,0,5.4246,Durango
+10,007,2019 to 2022,0,0,4.2563,Gómez Palacio
+10,012,2019 to 2022,0,0,0.305,Lerdo
+10,013,2019 to 2022,0,0,0.052,Mapimí
+10,023,2019 to 2022,0,0,78.4727,Pueblo Nuevo
+10,036,2019 to 2022,0,0,0.045,Tlahualilo
+10,038,2019 to 2022,0,0,0.002,Vicente Guerrero
+11,001,2019 to 2022,0,0,1.135,Abasolo
+11,002,2019 to 2022,0,0,1.4482,Acámbaro
+11,003,2019 to 2022,0,0,0.0765,San Miguel de Allende
+11,004,2019 to 2022,0,0,1.0074,Apaseo el Alto
+11,005,2019 to 2022,0,0,1.5313,Apaseo el Grande
+11,008,2019 to 2022,0,0,0.415,Manuel Doblado
+11,009,2019 to 2022,0,0,0.4172,Comonfort
+11,010,2019 to 2022,0,0,0.6388,Coroneo
+11,011,2019 to 2022,0,0,0.3516,Cortazar
+11,013,2019 to 2022,0,0,0.1,Doctor Mora
+11,014,2019 to 2022,0,0,0.3312,Dolores Hidalgo Cuna de la Independencia Nacional
+11,015,2019 to 2022,0,0,5.3046,Guanajuato
+11,017,2019 to 2022,0,0,24.0826,Irapuato
+11,018,2019 to 2022,0,0,0.118,Jaral del Progreso
+11,019,2019 to 2022,0,0,0.095,Jerécuaro
+11,021,2019 to 2022,0,0,0.1825,Moroleón
+11,023,2019 to 2022,0,0,1.8715,Pénjamo
+11,024,2019 to 2022,0,0,0.009,Pueblo Nuevo
+11,025,2019 to 2022,0,0,1.9123,Purísima del Rincón
+11,026,2019 to 2022,0,0,5.2998,Romita
+11,027,2019 to 2022,0,0,12.8648,Salamanca
+11,028,2019 to 2022,0,0,2.6272,Salvatierra
+11,029,2019 to 2022,0,0,0.1245,San Diego de la Unión
+11,030,2019 to 2022,0,0,0.743,San Felipe
+11,031,2019 to 2022,0,0,10.2539,San Francisco del Rincón
+11,032,2019 to 2022,0,0,0.554,San José Iturbide
+11,033,2019 to 2022,0,0,1.5928,San Luis de la Paz
+11,035,2019 to 2022,0,0,0.0984,Santa Cruz de Juventino Rosas
+11,036,2019 to 2022,0,0,0.091,Santiago Maravatío
+11,037,2019 to 2022,0,0,122.4092,Silao de la Victoria
+11,038,2019 to 2022,0,0,0.35,Tarandacuao
+11,039,2019 to 2022,0,0,0.039,Tarimoro
+11,041,2019 to 2022,0,0,0.7603,Uriangato
+11,042,2019 to 2022,0,0,1.3763,Valle de Santiago
+11,044,2019 to 2022,0,0,0.131,Villagrán
+11,046,2019 to 2022,0,0,0.7828,Yuriria
+12,001,2019 to 2022,0,0,6.0867,Acapulco de Juárez
+12,007,2019 to 2022,0,0,0.5,Arcelia
+12,015,2019 to 2022,0,0,0.024,Buenavista de Cuéllar
+12,021,2019 to 2022,0,0,0.026,Coyuca de Benítez
+12,030,2019 to 2022,0,0,4.3,Florencio Villarreal
+12,035,2019 to 2022,0,0,0.0376,Iguala de la Independencia
+12,038,2019 to 2022,0,0,0.204,Zihuatanejo de Azueta
+12,046,2019 to 2022,0,0,0.06,Ometepec
+12,049,2019 to 2022,0,0,0.0402,Pilcaya
+12,055,2019 to 2022,0,0,0.084,Taxco de Alarcón
+12,066,2019 to 2022,0,0,0.003,Tlapa de Comonfort
+12,068,2019 to 2022,0,0,0.111,La Unión de Isidoro Montes de Oca
+12,071,2019 to 2022,0,0,0.03,Xochistlahuaca
+13,032,2019 to 2022,0,0,0.2,Jaltocán
+13,057,2019 to 2022,0,0,0.002,Singuilucan
+14,001,2019 to 2022,0,0,0.1093,Acatic
+14,004,2019 to 2022,0,0,0.205,Amacueca
+14,008,2019 to 2022,0,0,0.048,Arandas
+14,009,2019 to 2022,0,0,0.01,El Arenal
+14,013,2019 to 2022,0,0,0.05,Atotonilco el Alto
+14,014,2019 to 2022,0,0,0.097,Atoyac
+14,015,2019 to 2022,0,0,0.0238,Autlán de Navarro
+14,018,2019 to 2022,0,0,0.011,La Barca
+14,020,2019 to 2022,0,0,0.12,Cabo Corrientes
+14,022,2019 to 2022,0,0,0.0926,Cihuatlán
+14,023,2019 to 2022,0,0,0.061,Zapotlán el Grande
+14,025,2019 to 2022,0,0,0.125,Colotlán
+14,033,2019 to 2022,0,0,0.077,Degollado
+14,035,2019 to 2022,0,0,0.1523,Encarnación de Díaz
+14,039,2019 to 2022,0,0,3.6757,Guadalajara
+14,042,2019 to 2022,0,0,0.013,Huejuquilla el Alto
+14,046,2019 to 2022,0,0,0.08,Jalostotitlán
+14,047,2019 to 2022,0,0,0.03,Jamay
+14,051,2019 to 2022,0,0,0.0109,Juanacatlán
+14,053,2019 to 2022,0,0,29.443,Lagos de Moreno
+14,055,2019 to 2022,0,0,0.041,Magdalena
+14,057,2019 to 2022,0,0,0.11,La Manzanilla de la Paz
+14,062,2019 to 2022,0,0,0.0056,Mixtlán
+14,063,2019 to 2022,0,0,20.0412,Ocotlán
+14,067,2019 to 2022,0,0,9.7408,Puerto Vallarta
+14,070,2019 to 2022,0,0,699.8707,El Salto
+14,073,2019 to 2022,0,0,1.0236,San Juan de los Lagos
+14,078,2019 to 2022,0,0,0.015,San Miguel el Alto
+14,079,2019 to 2022,0,0,5e-04,Gómez Farías
+14,080,2019 to 2022,0,0,0.008,San Sebastián del Oeste
+14,082,2019 to 2022,0,0,3.3595,Sayula
+14,086,2019 to 2022,0,0,0.86,Tapalpa
+14,091,2019 to 2022,0,0,0.0605,Teocaltiche
+14,093,2019 to 2022,0,0,1.134,Tepatitlán de Morelos
+14,095,2019 to 2022,0,0,0.13,Teuchitlán
+14,096,2019 to 2022,0,0,0.13,Tizapán el Alto
+14,097,2019 to 2022,0,0,6.4355,Tlajomulco de Zúñiga
+14,098,2019 to 2022,0,0,16.5459,San Pedro Tlaquepaque
+14,101,2019 to 2022,0,0,4.3537,Tonalá
+14,108,2019 to 2022,0,0,0.77,Tuxpan
+14,109,2019 to 2022,0,0,0.084,Unión de San Antonio
+14,111,2019 to 2022,0,0,0.0121,Valle de Guadalupe
+14,112,2019 to 2022,0,0,0.07,Valle de Juárez
+14,113,2019 to 2022,0,0,0.185,San Gabriel
+14,118,2019 to 2022,0,0,0.071,Yahualica de González Gallo
+14,120,2019 to 2022,0,0,514.8464,Zapopan
+14,122,2019 to 2022,0,0,0.07,Zapotitlán de Vadillo
+14,123,2019 to 2022,0,0,0.06,Zapotlán del Rey
+15,006,2019 to 2022,0,0,0.1,Almoloya del Río
+15,020,2019 to 2022,0,0,0.379,Coacalco de Berriozábal
+15,024,2019 to 2022,0,0,0.002,Cuautitlán
+15,035,2019 to 2022,0,0,0.0323,Huehuetoca
+15,037,2019 to 2022,0,0,0.015,Huixquilucan
+15,040,2019 to 2022,0,0,0.035,Ixtapan de la Sal
+15,042,2019 to 2022,0,0,0.002,Ixtlahuaca
+15,048,2019 to 2022,0,0,0.005,Jocotitlán
+15,054,2019 to 2022,0,0,0.2,Metepec
+15,060,2019 to 2022,0,0,0.0015,Nicolás Romero
+15,074,2019 to 2022,0,0,0.02,San Felipe del Progreso
+15,079,2019 to 2022,0,0,0.05,Soyaniquilpan de Juárez
+15,088,2019 to 2022,0,0,0.02,Tenancingo
+15,102,2019 to 2022,0,0,0.002,Timilpan
+15,106,2019 to 2022,0,0,6.974,Toluca
+15,107,2019 to 2022,0,0,0.037,Tonatico
+15,109,2019 to 2022,0,0,0.03,Tultitlán
+15,113,2019 to 2022,0,0,0.042,Villa Guerrero
+15,114,2019 to 2022,0,0,0.04,Villa Victoria
+15,119,2019 to 2022,0,0,0.005,Zumpahuacán
+15,120,2019 to 2022,0,0,0.01,Zumpango
+15,121,2019 to 2022,0,0,0.01,Cuautitlán Izcalli
+15,123,2019 to 2022,0,0,0.059,Luvianos
+16,004,2019 to 2022,0,0,0.2,Angamacutiro
+16,006,2019 to 2022,0,0,349.9827,Apatzingán
+16,014,2019 to 2022,0,0,0.686,Coahuayana
+16,015,2019 to 2022,0,0,0.1038,Coalcomán de Vázquez Pallares
+16,017,2019 to 2022,0,0,0.09,Contepec
+16,020,2019 to 2022,0,0,0.1198,Cuitzeo
+16,023,2019 to 2022,0,0,1.11,Chavinda
+16,025,2019 to 2022,0,0,0.005,Chilchota
+16,028,2019 to 2022,0,0,0.01,Churintzio
+16,030,2019 to 2022,0,0,0.3006,Ecuandureo
+16,033,2019 to 2022,0,0,2.8928,Gabriel Zamora
+16,042,2019 to 2022,0,0,0.03,Ixtlán
+16,043,2019 to 2022,0,0,1.2205,Jacona
+16,045,2019 to 2022,0,0,0.01,Jiquilpan
+16,047,2019 to 2022,0,0,0.002,Jungapeo
+16,050,2019 to 2022,0,0,0.04,Maravatío
+16,053,2019 to 2022,0,0,1.3119,Morelia
+16,058,2019 to 2022,0,0,0.025,Nuevo Parangaricutiro
+16,062,2019 to 2022,0,0,0.299,Pajacuarán
+16,063,2019 to 2022,0,0,0.05,Panindícuaro
+16,069,2019 to 2022,0,0,0.0244,La Piedad
+16,071,2019 to 2022,0,0,0.7304,Puruándiro
+16,073,2019 to 2022,0,0,0.064,Quiroga
+16,074,2019 to 2022,0,0,0.038,Cojumatlán de Régules
+16,076,2019 to 2022,0,0,0.424,Sahuayo
+16,077,2019 to 2022,0,0,0.005,San Lucas
+16,082,2019 to 2022,0,0,1.1829,Tacámbaro
+16,084,2019 to 2022,0,0,0.2365,Tangamandapio
+16,085,2019 to 2022,0,0,0.1657,Tangancícuaro
+16,086,2019 to 2022,0,0,0.0579,Tanhuato
+16,087,2019 to 2022,0,0,2,Taretan
+16,088,2019 to 2022,0,0,0.0921,Tarímbaro
+16,093,2019 to 2022,0,0,0.0012,Tlalpujahua
+16,094,2019 to 2022,0,0,0.0014,Tlazazalca
+16,102,2019 to 2022,0,0,5.5729,Uruapan
+16,103,2019 to 2022,0,0,0.0085,Venustiano Carranza
+16,107,2019 to 2022,0,0,0.01,Zacapu
+16,108,2019 to 2022,0,0,3.8978,Zamora
+16,109,2019 to 2022,0,0,0.025,Zináparo
+16,112,2019 to 2022,0,0,0.6855,Zitácuaro
+17,002,2019 to 2022,0,0,0.014,Atlatlahucan
+17,006,2019 to 2022,0,0,0.0185,Cuautla
+17,007,2019 to 2022,0,0,0.1613,Cuernavaca
+17,011,2019 to 2022,0,0,1185.128,Jiutepec
+17,012,2019 to 2022,0,0,0.083,Jojutla
+17,015,2019 to 2022,0,0,0.1,Miacatlán
+17,017,2019 to 2022,0,0,0.4921,Puente de Ixtla
+17,018,2019 to 2022,0,0,2.083,Temixco
+17,023,2019 to 2022,0,0,0.1195,Tlalnepantla
+17,024,2019 to 2022,0,0,0.2031,Tlaltizapán de Zapata
+17,025,2019 to 2022,0,0,0.9155,Tlaquiltenango
+17,028,2019 to 2022,0,0,0.006,Xochitepec
+17,029,2019 to 2022,0,0,0.073,Yautepec
+17,031,2019 to 2022,0,0,0.8067,Zacatepec
+18,001,2019 to 2022,0,0,0.24,Acaponeta
+18,002,2019 to 2022,0,0,33.87,Ahuacatlán
+18,004,2019 to 2022,0,0,0.03,Compostela
+18,005,2019 to 2022,0,0,0.005,Huajicori
+18,006,2019 to 2022,0,0,0.5,Ixtlán del Río
+18,007,2019 to 2022,0,0,6.0966,Jala
+18,008,2019 to 2022,0,0,0.2229,Xalisco
+18,010,2019 to 2022,0,0,0.005,Rosamorada
+18,011,2019 to 2022,0,0,0.04,Ruíz
+18,012,2019 to 2022,0,0,0.18,San Blas
+18,013,2019 to 2022,0,0,0.5,San Pedro Lagunillas
+18,014,2019 to 2022,0,0,0.002,Santa María del Oro
+18,015,2019 to 2022,0,0,0.4995,Santiago Ixcuintla
+18,016,2019 to 2022,0,0,0.215,Tecuala
+18,017,2019 to 2022,0,0,1.8113,Tepic
+18,018,2019 to 2022,0,0,0.465,Tuxpan
+18,019,2019 to 2022,0,0,0.027,La Yesca
+18,020,2019 to 2022,0,0,0.3278,Bahía de Banderas
+19,003,2019 to 2022,0,0,0.18,Los Aldamas
+19,006,2019 to 2022,0,0,2.217,Apodaca
+19,010,2019 to 2022,0,0,0.025,El Carmen
+19,012,2019 to 2022,0,0,0.012,Ciénega de Flores
+19,017,2019 to 2022,0,0,0.04,Galeana
+19,018,2019 to 2022,0,0,0.5,García
+19,019,2019 to 2022,0,0,0.05,San Pedro Garza García
+19,020,2019 to 2022,0,0,10.85,General Bravo
+19,021,2019 to 2022,0,0,0.31,General Escobedo
+19,026,2019 to 2022,0,0,0.09,Guadalupe
+19,031,2019 to 2022,0,0,0.055,Juárez
+19,033,2019 to 2022,0,0,0.004,Linares
+19,039,2019 to 2022,0,0,0.1,Monterrey
+19,046,2019 to 2022,0,0,0.231,San Nicolás de los Garza
+19,048,2019 to 2022,0,0,0.5,Santa Catarina
+19,049,2019 to 2022,0,0,2,Santiago
+20,"",2019 to 2022,0,0,0.005,
+20,010,2019 to 2022,0,0,0.0292,El Barrio de la Soledad
+20,014,2019 to 2022,0,0,0.624,Ciudad Ixtepec
+20,039,2019 to 2022,0,0,1.0124,Heroica Ciudad de Huajuapan de León
+20,044,2019 to 2022,0,0,0.033,Loma Bonita
+20,061,2019 to 2022,0,0,0.02,Monjas
+20,067,2019 to 2022,0,0,0.063,Oaxaca de Juárez
+20,125,2019 to 2022,0,0,0.021,San Carlos Yautepec
+20,141,2019 to 2022,0,0,0.4,San Francisco del Mar
+20,184,2019 to 2022,0,0,0.022,San Juan Bautista Tuxtepec
+20,239,2019 to 2022,0,0,0.03,San Martín Huamelúlpam
+20,293,2019 to 2022,0,0,0.03,San Pablo Etla
+20,298,2019 to 2022,0,0,0.009,San Pablo Villa de Mitla
+20,324,2019 to 2022,0,0,0.002,San Pedro Pochutla
+20,338,2019 to 2022,0,0,0.1,Villa de Etla
+20,364,2019 to 2022,0,0,0.208,Santa Catarina Juquila
+20,450,2019 to 2022,0,0,28.525,Santiago Amoltepec
+20,467,2019 to 2022,0,0,0.0853,Santiago Jamiltepec
+20,475,2019 to 2022,0,0,0.13,Santiago Matatlán
+20,482,2019 to 2022,0,0,0.187,Santiago Pinotepa Nacional
+20,545,2019 to 2022,0,0,0.25,Teotitlán de Flores Magón
+20,551,2019 to 2022,0,0,0.02,Tlacolula de Matamoros
+20,562,2019 to 2022,0,0,0.005,Magdalena Yodocono de Porfirio Díaz
+21,001,2019 to 2022,0,0,0.2219,Acajete
+21,003,2019 to 2022,0,0,0.4,Acatlán
+21,013,2019 to 2022,0,0,0.877,Altepexi
+21,046,2019 to 2022,0,0,0.032,Chapulco
+21,074,2019 to 2022,0,0,0.9446,Huejotzingo
+21,085,2019 to 2022,0,0,0.112,Izúcar de Matamoros
+21,087,2019 to 2022,0,0,0.706,Jolalpan
+21,099,2019 to 2022,0,0,0.103,Cañada Morelos
+21,114,2019 to 2022,0,0,1.4553,Puebla
+21,118,2019 to 2022,0,0,0.025,Los Reyes de Juárez
+21,132,2019 to 2022,0,0,0.12,San Martín Texmelucan
+21,142,2019 to 2022,0,0,0.068,San Salvador el Seco
+21,144,2019 to 2022,0,0,0.055,San Salvador Huixcolotla
+21,154,2019 to 2022,0,0,0.175,Tecamachalco
+21,156,2019 to 2022,0,0,0.011,Tehuacán
+21,163,2019 to 2022,0,0,0.0171,Tepatlaxco de Hidalgo
+21,164,2019 to 2022,0,0,0.021,Tepeaca
+21,183,2019 to 2022,0,0,0.002,Tlaola
+21,205,2019 to 2022,0,0,0.045,Yehualtepec
+21,208,2019 to 2022,0,0,0.47,Zacatlán
+22,001,2019 to 2022,0,0,0.0074,Amealco de Bonfil
+22,005,2019 to 2022,0,0,0.56,Colón
+22,006,2019 to 2022,0,0,0.176,Corregidora
+22,010,2019 to 2022,0,0,0.5,Landa de Matamoros
+22,011,2019 to 2022,0,0,73.3179,El Marqués
+22,012,2019 to 2022,0,0,0.0236,Pedro Escobedo
+22,017,2019 to 2022,0,0,0.334,Tequisquiapan
+23,002,2019 to 2022,0,0,0.0076,Felipe Carrillo Puerto
+23,004,2019 to 2022,0,0,0.4151,Othón P. Blanco
+23,005,2019 to 2022,0,0,8e-04,Benito Juárez
+23,008,2019 to 2022,0,0,0.0877,Solidaridad
+24,001,2019 to 2022,0,0,0.1,Ahualulco
+24,015,2019 to 2022,0,0,1.202,Charcas
+24,020,2019 to 2022,0,0,0.1508,Matehuala
+24,022,2019 to 2022,0,0,0.012,Moctezuma
+24,024,2019 to 2022,0,0,0.0775,Rioverde
+24,025,2019 to 2022,0,0,1.3195,Salinas
+24,026,2019 to 2022,0,0,0.068,San Antonio
+24,028,2019 to 2022,0,0,2.292,San Luis Potosí
+24,035,2019 to 2022,0,0,179.1325,Soledad de Graciano Sánchez
+24,036,2019 to 2022,0,0,0.038,Tamasopo
+24,040,2019 to 2022,0,0,0.525,Tamuín
+24,044,2019 to 2022,0,0,27.2985,Vanegas
+24,048,2019 to 2022,0,0,0.047,Villa de la Paz
+24,049,2019 to 2022,0,0,1.184,Villa de Ramos
+24,050,2019 to 2022,0,0,0.085,Villa de Reyes
+24,051,2019 to 2022,0,0,7.345,Villa Hidalgo
+24,053,2019 to 2022,0,0,0.0011,Axtla de Terrazas
+24,055,2019 to 2022,0,0,0.058,Zaragoza
+24,056,2019 to 2022,0,0,3.054,Villa de Arista
+25,001,2019 to 2022,0,0,226.0995,Ahome
+25,007,2019 to 2022,0,0,0.045,Choix
+25,009,2019 to 2022,0,0,0.228,Escuinapa
+25,011,2019 to 2022,0,0,13.05,Guasave
+25,012,2019 to 2022,0,0,49.8145,Mazatlán
+25,014,2019 to 2022,0,0,38.5671,Rosario
+26,003,2019 to 2022,0,0,0.5235,Alamos
+26,004,2019 to 2022,0,0,1019.183,Altar
+26,012,2019 to 2022,0,0,869.6945,Bácum
+26,016,2019 to 2022,0,0,0.105,Benjamín Hill
+26,017,2019 to 2022,0,0,2433.5741,Caborca
+26,019,2019 to 2022,0,0,1522.37,Cananea
+26,020,2019 to 2022,0,0,528.747,Carbó
+26,025,2019 to 2022,0,0,5.139,Empalme
+26,027,2019 to 2022,0,0,0.048,Fronteras
+26,029,2019 to 2022,0,0,3.8688,Guaymas
+26,030,2019 to 2022,0,0,968.3843,Hermosillo
+26,031,2019 to 2022,0,0,0.011,Huachinera
+26,033,2019 to 2022,0,0,0.0559,Huatabampo
+26,035,2019 to 2022,0,0,236.93,Imuris
+26,036,2019 to 2022,0,0,184.1056,Magdalena
+26,037,2019 to 2022,0,0,0.13,Mazatán
+26,042,2019 to 2022,0,0,434.7763,Navojoa
+26,043,2019 to 2022,0,0,1455.7612,Nogales
+26,045,2019 to 2022,0,0,5685.965,Opodepe
+26,046,2019 to 2022,0,0,60,Oquitoa
+26,047,2019 to 2022,0,0,2049.313,Pitiquito
+26,048,2019 to 2022,0,0,2443.3035,Puerto Peñasco
+26,056,2019 to 2022,0,0,0.055,San Miguel de Horcasitas
+26,066,2019 to 2022,0,0,0.167,Ures
+26,071,2019 to 2022,0,0,0.109,Benito Juárez
+26,072,2019 to 2022,0,0,4.7909,San Ignacio Río Muerto
+27,004,2019 to 2022,0,0,108.1,Centro
+27,017,2019 to 2022,0,0,0.0015,Tenosique
+28,005,2019 to 2022,0,0,0.5,Burgos
+28,007,2019 to 2022,0,0,0.0754,Camargo
+28,010,2019 to 2022,0,0,32.5075,Cruillas
+28,015,2019 to 2022,0,0,0.0017,Gustavo Díaz Ordaz
+28,016,2019 to 2022,0,0,0.1,Hidalgo
+28,021,2019 to 2022,0,0,2.209,El Mante
+28,022,2019 to 2022,0,0,0.4,Matamoros
+28,025,2019 to 2022,0,0,0.0158,Miguel Alemán
+28,027,2019 to 2022,0,0,6.307,Nuevo Laredo
+28,032,2019 to 2022,0,0,102.6093,Reynosa
+28,041,2019 to 2022,0,0,0.088,Victoria
+28,043,2019 to 2022,0,0,0.255,Xicoténcatl
+29,006,2019 to 2022,0,0,0.04,Calpulalpan
+29,007,2019 to 2022,0,0,0.4,El Carmen Tequexquitla
+29,008,2019 to 2022,0,0,0.2,Cuapiaxtla
+29,015,2019 to 2022,0,0,0.025,Ixtacuixtla de Mariano Matamoros
+30,048,2019 to 2022,0,0,0.069,Cosoleacaque
+30,059,2019 to 2022,0,0,0.03,Chinameca
+30,123,2019 to 2022,0,0,0.2577,Pánuco
+30,154,2019 to 2022,0,0,5e-04,Tantima
+30,189,2019 to 2022,0,0,0.6,Tuxpan
+30,192,2019 to 2022,0,0,0.011,Vega de Alatorre
+31,040,2019 to 2022,0,0,0.526,Izamal
+31,050,2019 to 2022,0,0,1.8566,Mérida
+31,059,2019 to 2022,0,0,0.06,Progreso
+31,079,2019 to 2022,0,0,0.05,Tekax
+31,096,2019 to 2022,0,0,0.5015,Tizimín
+31,099,2019 to 2022,0,0,0.03,Uayma
+31,102,2019 to 2022,0,0,0.0208,Valladolid
+32,005,2019 to 2022,0,0,0.095,Calera
+32,007,2019 to 2022,0,0,0.09,Concepción del Oro
+32,010,2019 to 2022,0,0,0.2662,Fresnillo
+32,016,2019 to 2022,0,0,1,General Pánfilo Natera
+32,017,2019 to 2022,0,0,0.1435,Guadalupe
+32,018,2019 to 2022,0,0,0.3366,Huanusco
+32,020,2019 to 2022,0,0,0.006,Jerez
+32,022,2019 to 2022,0,0,0.1298,Juan Aldama
+32,029,2019 to 2022,0,0,0.0174,Miguel Auza
+32,034,2019 to 2022,0,0,0.8648,Nochistlán de Mejía
+32,036,2019 to 2022,0,0,0.4551,Ojocaliente
+32,037,2019 to 2022,0,0,0.001,Pánuco
+32,038,2019 to 2022,0,0,6e-04,Pinos
+32,039,2019 to 2022,0,0,0.0468,Río Grande
+32,040,2019 to 2022,0,0,0.004,Sain Alto
+32,042,2019 to 2022,0,0,0.2943,Sombrerete
+32,046,2019 to 2022,0,0,0.09,Tepetongo
+32,049,2019 to 2022,0,0,0.65,Valparaíso
+32,051,2019 to 2022,0,0,0.016,Villa de Cos
+32,055,2019 to 2022,0,0,0.056,Villanueva
+32,056,2019 to 2022,0,0,0.138,Zacatecas

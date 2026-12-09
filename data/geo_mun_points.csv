@@ -1,0 +1,2464 @@
+cve_ent,cve_mun,name,lon,lat
+01,001,Aguascalientes,-102.305,21.848
+01,002,Asientos,-102.095,22.132
+01,003,Calvillo,-102.714,21.911
+01,004,Cosío,-102.311,22.372
+01,005,Jesús María,-102.469,21.935
+01,006,Pabellón de Arteaga,-102.302,22.105
+01,007,Rincón de Romos,-102.349,22.248
+01,008,San José de Gracia,-102.53,22.143
+01,009,Tepezalá,-102.193,22.244
+01,010,El Llano,-102.001,21.929
+01,011,San Francisco de los Romo,-102.252,22.022
+02,001,Ensenada,-115.219,30.134
+02,002,Mexicali,-115.239,31.756
+02,003,Tecate,-116.269,32.417
+02,004,Tijuana,-116.804,32.369
+02,005,Playas de Rosarito,-116.883,32.266
+03,001,Comondú,-111.743,25.47
+03,002,Mulegé,-113.231,27.223
+03,003,La Paz,-110.506,24.108
+03,008,Los Cabos,-109.689,23.278
+03,009,Loreto,-111.501,25.873
+04,001,Calkiní,-90.364,20.499
+04,002,Campeche,-90.253,19.594
+04,003,Carmen,-91.403,18.455
+04,004,Champotón,-90.433,19.118
+04,005,Hecelchakán,-90.082,20.092
+04,006,Hopelchén,-89.625,19.546
+04,007,Palizada,-91.999,18.268
+04,008,Tenabo,-90.234,19.963
+04,009,Escárcega,-90.713,18.623
+04,010,Calakmul,-89.643,18.466
+04,011,Candelaria,-90.741,18.164
+05,001,Abasolo,-101.328,27.143
+05,002,Acuña,-101.935,29.426
+05,003,Allende,-100.928,28.289
+05,004,Arteaga,-100.684,25.345
+05,005,Candela,-100.749,26.828
+05,006,Castaños,-101.303,26.534
+05,007,Cuatro Ciénegas,-102.38,26.668
+05,008,Escobedo,-101.3,27.306
+05,009,Francisco I. Madero,-103.1,26.238
+05,010,Frontera,-101.554,26.955
+05,011,General Cepeda,-101.524,25.543
+05,012,Guerrero,-100.368,28.151
+05,013,Hidalgo,-100.034,27.853
+05,014,Jiménez,-100.882,29.004
+05,015,Juárez,-100.687,27.657
+05,016,Lamadrid,-101.928,27.165
+05,017,Matamoros,-103.195,25.572
+05,018,Monclova,-101.198,26.881
+05,019,Morelos,-101.113,28.34
+05,020,Múzquiz,-101.675,28.35
+05,021,Nadadores,-101.771,27.231
+05,022,Nava,-100.642,28.493
+05,023,Ocampo,-102.974,28.054
+05,024,Parras,-102.384,25.592
+05,025,Piedras Negras,-100.613,28.774
+05,026,Progreso,-100.875,27.375
+05,027,Ramos Arizpe,-101.311,25.922
+05,028,Sabinas,-101.073,27.942
+05,029,Sacramento,-101.761,26.918
+05,030,Saltillo,-101.105,25.035
+05,031,San Buenaventura,-101.937,27.842
+05,032,San Juan de Sabinas,-101.39,28.065
+05,033,San Pedro,-102.774,26.125
+05,034,Sierra Mojada,-103.677,27.583
+05,035,Torreón,-103.18,25.058
+05,036,Viesca,-102.862,25.19
+05,037,Villa Unión,-100.796,28.102
+05,038,Zaragoza,-101.525,28.871
+06,001,Armería,-103.983,19.01
+06,002,Colima,-103.654,19.098
+06,003,Comala,-103.783,19.395
+06,004,Coquimatlán,-103.919,19.176
+06,005,Cuauhtémoc,-103.581,19.339
+06,006,Ixtlahuacán,-103.684,18.955
+06,007,Manzanillo,-104.278,19.127
+06,008,Minatitlán,-104.002,19.37
+06,009,Tecomán,-103.846,18.902
+06,010,Villa de Álvarez,-103.928,19.325
+07,001,Acacoyagua,-92.688,15.407
+07,002,Acala,-92.824,16.538
+07,003,Acapetahua,-92.768,15.224
+07,004,Altamirano,-91.87,16.671
+07,005,Amatán,-92.849,17.388
+07,006,Amatenango de la Frontera,-92.085,15.523
+07,007,Amatenango del Valle,-92.401,16.513
+07,008,Angel Albino Corzo,-92.686,15.764
+07,009,Arriaga,-93.9,16.251
+07,010,Bejucal de Ocampo,-92.16,15.487
+07,011,Bella Vista,-92.231,15.622
+07,012,Berriozábal,-93.337,16.873
+07,013,Bochil,-92.96,17.021
+07,014,El Bosque,-92.749,17.026
+07,015,Cacahoatán,-92.162,15.087
+07,016,Catazajá,-92.038,17.77
+07,017,Cintalapa,-93.841,16.746
+07,018,Coapilla,-93.117,17.118
+07,019,Comitán de Domínguez,-92.172,16.285
+07,020,La Concordia,-92.685,15.949
+07,021,Copainalá,-93.239,17.114
+07,022,Chalchihuitán,-92.612,17.034
+07,023,Chamula,-92.677,16.821
+07,024,Chanal,-92.266,16.608
+07,025,Chapultenango,-93.127,17.332
+07,026,Chenalhó,-92.502,16.967
+07,027,Chiapa de Corzo,-92.994,16.604
+07,028,Chiapilla,-92.722,16.559
+07,029,Chicoasén,-93.121,16.996
+07,030,Chicomuselo,-92.426,15.795
+07,031,Chilón,-92.076,17.099
+07,032,Escuintla,-92.563,15.35
+07,033,Francisco León,-93.29,17.294
+07,034,Frontera Comalapa,-92.087,15.778
+07,035,Frontera Hidalgo,-92.216,14.754
+07,036,La Grandeza,-92.215,15.509
+07,037,Huehuetán,-92.422,15.021
+07,038,Huixtán,-92.396,16.682
+07,039,Huitiupán,-92.701,17.242
+07,040,Huixtla,-92.505,15.12
+07,041,La Independencia,-91.805,16.212
+07,042,Ixhuatán,-92.947,17.306
+07,043,Ixtacomitán,-93.096,17.427
+07,044,Ixtapa,-92.9,16.81
+07,045,Ixtapangajoya,-92.981,17.461
+07,046,Jiquipilas,-93.605,16.571
+07,047,Jitotol,-92.845,17.086
+07,048,Juárez,-93.198,17.702
+07,049,Larráinzar,-92.787,16.929
+07,050,La Libertad,-91.753,17.601
+07,051,Mapastepec,-92.931,15.45
+07,052,Las Margaritas,-91.725,16.374
+07,053,Mazapa de Madero,-92.185,15.356
+07,054,Mazatán,-92.489,14.877
+07,055,Metapa,-92.2,14.822
+07,056,Mitontic,-92.557,16.877
+07,057,Motozintla,-92.347,15.306
+07,058,Nicolás Ruíz,-92.598,16.435
+07,059,Ocosingo,-91.219,16.642
+07,060,Ocotepec,-93.172,17.223
+07,061,Ocozocoautla de Espinosa,-93.427,16.784
+07,062,Ostuacán,-93.388,17.445
+07,063,Osumacinta,-93.089,16.896
+07,064,Oxchuc,-92.301,16.798
+07,065,Palenque,-91.901,17.474
+07,066,Pantelhó,-92.456,17.05
+07,067,Pantepec,-93.052,17.197
+07,068,Pichucalco,-93.132,17.51
+07,069,Pijijiapan,-93.176,15.649
+07,070,El Porvenir,-92.272,15.43
+07,071,Villa Comaltitlán,-92.61,15.17
+07,072,Pueblo Nuevo Solistahuacán,-92.844,17.222
+07,073,Rayón,-92.999,17.185
+07,074,Reforma,-93.238,17.871
+07,075,Las Rosas,-92.379,16.37
+07,076,Sabanilla,-92.637,17.328
+07,077,Salto de Agua,-92.201,17.439
+07,078,San Cristóbal de las Casas,-92.612,16.684
+07,079,San Fernando,-93.221,16.915
+07,080,Siltepec,-92.398,15.555
+07,081,Simojovel,-92.564,17.137
+07,082,Sitalá,-92.346,17.037
+07,083,Socoltenango,-92.427,16.112
+07,084,Solosuchiapa,-93.009,17.395
+07,085,Soyaló,-92.995,16.926
+07,086,Suchiapa,-93.123,16.597
+07,087,Suchiate,-92.239,14.635
+07,088,Sunuapa,-93.241,17.482
+07,089,Tapachula,-92.325,14.928
+07,090,Tapalapa,-93.103,17.216
+07,091,Tapilula,-93.005,17.257
+07,092,Tecpatán,-93.381,17.156
+07,093,Tenejapa,-92.495,16.85
+07,094,Teopisca,-92.525,16.552
+07,096,Tila,-92.495,17.371
+07,097,Tonalá,-93.738,15.988
+07,098,Totolapa,-92.633,16.511
+07,099,La Trinitaria,-91.993,15.987
+07,100,Tumbalá,-92.278,17.302
+07,101,Tuxtla Gutiérrez,-93.145,16.746
+07,102,Tuxtla Chico,-92.196,14.875
+07,103,Tuzantán,-92.408,15.139
+07,104,Tzimol,-92.235,16.109
+07,105,Unión Juárez,-92.094,15.07
+07,106,Venustiano Carranza,-92.63,16.315
+07,107,Villa Corzo,-93.277,16.071
+07,108,Villaflores,-93.345,16.376
+07,109,Yajalón,-92.346,17.18
+07,110,San Lucas,-92.741,16.629
+07,111,Zinacantán,-92.79,16.716
+07,112,San Juan Cancuc,-92.392,16.931
+07,113,Aldama,-92.7,16.933
+07,114,Benemérito de las Américas,-90.508,16.322
+07,115,Maravilla Tenejapa,-91.268,16.213
+07,116,Marqués de Comillas,-90.717,16.265
+07,117,Montecristo de Guerrero,-92.654,15.679
+07,118,San Andrés Duraznal,-92.807,17.164
+07,119,Santiago el Pinar,-92.722,16.948
+07,120,Capitán Luis Ángel Vidal,-92.619,15.553
+07,121,Rincón Chamula San Pedro,-92.93,17.22
+07,122,El Parral,-92.992,16.337
+07,123,Emiliano Zapata,-92.919,16.512
+07,124,Mezcalapa,-93.617,17.236
+08,001,Ahumada,-106.4,30.423
+08,002,Aldama,-105.64,29.117
+08,003,Allende,-105.384,27.035
+08,004,Aquiles Serdán,-105.834,28.58
+08,005,Ascensión,-107.571,31.25
+08,006,Bachíniva,-107.272,28.854
+08,007,Balleza,-106.491,26.717
+08,008,Batopilas de Manuel Gómez Morín,-107.653,26.931
+08,009,Bocoyna,-107.552,27.814
+08,010,Buenaventura,-107.097,30.166
+08,011,Camargo,-104.376,28.066
+08,012,Carichí,-107.081,27.799
+08,013,Casas Grandes,-108.228,30.208
+08,014,Coronado,-104.868,26.677
+08,015,Coyame del Sotol,-105.347,29.729
+08,016,La Cruz,-105.056,27.901
+08,017,Cuauhtémoc,-107.024,28.767
+08,018,Cusihuiriachi,-106.923,28.199
+08,019,Chihuahua,-106.385,28.938
+08,020,Chínipas,-108.497,27.396
+08,021,Delicias,-105.473,28.122
+08,022,Dr. Belisario Domínguez,-106.538,27.992
+08,023,Galeana,-107.588,30.198
+08,024,Santa Isabel,-106.341,28.306
+08,025,Gómez Farías,-107.735,29.348
+08,026,Gran Morelos,-106.609,28.304
+08,027,Guachochi,-107.198,27.147
+08,028,Guadalupe,-105.727,30.879
+08,029,Guadalupe y Calvo,-106.886,26.128
+08,030,Guazapares,-108.212,27.374
+08,031,Guerrero,-107.527,28.451
+08,032,Hidalgo del Parral,-105.76,27.113
+08,033,Huejotitán,-106.089,27.07
+08,034,Ignacio Zaragoza,-107.733,29.733
+08,035,Janos,-108.462,30.764
+08,036,Jiménez,-104.358,26.969
+08,037,Juárez,-106.465,31.466
+08,038,Julimes,-105.085,28.527
+08,039,López,-105.053,26.934
+08,040,Madera,-108.293,29.352
+08,041,Maguarichi,-107.959,27.82
+08,042,Manuel Benavides,-103.737,28.924
+08,043,Matachí,-107.72,28.82
+08,044,Matamoros,-105.548,26.711
+08,045,Meoqui,-105.52,28.358
+08,046,Morelos,-107.745,26.555
+08,047,Moris,-108.755,28.157
+08,048,Namiquipa,-107.34,29.163
+08,049,Nonoava,-106.676,27.449
+08,050,Nuevo Casas Grandes,-107.667,30.512
+08,051,Ocampo,-108.178,28.143
+08,052,Ojinaga,-104.587,29.549
+08,053,Praxedis G. Guerrero,-105.923,31.25
+08,054,Riva Palacio,-106.694,28.845
+08,055,Rosales,-105.722,28.243
+08,056,Rosario,-106.336,27.279
+08,057,San Francisco de Borja,-106.711,27.891
+08,058,San Francisco de Conchos,-105.362,27.581
+08,059,San Francisco del Oro,-105.897,26.89
+08,060,Santa Bárbara,-105.793,26.797
+08,061,Satevó,-106.188,27.761
+08,062,Saucillo,-105.314,28.013
+08,063,Temósachic,-108.02,28.777
+08,064,El Tule,-106.287,27.015
+08,065,Urique,-107.983,27.219
+08,066,Uruachi,-108.488,27.838
+08,067,Valle de Zaragoza,-105.814,27.478
+09,002,Azcapotzalco,-99.184,19.485
+09,003,Coyoacán,-99.151,19.328
+09,004,Cuajimalpa de Morelos,-99.323,19.319
+09,005,Gustavo A. Madero,-99.145,19.52
+09,006,Iztacalco,-99.098,19.399
+09,007,Iztapalapa,-99.047,19.343
+09,008,La Magdalena Contreras,-99.264,19.276
+09,009,Milpa Alta,-99.058,19.139
+09,010,Álvaro Obregón,-99.278,19.319
+09,011,Tláhuac,-99.004,19.269
+09,012,Tlalpan,-99.217,19.202
+09,013,Xochimilco,-99.083,19.236
+09,014,Benito Juárez,-99.163,19.381
+09,015,Cuauhtémoc,-99.148,19.433
+09,016,Miguel Hidalgo,-99.199,19.429
+09,017,Venustiano Carranza,-99.088,19.432
+10,001,Canatlán,-104.987,24.52
+10,002,Canelas,-106.543,25.07
+10,003,Coneto de Comonfort,-104.741,25.009
+10,004,Cuencamé,-103.672,24.655
+10,005,Durango,-104.91,23.912
+10,006,General Simón Bolívar,-103.248,24.836
+10,007,Gómez Palacio,-103.509,25.713
+10,008,Guadalupe Victoria,-104.106,24.4
+10,009,Guanaceví,-106.114,26.039
+10,010,Hidalgo,-104.823,26.045
+10,011,Indé,-104.997,25.738
+10,012,Lerdo,-103.666,25.473
+10,013,Mapimí,-104.145,26.161
+10,014,Mezquital,-104.544,23.056
+10,015,Nazas,-104.058,25.271
+10,016,Nombre de Dios,-104.217,23.841
+10,017,Ocampo,-105.508,26.463
+10,018,El Oro,-105.323,25.627
+10,019,Otáez,-105.928,24.706
+10,020,Pánuco de Coronado,-104.367,24.505
+10,021,Peñón Blanco,-104.06,24.77
+10,022,Poanas,-104.084,24.034
+10,023,Pueblo Nuevo,-105.282,23.458
+10,024,Rodeo,-104.571,25.19
+10,025,San Bernardo,-105.683,26.184
+10,026,San Dimas,-105.736,24.113
+10,027,San Juan de Guadalupe,-102.713,24.727
+10,028,San Juan del Río,-104.444,24.794
+10,029,San Luis del Cordero,-104.331,25.39
+10,030,San Pedro del Gallo,-104.403,25.643
+10,031,Santa Clara,-103.362,24.486
+10,032,Santiago Papasquiaro,-105.668,25.021
+10,033,Súchil,-104.204,23.416
+10,034,Tamazula,-106.85,24.964
+10,035,Tepehuanes,-106.112,25.422
+10,036,Tlahualilo,-103.588,26.29
+10,037,Topia,-106.554,25.258
+10,038,Vicente Guerrero,-103.946,23.726
+10,039,Nuevo Ideal,-104.989,24.839
+11,001,Abasolo,-101.546,20.537
+11,002,Acámbaro,-100.744,20.071
+11,003,San Miguel de Allende,-100.734,20.914
+11,004,Apaseo el Alto,-100.592,20.433
+11,005,Apaseo el Grande,-100.598,20.591
+11,006,Atarjea,-99.782,21.277
+11,007,Celaya,-100.831,20.523
+11,008,Manuel Doblado,-101.878,20.693
+11,009,Comonfort,-100.797,20.738
+11,010,Coroneo,-100.395,20.217
+11,011,Cortazar,-100.931,20.422
+11,012,Cuerámaro,-101.671,20.615
+11,013,Doctor Mora,-100.368,21.148
+11,014,Dolores Hidalgo Cuna de la Independencia Nacional,-100.916,21.104
+11,015,Guanajuato,-101.243,21.026
+11,016,Huanímaro,-101.504,20.365
+11,017,Irapuato,-101.389,20.675
+11,018,Jaral del Progreso,-101.062,20.365
+11,019,Jerécuaro,-100.543,20.185
+11,020,León,-101.648,21.097
+11,021,Moroleón,-101.258,20.085
+11,022,Ocampo,-101.476,21.604
+11,023,Pénjamo,-101.841,20.405
+11,024,Pueblo Nuevo,-101.366,20.548
+11,025,Purísima del Rincón,-101.906,20.941
+11,026,Romita,-101.585,20.816
+11,027,Salamanca,-101.167,20.652
+11,028,Salvatierra,-100.866,20.192
+11,029,San Diego de la Unión,-100.869,21.456
+11,030,San Felipe,-101.171,21.484
+11,031,San Francisco del Rincón,-101.798,20.925
+11,032,San José Iturbide,-100.383,21.001
+11,033,San Luis de la Paz,-100.481,21.382
+11,034,Santa Catarina,-100.071,21.141
+11,035,Santa Cruz de Juventino Rosas,-100.958,20.683
+11,036,Santiago Maravatío,-100.976,20.157
+11,037,Silao de la Victoria,-101.45,20.976
+11,038,Tarandacuao,-100.525,19.999
+11,039,Tarimoro,-100.754,20.293
+11,040,Tierra Blanca,-100.134,21.04
+11,041,Uriangato,-101.138,20.117
+11,042,Valle de Santiago,-101.259,20.397
+11,043,Victoria,-100.238,21.386
+11,044,Villagrán,-100.994,20.546
+11,045,Xichú,-99.982,21.358
+11,046,Yuriria,-101.317,20.167
+12,001,Acapulco de Juárez,-99.699,16.959
+12,002,Ahuacuotzingo,-98.965,17.771
+12,003,Ajuchitlán del Progreso,-100.616,17.932
+12,004,Alcozauca de Guerrero,-98.381,17.369
+12,005,Alpoyeca,-98.508,17.633
+12,006,Apaxtla,-99.995,18.095
+12,007,Arcelia,-100.196,18.254
+12,008,Atenango del Río,-99.033,18.135
+12,009,Atlamajalcingo del Monte,-98.582,17.26
+12,010,Atlixtac,-98.842,17.478
+12,011,Atoyac de Álvarez,-100.346,17.309
+12,012,Ayutla de los Libres,-99.034,16.97
+12,013,Azoyú,-98.582,16.655
+12,014,Benito Juárez,-100.43,17.087
+12,015,Buenavista de Cuéllar,-99.425,18.469
+12,016,Coahuayutla de José María Izazaga,-101.663,18.294
+12,017,Cocula,-99.723,18.139
+12,018,Copala,-98.94,16.626
+12,019,Copalillo,-99.051,17.981
+12,020,Copanatoyac,-98.703,17.438
+12,021,Coyuca de Benítez,-100.027,17.178
+12,022,Coyuca de Catalán,-101.035,18.092
+12,023,Cuajinicuilapa,-98.523,16.455
+12,024,Cualác,-98.663,17.735
+12,025,Cuautepec,-98.977,16.719
+12,026,Cuetzala del Progreso,-99.832,18.108
+12,027,Cutzamala de Pinzón,-100.623,18.643
+12,028,Chilapa de Álvarez,-99.135,17.492
+12,029,Chilpancingo de los Bravo,-99.745,17.392
+12,030,Florencio Villarreal,-99.143,16.694
+12,031,General Canuto A. Neri,-100.119,18.444
+12,032,General Heliodoro Castillo,-100.021,17.72
+12,033,Huamuxtitlán,-98.565,17.831
+12,034,Huitzuco de los Figueroa,-99.283,18.193
+12,035,Iguala de la Independencia,-99.602,18.193
+12,036,Igualapa,-98.464,16.78
+12,037,Ixcateopan de Cuauhtémoc,-99.766,18.463
+12,038,Zihuatanejo de Azueta,-101.496,17.809
+12,039,Juan R. Escudero,-99.383,17.135
+12,040,Leonardo Bravo,-99.773,17.638
+12,041,Malinaltepec,-98.716,17.129
+12,042,Mártir de Cuilapan,-99.317,17.804
+12,043,Metlatónoc,-98.558,17.126
+12,044,Mochitlán,-99.389,17.344
+12,045,Olinalá,-98.772,17.882
+12,046,Ometepec,-98.356,16.672
+12,047,Pedro Ascencio Alquisiras,-99.886,18.527
+12,048,Petatlán,-101.133,17.633
+12,049,Pilcaya,-99.624,18.716
+12,050,Pungarabato,-100.612,18.344
+12,051,Quechultenango,-99.169,17.32
+12,052,San Luis Acatlán,-98.721,16.87
+12,053,San Marcos,-99.39,16.857
+12,054,San Miguel Totolapan,-100.321,17.847
+12,055,Taxco de Alarcón,-99.607,18.522
+12,056,Tecoanapa,-99.284,16.971
+12,057,Técpan de Galeana,-100.752,17.404
+12,058,Teloloapan,-99.919,18.385
+12,059,Tepecoacuilco de Trujano,-99.457,18.124
+12,060,Tetipac,-99.7,18.659
+12,061,Tixtla de Guerrero,-99.369,17.608
+12,062,Tlacoachistlahuaca,-98.27,16.975
+12,063,Tlacoapa,-98.798,17.209
+12,064,Tlalchapa,-100.441,18.463
+12,065,Tlalixtaquilla de Maldonado,-98.378,17.568
+12,066,Tlapa de Comonfort,-98.588,17.529
+12,067,Tlapehuala,-100.443,18.277
+12,068,La Unión de Isidoro Montes de Oca,-101.91,18.009
+12,069,Xalpatláhuac,-98.482,17.428
+12,070,Xochihuehuetlán,-98.478,17.892
+12,071,Xochistlahuaca,-98.114,16.881
+12,072,Zapotitlán Tablas,-98.817,17.322
+12,073,Zirándaro,-101.204,18.329
+12,074,Zitlala,-99.187,17.747
+12,075,Eduardo Neri,-99.608,17.817
+12,076,Acatepec,-99.053,17.18
+12,077,Marquelia,-98.801,16.626
+12,078,Cochoapa el Grande,-98.419,17.123
+12,079,José Joaquín de Herrera,-98.993,17.441
+12,080,Juchitán,-98.68,16.585
+12,081,Iliatenco,-98.637,17.051
+13,001,Acatlán,-98.417,20.203
+13,002,Acaxochitlán,-98.201,20.165
+13,003,Actopan,-98.876,20.308
+13,004,Agua Blanca de Iturbide,-98.372,20.366
+13,005,Ajacuba,-99.071,20.106
+13,006,Alfajayucan,-99.403,20.411
+13,007,Almoloya,-98.315,19.739
+13,008,Apan,-98.481,19.733
+13,009,El Arenal,-98.882,20.226
+13,010,Atitalaquia,-99.213,20.06
+13,011,Atlapexco,-98.373,21.022
+13,012,Atotonilco el Grande,-98.668,20.341
+13,013,Atotonilco de Tula,-99.238,19.961
+13,014,Calnali,-98.533,20.904
+13,015,Cardonal,-99.049,20.596
+13,016,Cuautepec de Hinojosa,-98.292,19.969
+13,017,Chapantongo,-99.519,20.246
+13,018,Chapulhuacán,-98.95,21.126
+13,019,Chilcuautla,-99.262,20.328
+13,020,Eloxochitlán,-98.871,20.742
+13,021,Emiliano Zapata,-98.576,19.663
+13,022,Epazoyucan,-98.649,20.039
+13,023,Francisco I. Madero,-99.07,20.241
+13,024,Huasca de Ocampo,-98.556,20.224
+13,025,Huautla,-98.237,21.039
+13,026,Huazalingo,-98.487,20.994
+13,027,Huehuetla,-98.035,20.53
+13,028,Huejutla de Reyes,-98.387,21.141
+13,029,Huichapan,-99.682,20.39
+13,030,Ixmiquilpan,-99.209,20.54
+13,031,Jacala de Ledezma,-99.155,20.965
+13,032,Jaltocán,-98.526,21.153
+13,033,Juárez Hidalgo,-98.835,20.835
+13,034,Lolotla,-98.731,21.009
+13,035,Metepec,-98.345,20.259
+13,036,San Agustín Metzquititlán,-98.619,20.522
+13,037,Metztitlán,-98.823,20.565
+13,038,Mineral del Chico,-98.744,20.22
+13,039,Mineral del Monte,-98.674,20.148
+13,040,La Misión,-99.067,21.066
+13,041,Mixquiahuala de Juárez,-99.156,20.234
+13,042,Molango de Escamilla,-98.762,20.848
+13,043,Nicolás Flores,-99.169,20.794
+13,044,Nopala de Villagrán,-99.675,20.234
+13,045,Omitlán de Juárez,-98.638,20.184
+13,046,San Felipe Orizatlán,-98.558,21.246
+13,047,Pacula,-99.314,21.003
+13,048,Pachuca de Soto,-98.79,20.105
+13,049,Pisaflores,-98.992,21.232
+13,050,Progreso de Obregón,-99.181,20.305
+13,051,Mineral de la Reforma,-98.729,20.061
+13,052,San Agustín Tlaxiaca,-98.932,20.075
+13,053,San Bartolo Tutotepec,-98.198,20.469
+13,054,San Salvador,-99.034,20.295
+13,055,Santiago de Anaya,-98.976,20.429
+13,056,Santiago Tulantepec de Lugo Guerrero,-98.385,20.034
+13,057,Singuilucan,-98.49,19.996
+13,058,Tasquillo,-99.366,20.532
+13,059,Tecozautla,-99.644,20.54
+13,060,Tenango de Doria,-98.236,20.337
+13,061,Tepeapulco,-98.509,19.806
+13,062,Tepehuacán de Guerrero,-98.859,21.071
+13,063,Tepeji del Río de Ocampo,-99.348,19.893
+13,064,Tepetitlán,-99.398,20.189
+13,065,Tetepango,-99.158,20.109
+13,066,Villa de Tezontepec,-98.803,19.915
+13,067,Tezontepec de Aldama,-99.288,20.174
+13,068,Tianguistengo,-98.519,20.78
+13,069,Tizayuca,-98.96,19.854
+13,070,Tlahuelilpan,-99.206,20.13
+13,071,Tlahuiltepa,-98.963,20.832
+13,072,Tlanalapa,-98.614,19.829
+13,073,Tlanchinol,-98.624,21.043
+13,074,Tlaxcoapan,-99.232,20.098
+13,075,Tolcayuca,-98.93,19.965
+13,076,Tula de Allende,-99.374,20.05
+13,077,Tulancingo de Bravo,-98.316,20.131
+13,078,Xochiatipan,-98.303,20.863
+13,079,Xochicoatlán,-98.641,20.79
+13,080,Yahualica,-98.367,20.919
+13,081,Zacualtipán de Ángeles,-98.596,20.654
+13,082,Zapotlán de Juárez,-98.847,19.987
+13,083,Zempoala,-98.642,19.924
+13,084,Zimapán,-99.378,20.764
+14,001,Acatic,-102.92,20.768
+14,002,Acatlán de Juárez,-103.601,20.424
+14,003,Ahualulco de Mercado,-103.976,20.71
+14,004,Amacueca,-103.63,19.988
+14,005,Amatitán,-103.71,20.845
+14,006,Ameca,-104.063,20.536
+14,007,San Juanito de Escobedo,-103.994,20.814
+14,008,Arandas,-102.314,20.749
+14,009,El Arenal,-103.705,20.758
+14,010,Atemajac de Brizuela,-103.741,20.18
+14,011,Atengo,-104.278,20.32
+14,012,Atenguillo,-104.531,20.34
+14,013,Atotonilco el Alto,-102.518,20.541
+14,014,Atoyac,-103.445,20.008
+14,015,Autlán de Navarro,-104.32,19.757
+14,016,Ayotlán,-102.364,20.472
+14,017,Ayutla,-104.473,20.04
+14,018,La Barca,-102.503,20.358
+14,019,Bolaños,-103.894,21.899
+14,020,Cabo Corrientes,-105.42,20.331
+14,021,Casimiro Castillo,-104.48,19.613
+14,022,Cihuatlán,-104.605,19.264
+14,023,Zapotlán el Grande,-103.51,19.697
+14,024,Cocula,-103.817,20.403
+14,025,Colotlán,-103.272,22.099
+14,026,Concepción de Buenos Aires,-103.232,19.978
+14,027,Cuautitlán de García Barragán,-104.269,19.461
+14,028,Cuautla,-104.486,20.205
+14,029,Cuquío,-103.033,20.95
+14,030,Chapala,-103.221,20.279
+14,031,Chimaltitán,-103.678,21.741
+14,032,Chiquilistlán,-103.881,20.081
+14,033,Degollado,-102.176,20.456
+14,034,Ejutla,-104.14,19.9
+14,035,Encarnación de Díaz,-102.183,21.568
+14,036,Etzatlán,-104.13,20.761
+14,037,El Grullo,-104.177,19.796
+14,038,Guachinango,-104.416,20.697
+14,039,Guadalajara,-103.335,20.678
+14,040,Hostotipaquillo,-104.065,21.07
+14,041,Huejúcar,-103.281,22.309
+14,042,Huejuquilla el Alto,-103.93,22.529
+14,043,La Huerta,-104.806,19.499
+14,044,Ixtlahuacán de los Membrillos,-103.205,20.403
+14,045,Ixtlahuacán del Río,-103.25,20.904
+14,046,Jalostotitlán,-102.508,21.201
+14,047,Jamay,-102.692,20.293
+14,048,Jesús María,-102.108,20.648
+14,049,Jilotlán de los Dolores,-102.89,19.318
+14,050,Jocotepec,-103.436,20.289
+14,051,Juanacatlán,-103.151,20.485
+14,052,Juchitlán,-104.048,20.063
+14,053,Lagos de Moreno,-101.82,21.533
+14,054,El Limón,-104.119,19.85
+14,055,Magdalena,-104.116,20.909
+14,056,Santa María del Oro,-102.868,19.525
+14,057,La Manzanilla de la Paz,-103.097,20.026
+14,058,Mascota,-104.763,20.551
+14,059,Mazamitla,-103.081,19.891
+14,060,Mexticacán,-102.752,21.279
+14,061,Mezquitic,-104.114,22.229
+14,062,Mixtlán,-104.54,20.521
+14,063,Ocotlán,-102.733,20.387
+14,064,Ojuelos de Jalisco,-101.679,21.786
+14,065,Pihuamo,-103.388,19.169
+14,066,Poncitlán,-102.883,20.263
+14,067,Puerto Vallarta,-105.163,20.698
+14,068,Villa Purificación,-104.719,19.822
+14,069,Quitupan,-102.887,19.793
+14,070,El Salto,-103.24,20.539
+14,071,San Cristóbal de la Barranca,-103.513,21.047
+14,072,San Diego de Alejandría,-102.026,20.956
+14,073,San Juan de los Lagos,-102.281,21.254
+14,074,San Julián,-102.159,20.994
+14,075,San Marcos,-104.243,20.823
+14,076,San Martín de Bolaños,-103.792,21.572
+14,077,San Martín Hidalgo,-103.914,20.46
+14,078,San Miguel el Alto,-102.394,20.993
+14,079,Gómez Farías,-103.41,19.86
+14,080,San Sebastián del Oeste,-104.814,20.855
+14,081,Santa María de los Ángeles,-103.189,22.191
+14,082,Sayula,-103.609,19.857
+14,083,Tala,-103.71,20.61
+14,084,Talpa de Allende,-104.951,20.298
+14,085,Tamazula de Gordiano,-103.172,19.685
+14,086,Tapalpa,-103.776,19.946
+14,087,Tecalitlán,-103.176,19.24
+14,088,Tecolotlán,-103.983,20.278
+14,089,Techaluta de Montenegro,-103.581,20.094
+14,090,Tenamaxtlán,-104.142,20.136
+14,091,Teocaltiche,-102.52,21.482
+14,092,Teocuitatlán de Corona,-103.356,20.111
+14,093,Tepatitlán de Morelos,-102.677,20.818
+14,094,Tequila,-103.808,21.115
+14,095,Teuchitlán,-103.833,20.68
+14,096,Tizapán el Alto,-103.099,20.107
+14,097,Tlajomulco de Zúñiga,-103.398,20.482
+14,098,San Pedro Tlaquepaque,-103.339,20.593
+14,099,Tolimán,-103.975,19.543
+14,100,Tomatlán,-105.13,19.942
+14,101,Tonalá,-103.223,20.618
+14,102,Tonaya,-103.918,19.867
+14,103,Tonila,-103.53,19.429
+14,104,Totatiche,-103.443,21.966
+14,105,Tototlán,-102.749,20.537
+14,106,Tuxcacuesco,-104.012,19.689
+14,107,Tuxcueca,-103.189,20.14
+14,108,Tuxpan,-103.411,19.438
+14,109,Unión de San Antonio,-102.001,21.158
+14,110,Unión de Tula,-104.228,20.004
+14,111,Valle de Guadalupe,-102.655,21.042
+14,112,Valle de Juárez,-102.984,19.814
+14,113,San Gabriel,-103.747,19.703
+14,114,Villa Corona,-103.686,20.39
+14,115,Villa Guerrero,-103.68,22.02
+14,116,Villa Hidalgo,-102.583,21.663
+14,117,Cañadas de Obregón,-102.707,21.168
+14,118,Yahualica de González Gallo,-102.951,21.123
+14,119,Zacoalco de Torres,-103.599,20.244
+14,120,Zapopan,-103.49,20.791
+14,121,Zapotiltic,-103.362,19.617
+14,122,Zapotitlán de Vadillo,-103.747,19.503
+14,123,Zapotlán del Rey,-102.923,20.466
+14,124,Zapotlanejo,-103.051,20.64
+14,125,San Ignacio Cerro Gordo,-102.515,20.768
+15,001,Acambay de Ruíz Castañeda,-99.848,19.958
+15,002,Acolman,-98.912,19.636
+15,003,Aculco,-99.827,20.134
+15,004,Almoloya de Alquisiras,-99.868,18.85
+15,005,Almoloya de Juárez,-99.822,19.396
+15,006,Almoloya del Río,-99.497,19.16
+15,007,Amanalco,-99.987,19.255
+15,008,Amatepec,-100.28,18.701
+15,009,Amecameca,-98.707,19.119
+15,010,Apaxco,-99.152,19.981
+15,011,Atenco,-98.964,19.543
+15,012,Atizapán,-99.498,19.175
+15,013,Atizapán de Zaragoza,-99.279,19.564
+15,014,Atlacomulco,-99.868,19.816
+15,015,Atlautla,-98.709,19.015
+15,016,Axapusco,-98.8,19.768
+15,017,Ayapango,-98.818,19.12
+15,018,Calimaya,-99.644,19.168
+15,019,Capulhuac,-99.456,19.217
+15,020,Coacalco de Berriozábal,-99.103,19.626
+15,021,Coatepec Harinas,-99.805,18.939
+15,022,Cocotitlán,-98.86,19.228
+15,023,Coyotepec,-99.202,19.786
+15,024,Cuautitlán,-99.167,19.706
+15,025,Chalco,-98.82,19.238
+15,026,Chapa de Mota,-99.534,19.818
+15,027,Chapultepec,-99.556,19.205
+15,028,Chiautla,-98.886,19.572
+15,029,Chicoloapan,-98.871,19.396
+15,030,Chiconcuac,-98.902,19.553
+15,031,Chimalhuacán,-98.956,19.419
+15,032,Donato Guerra,-100.123,19.318
+15,033,Ecatepec de Morelos,-99.049,19.572
+15,034,Ecatzingo,-98.74,18.969
+15,035,Huehuetoca,-99.271,19.822
+15,036,Hueypoxtla,-99.067,19.952
+15,037,Huixquilucan,-99.357,19.372
+15,038,Isidro Fabela,-99.461,19.553
+15,039,Ixtapaluca,-98.806,19.332
+15,040,Ixtapan de la Sal,-99.676,18.84
+15,041,Ixtapan del Oro,-100.271,19.262
+15,042,Ixtlahuaca,-99.813,19.601
+15,043,Xalatlaco,-99.371,19.167
+15,044,Jaltenco,-99.093,19.754
+15,045,Jilotepec,-99.628,20.018
+15,046,Jilotzingo,-99.396,19.498
+15,047,Jiquipilco,-99.631,19.591
+15,048,Jocotitlán,-99.762,19.714
+15,049,Joquicingo,-99.512,19.068
+15,050,Juchitepec,-98.903,19.099
+15,051,Lerma,-99.46,19.326
+15,052,Malinalco,-99.494,18.894
+15,053,Melchor Ocampo,-99.132,19.708
+15,054,Metepec,-99.594,19.251
+15,055,Mexicaltzingo,-99.581,19.21
+15,056,Morelos,-99.662,19.758
+15,057,Naucalpan de Juárez,-99.289,19.475
+15,058,Nezahualcóyotl,-99.035,19.433
+15,059,Nextlalpan,-99.079,19.727
+15,060,Nicolás Romero,-99.369,19.633
+15,061,Nopaltepec,-98.726,19.8
+15,062,Ocoyoacac,-99.418,19.259
+15,063,Ocuilan,-99.395,19.002
+15,064,El Oro,-100.066,19.794
+15,065,Otumba,-98.742,19.658
+15,066,Otzoloapan,-100.338,19.099
+15,067,Otzolotepec,-99.523,19.444
+15,068,Ozumba,-98.795,19.016
+15,069,Papalotla,-98.857,19.559
+15,070,La Paz,-98.946,19.364
+15,071,Polotitlán,-99.813,20.212
+15,072,Rayón,-99.568,19.139
+15,073,San Antonio la Isla,-99.556,19.17
+15,074,San Felipe del Progreso,-99.969,19.649
+15,075,San Martín de las Pirámides,-98.825,19.716
+15,076,San Mateo Atenco,-99.545,19.273
+15,077,San Simón de Guerrero,-100.032,18.972
+15,078,Santo Tomás,-100.309,19.184
+15,079,Soyaniquilpan de Juárez,-99.516,20.053
+15,080,Sultepec,-99.994,18.722
+15,081,Tecámac,-98.979,19.711
+15,082,Tejupilco,-100.127,18.889
+15,083,Temamatla,-98.872,19.192
+15,084,Temascalapa,-98.876,19.816
+15,085,Temascalcingo,-100.043,19.931
+15,086,Temascaltepec,-99.949,19.107
+15,087,Temoaya,-99.593,19.491
+15,088,Tenancingo,-99.569,18.965
+15,089,Tenango del Aire,-98.879,19.15
+15,090,Tenango del Valle,-99.636,19.077
+15,091,Teoloyucan,-99.173,19.758
+15,092,Teotihuacán,-98.882,19.694
+15,093,Tepetlaoxtoc,-98.752,19.549
+15,094,Tepetlixpa,-98.842,19.014
+15,095,Tepotzotlán,-99.307,19.719
+15,096,Tequixquiac,-99.167,19.894
+15,097,Texcaltitlán,-99.941,18.941
+15,098,Texcalyacac,-99.51,19.123
+15,099,Texcoco,-98.854,19.477
+15,100,Tezoyuca,-98.936,19.595
+15,101,Tianguistenco,-99.461,19.162
+15,102,Timilpan,-99.689,19.922
+15,103,Tlalmanalco,-98.732,19.207
+15,104,Tlalnepantla de Baz,-99.189,19.546
+15,105,Tlatlaya,-100.242,18.522
+15,106,Toluca,-99.653,19.28
+15,107,Tonatico,-99.628,18.777
+15,108,Tultepec,-99.128,19.678
+15,109,Tultitlán,-99.159,19.617
+15,110,Valle de Bravo,-100.152,19.185
+15,111,Villa de Allende,-100.142,19.394
+15,112,Villa del Carbón,-99.452,19.744
+15,113,Villa Guerrero,-99.682,18.941
+15,114,Villa Victoria,-99.959,19.433
+15,115,Xonacatlán,-99.448,19.441
+15,116,Zacazonapan,-100.261,19.063
+15,117,Zacualpan,-99.794,18.713
+15,118,Zinacantepec,-99.816,19.204
+15,119,Zumpahuacán,-99.564,18.808
+15,120,Zumpango,-99.08,19.814
+15,121,Cuautitlán Izcalli,-99.231,19.658
+15,122,Valle de Chalco Solidaridad,-98.941,19.282
+15,123,Luvianos,-100.392,18.946
+15,124,San José del Rincón,-100.159,19.637
+15,125,Tonanitla,-99.056,19.68
+16,001,Acuitzio,-101.326,19.472
+16,002,Aguililla,-102.753,18.779
+16,003,Álvaro Obregón,-101.028,19.878
+16,004,Angamacutiro,-101.731,20.14
+16,005,Angangueo,-100.301,19.628
+16,006,Apatzingán,-102.469,18.968
+16,007,Aporo,-100.383,19.665
+16,008,Aquila,-103.317,18.384
+16,009,Ario,-101.705,19.13
+16,010,Arteaga,-102.179,18.388
+16,011,Briseñas,-102.577,20.243
+16,012,Buenavista,-102.555,19.214
+16,013,Carácuaro,-101.028,18.999
+16,014,Coahuayana,-103.597,18.759
+16,015,Coalcomán de Vázquez Pallares,-103.079,18.672
+16,016,Coeneo,-101.613,19.787
+16,017,Contepec,-100.205,19.961
+16,018,Copándaro,-101.218,19.917
+16,019,Cotija,-102.693,19.751
+16,020,Cuitzeo,-101.114,19.988
+16,021,Charapan,-102.227,19.697
+16,022,Charo,-101.003,19.669
+16,023,Chavinda,-102.432,20.048
+16,024,Cherán,-101.976,19.739
+16,025,Chilchota,-102.111,19.806
+16,026,Chinicuila,-103.392,18.747
+16,027,Chucándiro,-101.344,19.895
+16,028,Churintzio,-102.094,20.14
+16,029,Churumuco,-101.613,18.721
+16,030,Ecuandureo,-102.265,20.161
+16,031,Epitacio Huerta,-100.3,20.142
+16,032,Erongarícuaro,-101.728,19.615
+16,033,Gabriel Zamora,-102.011,19.155
+16,034,Hidalgo,-100.655,19.626
+16,035,La Huacana,-101.854,18.85
+16,036,Huandacareo,-101.269,19.994
+16,037,Huaniqueo,-101.511,19.878
+16,038,Huetamo,-101.14,18.66
+16,039,Huiramba,-101.449,19.525
+16,040,Indaparapeo,-100.943,19.76
+16,041,Irimbo,-100.453,19.71
+16,042,Ixtlán,-102.418,20.148
+16,043,Jacona,-102.318,19.941
+16,044,Jiménez,-101.686,19.934
+16,045,Jiquilpan,-102.75,19.967
+16,046,Juárez,-100.464,19.293
+16,047,Jungapeo,-100.529,19.411
+16,048,Lagunillas,-101.422,19.574
+16,049,Madero,-101.175,19.355
+16,050,Maravatío,-100.451,19.891
+16,051,Marcos Castellanos,-102.951,20.051
+16,052,Lázaro Cárdenas,-102.476,18.082
+16,053,Morelia,-101.262,19.655
+16,054,Morelos,-101.442,19.992
+16,055,Múgica,-102.131,18.967
+16,056,Nahuatzen,-101.877,19.65
+16,057,Nocupétaro,-101.21,19.078
+16,058,Nuevo Parangaricutiro,-102.184,19.393
+16,059,Nuevo Urecho,-101.866,19.159
+16,060,Numarán,-101.968,20.258
+16,061,Ocampo,-100.324,19.586
+16,062,Pajacuarán,-102.518,20.15
+16,063,Panindícuaro,-101.768,20.018
+16,064,Parácuaro,-102.22,19.07
+16,065,Paracho,-102.06,19.654
+16,066,Pátzcuaro,-101.66,19.502
+16,067,Penjamillo,-101.899,20.095
+16,068,Peribán,-102.455,19.494
+16,069,La Piedad,-102.048,20.299
+16,070,Purépero,-102.011,19.911
+16,071,Puruándiro,-101.54,20.12
+16,072,Queréndaro,-100.839,19.726
+16,073,Quiroga,-101.569,19.708
+16,074,Cojumatlán de Régules,-102.886,20.11
+16,075,Los Reyes,-102.37,19.663
+16,076,Sahuayo,-102.782,20.048
+16,077,San Lucas,-100.799,18.588
+16,078,Santa Ana Maya,-101.02,20.022
+16,079,Salvador Escalante,-101.668,19.389
+16,080,Senguio,-100.347,19.747
+16,081,Susupuato,-100.412,19.175
+16,082,Tacámbaro,-101.451,19.25
+16,083,Tancítaro,-102.37,19.353
+16,084,Tangamandapio,-102.466,19.89
+16,085,Tangancícuaro,-102.294,19.873
+16,086,Tanhuato,-102.344,20.272
+16,087,Taretan,-101.897,19.326
+16,088,Tarímbaro,-101.164,19.816
+16,089,Tepalcatepec,-102.849,19.079
+16,090,Tingambato,-101.853,19.506
+16,091,Tingüindín,-102.535,19.806
+16,092,Tiquicheo de Nicolás Romero,-100.819,19.071
+16,093,Tlalpujahua,-100.215,19.784
+16,094,Tlazazalca,-102.048,20.015
+16,095,Tocumbo,-102.557,19.678
+16,096,Tumbiscatío,-102.495,18.583
+16,097,Turicato,-101.401,18.942
+16,098,Tuxpan,-100.488,19.577
+16,099,Tuzantla,-100.605,19.224
+16,100,Tzintzuntzan,-101.541,19.611
+16,101,Tzitzio,-100.912,19.426
+16,102,Uruapan,-102.034,19.406
+16,103,Venustiano Carranza,-102.684,20.145
+16,104,Villamar,-102.579,19.992
+16,105,Vista Hermosa,-102.483,20.263
+16,106,Yurécuaro,-102.216,20.295
+16,107,Zacapu,-101.844,19.83
+16,108,Zamora,-102.271,20.029
+16,109,Zináparo,-102.011,20.178
+16,110,Zinapécuaro,-100.778,19.856
+16,111,Ziracuaretiro,-101.929,19.439
+16,112,Zitácuaro,-100.316,19.437
+16,113,José Sixto Verduzco,-101.59,20.242
+17,001,Amacuzac,-99.374,18.587
+17,002,Atlatlahucan,-98.887,18.941
+17,003,Axochiapan,-98.761,18.525
+17,004,Ayala,-98.979,18.696
+17,005,Coatlán del Río,-99.452,18.734
+17,006,Cuautla,-98.975,18.816
+17,007,Cuernavaca,-99.26,18.933
+17,008,Emiliano Zapata,-99.186,18.809
+17,009,Huitzilac,-99.233,19.055
+17,010,Jantetelco,-98.756,18.669
+17,011,Jiutepec,-99.17,18.886
+17,012,Jojutla,-99.222,18.585
+17,013,Jonacatepec de Leandro Valle,-98.789,18.656
+17,014,Mazatepec,-99.359,18.687
+17,015,Miacatlán,-99.363,18.806
+17,016,Ocuituco,-98.776,18.879
+17,017,Puente de Ixtla,-99.313,18.588
+17,018,Temixco,-99.245,18.847
+17,019,Tepalcingo,-98.91,18.57
+17,020,Tepoztlán,-99.103,18.992
+17,021,Tetecala,-99.416,18.688
+17,022,Tetela del Volcán,-98.72,18.919
+17,023,Tlalnepantla,-98.986,19.029
+17,024,Tlaltizapán de Zapata,-99.141,18.706
+17,025,Tlaquiltenango,-99.099,18.497
+17,026,Tlayacapan,-98.971,18.943
+17,027,Totolapan,-98.932,18.996
+17,028,Xochitepec,-99.234,18.766
+17,029,Yautepec,-99.061,18.865
+17,030,Yecapixtla,-98.873,18.86
+17,031,Zacatepec,-99.211,18.648
+17,032,Zacualpan de Amilpas,-98.763,18.811
+17,033,Temoac,-98.792,18.76
+18,001,Acaponeta,-105.235,22.462
+18,002,Ahuacatlán,-104.561,21.051
+18,003,Amatlán de Cañas,-104.397,20.8
+18,004,Compostela,-105.038,21.119
+18,005,Huajicori,-105.234,22.812
+18,006,Ixtlán del Río,-104.324,21.028
+18,007,Jala,-104.444,21.202
+18,008,Xalisco,-104.964,21.4
+18,009,Del Nayar,-104.594,22.057
+18,010,Rosamorada,-105.254,22.146
+18,011,Ruíz,-104.879,22.019
+18,012,San Blas,-105.183,21.54
+18,013,San Pedro Lagunillas,-104.727,21.167
+18,014,Santa María del Oro,-104.599,21.346
+18,015,Santiago Ixcuintla,-105.551,21.957
+18,016,Tecuala,-105.52,22.351
+18,017,Tepic,-104.841,21.622
+18,018,Tuxpan,-105.386,21.995
+18,019,La Yesca,-104.194,21.59
+18,020,Bahía de Banderas,-105.32,20.825
+19,001,Abasolo,-100.411,25.94
+19,002,Agualeguas,-99.701,26.297
+19,003,Los Aldamas,-99.277,26.099
+19,004,Allende,-100.046,25.3
+19,005,Anáhuac,-100.067,27.323
+19,006,Apodaca,-100.185,25.787
+19,007,Aramberri,-99.926,24.226
+19,008,Bustamante,-100.57,26.571
+19,009,Cadereyta Jiménez,-99.869,25.517
+19,010,El Carmen,-100.358,25.914
+19,011,Cerralvo,-99.757,26.062
+19,012,Ciénega de Flores,-100.179,25.971
+19,013,China,-98.904,25.487
+19,014,Doctor Arroyo,-100.231,23.807
+19,015,Doctor Coss,-99.041,25.972
+19,016,Doctor González,-99.821,25.846
+19,017,Galeana,-100.386,24.755
+19,018,García,-100.639,25.805
+19,019,San Pedro Garza García,-100.372,25.653
+19,020,General Bravo,-98.884,25.824
+19,021,General Escobedo,-100.351,25.83
+19,022,General Terán,-99.41,25.271
+19,023,General Treviño,-99.473,26.212
+19,024,General Zaragoza,-99.762,23.882
+19,025,General Zuazua,-100.115,25.926
+19,026,Guadalupe,-100.2,25.676
+19,027,Los Herreras,-99.433,25.938
+19,028,Higueras,-100.008,26.036
+19,029,Hualahuises,-99.68,24.884
+19,030,Iturbide,-99.848,24.642
+19,031,Juárez,-100.157,25.609
+19,032,Lampazos de Naranjo,-100.25,27.01
+19,033,Linares,-99.41,24.851
+19,034,Marín,-100.023,25.889
+19,035,Melchor Ocampo,-99.495,26.046
+19,036,Mier y Noriega,-100.137,23.402
+19,037,Mina,-100.805,26.302
+19,038,Montemorelos,-99.907,25.167
+19,039,Monterrey,-100.293,25.64
+19,040,Parás,-99.583,26.624
+19,041,Pesquería,-100.001,25.748
+19,042,Los Ramones,-99.599,25.653
+19,043,Rayones,-100.144,25.076
+19,044,Sabinas Hidalgo,-100.155,26.576
+19,045,Salinas Victoria,-100.33,26.123
+19,046,San Nicolás de los Garza,-100.266,25.736
+19,047,Hidalgo,-100.426,26.004
+19,048,Santa Catarina,-100.518,25.582
+19,049,Santiago,-100.26,25.373
+19,050,Vallecillo,-99.907,26.638
+19,051,Villaldama,-100.37,26.472
+20,001,Abejones,-96.619,17.49
+20,002,Acatlán de Pérez Figueroa,-96.548,18.452
+20,003,Asunción Cacalotepec,-95.928,17.039
+20,004,Asunción Cuyotepeji,-97.652,17.931
+20,005,Asunción Ixtaltepec,-94.931,16.64
+20,006,Asunción Nochixtlán,-97.185,17.453
+20,007,Asunción Ocotlán,-96.726,16.761
+20,008,Asunción Tlacolulita,-95.767,16.211
+20,009,Ayotzintepec,-96.143,17.724
+20,010,El Barrio de la Soledad,-95.049,16.805
+20,011,Calihualá,-98.253,17.557
+20,012,Candelaria Loxicha,-96.536,15.9
+20,013,Ciénega de Zimatlán,-96.766,16.893
+20,014,Ciudad Ixtepec,-95.079,16.619
+20,015,Coatecas Altas,-96.626,16.524
+20,016,Coicoyán de las Flores,-98.183,17.215
+20,017,La Compañía,-96.857,16.581
+20,018,Concepción Buenavista,-97.439,17.984
+20,019,Concepción Pápalo,-96.862,17.875
+20,020,Constancia del Rosario,-97.96,17.045
+20,021,Cosolapa,-96.655,18.58
+20,022,Cosoltepec,-97.814,18.143
+20,023,Cuilápam de Guerrero,-96.787,17.002
+20,024,Cuyamecalco Villa de Zaragoza,-96.866,17.969
+20,025,Chahuites,-94.204,16.278
+20,026,Chalcatongo de Hidalgo,-97.569,16.998
+20,027,Chiquihuitlán de Benito Juárez,-96.75,17.99
+20,028,Heroica Ciudad de Ejutla de Crespo,-96.661,16.593
+20,029,Eloxochitlán de Flores Magón,-96.872,18.198
+20,030,El Espinal,-95.055,16.465
+20,031,Tamazulápam del Espíritu Santo,-96.016,17.033
+20,032,Fresnillo de Trujano,-98.135,17.93
+20,033,Guadalupe Etla,-96.808,17.177
+20,034,Guadalupe de Ramírez,-98.147,17.754
+20,035,Guelatao de Juárez,-96.499,17.314
+20,036,Guevea de Humboldt,-95.372,16.851
+20,037,Mesones Hidalgo,-98.02,16.92
+20,038,Villa Hidalgo,-96.154,17.184
+20,039,Heroica Ciudad de Huajuapan de León,-97.879,17.851
+20,040,Huautepec,-96.775,18.07
+20,041,Huautla de Jiménez,-96.8,18.148
+20,042,Ixtlán de Juárez,-96.343,17.478
+20,043,Heroica Ciudad de Juchitán de Zaragoza,-94.915,16.415
+20,044,Loma Bonita,-95.889,18.003
+20,045,Magdalena Apasco,-96.808,17.249
+20,046,Magdalena Jaltepec,-97.251,17.245
+20,047,Santa Magdalena Jicotlán,-97.482,17.804
+20,048,Magdalena Mixtepec,-96.905,16.904
+20,049,Magdalena Ocotlán,-96.715,16.709
+20,050,Magdalena Peñasco,-97.565,17.235
+20,051,Magdalena Teitipac,-96.558,16.886
+20,052,Magdalena Tequisistlán,-95.635,16.367
+20,053,Magdalena Tlacotepec,-95.252,16.515
+20,054,Magdalena Zahuatlán,-97.226,17.391
+20,055,Mariscala de Juárez,-98.12,17.823
+20,056,Mártires de Tacubaya,-98.239,16.551
+20,057,Matías Romero Avendaño,-94.873,17.122
+20,058,Mazatlán Villa de Flores,-96.909,18.016
+20,059,Miahuatlán de Porfirio Díaz,-96.583,16.356
+20,060,Mixistlán de la Reforma,-96.09,17.171
+20,061,Monjas,-96.632,16.374
+20,062,Natividad,-96.425,17.302
+20,063,Nazareno Etla,-96.828,17.181
+20,064,Nejapa de Madero,-95.996,16.556
+20,065,Ixpantepec Nieves,-98.019,17.504
+20,066,Santiago Niltepec,-94.586,16.519
+20,067,Oaxaca de Juárez,-96.721,17.098
+20,068,Ocotlán de Morelos,-96.668,16.782
+20,069,La Pe,-96.79,16.622
+20,070,Pinotepa de Don Luis,-97.961,16.403
+20,071,Pluma Hidalgo,-96.434,15.923
+20,072,San José del Progreso,-96.666,16.677
+20,073,Putla Villa de Guerrero,-97.78,16.788
+20,074,Santa Catarina Quioquitani,-96.29,16.319
+20,075,Reforma de Pineda,-94.455,16.395
+20,076,La Reforma,-97.858,16.66
+20,077,Reyes Etla,-96.825,17.21
+20,078,Rojas de Cuauhtémoc,-96.639,17.006
+20,079,Salina Cruz,-95.22,16.189
+20,080,San Agustín Amatengo,-96.796,16.518
+20,081,San Agustín Atenango,-98.001,17.585
+20,082,San Agustín Chayuco,-97.801,16.454
+20,083,San Agustín de las Juntas,-96.684,16.991
+20,084,San Agustín Etla,-96.711,17.208
+20,085,San Agustín Loxicha,-96.613,15.966
+20,086,San Agustín Tlacotepec,-97.519,17.201
+20,087,San Agustín Yatareni,-96.678,17.08
+20,088,San Andrés Cabecera Nueva,-97.796,16.824
+20,089,San Andrés Dinicuiti,-97.691,17.699
+20,090,San Andrés Huaxpaltepec,-97.934,16.343
+20,091,San Andrés Huayápam,-96.667,17.129
+20,092,San Andrés Ixtlahuaca,-96.861,17.058
+20,093,San Andrés Lagunas,-97.528,17.59
+20,094,San Andrés Nuxiño,-97.073,17.23
+20,095,San Andrés Paxtlán,-96.516,16.211
+20,096,San Andrés Sinaxtla,-97.272,17.484
+20,097,San Andrés Solaga,-96.22,17.274
+20,098,San Andrés Teotilálpam,-96.653,17.956
+20,099,San Andrés Tepetlapa,-98.388,17.661
+20,100,San Andrés Yaá,-96.124,17.296
+20,101,San Andrés Zabache,-96.863,16.605
+20,102,San Andrés Zautla,-96.903,17.184
+20,103,San Antonino Castillo Velasco,-96.695,16.816
+20,104,San Antonino el Alto,-96.998,16.821
+20,105,San Antonino Monte Verde,-97.751,17.524
+20,106,San Antonio Acutla,-97.5,17.745
+20,107,San Antonio de la Cal,-96.695,17.029
+20,108,San Antonio Huitepec,-97.15,16.921
+20,109,San Antonio Nanahuatípam,-97.155,18.149
+20,110,San Antonio Sinicahua,-97.576,17.152
+20,111,San Antonio Tepetlapa,-98.049,16.535
+20,112,San Baltazar Chichicápam,-96.494,16.759
+20,113,San Baltazar Loxicha,-96.799,16.044
+20,114,San Baltazar Yatzachi el Bajo,-96.219,17.226
+20,115,San Bartolo Coyotepec,-96.693,16.952
+20,116,San Bartolomé Ayautla,-96.661,18.057
+20,117,San Bartolomé Loxicha,-96.755,15.958
+20,118,San Bartolomé Quialana,-96.499,16.895
+20,119,San Bartolomé Yucuañe,-97.456,17.214
+20,120,San Bartolomé Zoogocho,-96.246,17.246
+20,121,San Bartolo Soyaltepec,-97.312,17.576
+20,122,San Bartolo Yautepec,-95.923,16.424
+20,123,San Bernardo Mixtepec,-96.92,16.843
+20,124,San Blas Atempa,-95.141,16.361
+20,125,San Carlos Yautepec,-96.107,16.434
+20,126,San Cristóbal Amatlán,-96.381,16.302
+20,127,San Cristóbal Amoltepec,-97.576,17.285
+20,128,San Cristóbal Lachirioag,-96.177,17.35
+20,129,San Cristóbal Suchixtlahuaca,-97.384,17.725
+20,130,San Dionisio del Mar,-94.73,16.326
+20,131,San Dionisio Ocotepec,-96.306,16.783
+20,132,San Dionisio Ocotlán,-96.663,16.751
+20,133,San Esteban Atatlahuca,-97.69,17.074
+20,134,San Felipe Jalapa de Díaz,-96.534,18.068
+20,135,San Felipe Tejalápam,-96.899,17.083
+20,136,San Felipe Usila,-96.51,17.82
+20,137,San Francisco Cahuacuá,-97.341,16.829
+20,138,San Francisco Cajonos,-96.266,17.18
+20,139,San Francisco Chapulapa,-96.72,17.912
+20,140,San Francisco Chindúa,-97.32,17.416
+20,141,San Francisco del Mar,-94.59,16.223
+20,142,San Francisco Huehuetlán,-96.938,18.205
+20,143,San Francisco Ixhuatán,-94.474,16.333
+20,144,San Francisco Jaltepetongo,-97.277,17.344
+20,145,San Francisco Lachigoló,-96.596,17.027
+20,146,San Francisco Logueche,-96.384,16.375
+20,147,San Francisco Nuxaño,-97.337,17.363
+20,148,San Francisco Ozolotepec,-96.198,16.098
+20,149,San Francisco Sola,-96.901,16.519
+20,150,San Francisco Telixtlahuaca,-96.926,17.367
+20,151,San Francisco Teopan,-97.571,17.898
+20,152,San Francisco Tlapancingo,-98.258,17.48
+20,153,San Gabriel Mixtepec,-97.066,16.063
+20,154,San Ildefonso Amatlán,-96.458,16.297
+20,155,San Ildefonso Sola,-96.942,16.576
+20,156,San Ildefonso Villa Alta,-96.107,17.37
+20,157,San Jacinto Amilpas,-96.758,17.094
+20,158,San Jacinto Tlacotepec,-97.365,16.506
+20,159,San Jerónimo Coatlán,-96.941,16.192
+20,160,San Jerónimo Silacayoapilla,-97.871,17.807
+20,161,San Jerónimo Sosola,-97.063,17.386
+20,162,San Jerónimo Taviche,-96.574,16.697
+20,163,San Jerónimo Tecóatl,-96.942,18.146
+20,164,San Jorge Nuchita,-98.093,17.686
+20,165,San José Ayuquila,-97.975,17.952
+20,166,San José Chiltepec,-96.097,17.913
+20,167,San José del Peñasco,-96.491,16.275
+20,168,San José Estancia Grande,-98.257,16.377
+20,169,San José Independencia,-96.646,18.256
+20,170,San José Lachiguiri,-96.326,16.393
+20,171,San José Tenango,-96.671,18.166
+20,172,San Juan Achiutla,-97.49,17.349
+20,173,San Juan Atepec,-96.47,17.475
+20,174,Ánimas Trujano,-96.715,16.989
+20,175,San Juan Bautista Atatlahuca,-96.766,17.584
+20,176,San Juan Bautista Coixtlahuaca,-97.257,17.73
+20,177,San Juan Bautista Cuicatlán,-96.922,17.724
+20,178,San Juan Bautista Guelache,-96.75,17.241
+20,179,San Juan Bautista Jayacatlán,-96.811,17.434
+20,180,San Juan Bautista Lo de Soto,-98.348,16.509
+20,181,San Juan Bautista Suchitepec,-97.642,18.006
+20,182,San Juan Bautista Tlacoatzintepec,-96.592,17.87
+20,183,San Juan Bautista Tlachichilco,-98.351,17.586
+20,184,San Juan Bautista Tuxtepec,-96.116,18.051
+20,185,San Juan Cacahuatepec,-98.192,16.656
+20,186,San Juan Cieneguilla,-98.226,17.874
+20,187,San Juan Coatzóspam,-96.709,18.064
+20,188,San Juan Colorado,-97.904,16.501
+20,189,San Juan Comaltepec,-95.939,17.328
+20,190,San Juan Cotzocón,-95.524,17.315
+20,191,San Juan Chicomezúchil,-96.503,17.275
+20,192,San Juan Chilateca,-96.673,16.828
+20,193,San Juan del Estado,-96.773,17.338
+20,194,San Juan del Río,-96.149,16.896
+20,195,San Juan Diuxi,-97.385,17.273
+20,196,San Juan Evangelista Analco,-96.541,17.399
+20,197,San Juan Guelavía,-96.539,16.959
+20,198,San Juan Guichicovi,-95.113,17.104
+20,199,San Juan Ihualtepec,-98.29,17.768
+20,200,San Juan Juquila Mixes,-95.88,16.866
+20,201,San Juan Juquila Vijanos,-96.297,17.329
+20,202,San Juan Lachao,-97.134,16.206
+20,203,San Juan Lachigalla,-96.546,16.566
+20,204,San Juan Lajarcia,-95.92,16.51
+20,205,San Juan Lalana,-95.657,17.505
+20,206,San Juan de los Cués,-97.05,18.045
+20,207,San Juan Mazatlán,-95.414,17.151
+20,208,San Juan Mixtepec,-97.865,17.374
+20,209,San Juan Mixtepec,-96.319,16.258
+20,210,San Juan Ñumí,-97.764,17.438
+20,211,San Juan Ozolotepec,-96.269,16.1
+20,212,San Juan Petlapa,-96.034,17.488
+20,213,San Juan Quiahije,-97.376,16.355
+20,214,San Juan Quiotepec,-96.634,17.673
+20,215,San Juan Sayultepec,-97.284,17.448
+20,216,San Juan Tabaá,-96.218,17.319
+20,217,San Juan Tamazola,-97.156,17.117
+20,218,San Juan Teita,-97.429,17.075
+20,219,San Juan Teitipac,-96.595,16.889
+20,220,San Juan Tepeuxila,-96.727,17.748
+20,221,San Juan Teposcolula,-97.416,17.588
+20,222,San Juan Yaeé,-96.277,17.445
+20,223,San Juan Yatzona,-96.183,17.411
+20,224,San Juan Yucuita,-97.264,17.522
+20,225,San Lorenzo,-97.885,16.419
+20,226,San Lorenzo Albarradas,-96.266,16.892
+20,227,San Lorenzo Cacaotepec,-96.808,17.126
+20,228,San Lorenzo Cuaunecuiltitla,-96.915,18.215
+20,229,San Lorenzo Texmelúcan,-97.179,16.534
+20,230,San Lorenzo Victoria,-98.116,17.625
+20,231,San Lucas Camotlán,-95.692,16.935
+20,232,San Lucas Ojitlán,-96.365,18.038
+20,233,San Lucas Quiaviní,-96.454,16.883
+20,234,San Lucas Zoquiápam,-96.917,18.111
+20,235,San Luis Amatlán,-96.485,16.472
+20,236,San Marcial Ozolotepec,-96.404,16.032
+20,237,San Marcos Arteaga,-97.917,17.747
+20,238,San Martín de los Cansecos,-96.725,16.659
+20,239,San Martín Huamelúlpam,-97.613,17.396
+20,240,San Martín Itunyoso,-97.853,17.221
+20,241,San Martín Lachilá,-96.851,16.612
+20,242,San Martín Peras,-98.234,17.37
+20,243,San Martín Tilcajete,-96.691,16.88
+20,244,San Martín Toxpalan,-97.026,18.11
+20,245,San Martín Zacatepec,-98.067,17.815
+20,246,San Mateo Cajonos,-96.202,17.156
+20,247,Capulálpam de Méndez,-96.414,17.315
+20,248,San Mateo del Mar,-95.037,16.211
+20,249,San Mateo Yoloxochitlán,-96.869,18.143
+20,250,San Mateo Etlatongo,-97.255,17.423
+20,251,San Mateo Nejápam,-98.429,17.646
+20,252,San Mateo Peñasco,-97.466,17.14
+20,253,San Mateo Piñas,-96.346,15.974
+20,254,San Mateo Río Hondo,-96.571,16.102
+20,255,San Mateo Sindihui,-97.368,17.026
+20,256,San Mateo Tlapiltepec,-97.429,17.804
+20,257,San Melchor Betaza,-96.154,17.243
+20,258,San Miguel Achiutla,-97.474,17.31
+20,259,San Miguel Ahuehuetitlán,-98.334,17.678
+20,260,San Miguel Aloápam,-96.698,17.432
+20,261,San Miguel Amatitlán,-98.031,17.886
+20,262,San Miguel Amatlán,-96.46,17.199
+20,263,San Miguel Coatlán,-96.682,16.17
+20,264,San Miguel Chicahua,-97.201,17.636
+20,265,San Miguel Chimalapa,-94.274,16.615
+20,266,San Miguel del Puerto,-96.091,15.952
+20,267,San Miguel del Río,-96.573,17.329
+20,268,San Miguel Ejutla,-96.734,16.594
+20,269,San Miguel el Grande,-97.603,17.074
+20,270,San Miguel Huautla,-97.145,17.753
+20,271,San Miguel Mixtepec,-96.96,16.759
+20,272,San Miguel Panixtlahuaca,-97.434,16.227
+20,273,San Miguel Peras,-97.025,16.927
+20,274,San Miguel Piedras,-97.211,16.978
+20,275,San Miguel Quetzaltepec,-95.767,16.978
+20,276,San Miguel Santa Flor,-96.802,17.921
+20,277,Villa Sola de Vega,-97.103,16.573
+20,278,San Miguel Soyaltepec,-96.431,18.251
+20,279,San Miguel Suchixtepec,-96.462,16.079
+20,280,Villa Talea de Castro,-96.23,17.371
+20,281,San Miguel Tecomatlán,-97.301,17.372
+20,282,San Miguel Tenango,-95.556,16.229
+20,283,San Miguel Tequixtepec,-97.313,17.828
+20,284,San Miguel Tilquiápam,-96.567,16.785
+20,285,San Miguel Tlacamama,-98.111,16.444
+20,286,San Miguel Tlacotepec,-98.013,17.447
+20,287,San Miguel Tulancingo,-97.442,17.751
+20,288,San Miguel Yotao,-96.357,17.347
+20,289,San Nicolás,-96.743,16.432
+20,290,San Nicolás Hidalgo,-98.122,17.776
+20,291,San Pablo Coatlán,-96.775,16.155
+20,292,San Pablo Cuatro Venados,-96.888,16.978
+20,293,San Pablo Etla,-96.744,17.156
+20,294,San Pablo Huitzo,-96.861,17.314
+20,295,San Pablo Huixtepec,-96.804,16.814
+20,296,San Pablo Macuiltianguis,-96.535,17.518
+20,297,San Pablo Tijaltepec,-97.473,17.005
+20,298,San Pablo Villa de Mitla,-96.316,16.969
+20,299,San Pablo Yaganiza,-96.212,17.127
+20,300,San Pedro Amuzgos,-98.079,16.678
+20,301,San Pedro Apóstol,-96.736,16.743
+20,302,San Pedro Atoyac,-97.964,16.522
+20,303,San Pedro Cajonos,-96.263,17.164
+20,304,San Pedro Coxcaltepec Cántaros,-97.145,17.532
+20,305,San Pedro Comitancillo,-95.158,16.46
+20,306,San Pedro el Alto,-96.471,16.023
+20,307,San Pedro Huamelula,-95.773,15.974
+20,308,San Pedro Huilotepec,-95.142,16.245
+20,309,San Pedro Ixcatlán,-96.546,18.164
+20,310,San Pedro Ixtlahuaca,-96.82,17.053
+20,311,San Pedro Jaltepetongo,-97.038,17.686
+20,312,San Pedro Jicayán,-98.04,16.465
+20,313,San Pedro Jocotipac,-97.076,17.749
+20,314,San Pedro Juchatengo,-97.108,16.317
+20,315,San Pedro Mártir,-96.706,16.749
+20,316,San Pedro Mártir Quiechapa,-96.255,16.459
+20,317,San Pedro Mártir Yucuxaco,-97.648,17.453
+20,318,San Pedro Mixtepec,-97.079,15.943
+20,319,San Pedro Mixtepec,-96.225,16.227
+20,320,San Pedro Molinos,-97.551,17.102
+20,321,San Pedro Nopala,-97.568,17.812
+20,322,San Pedro Ocopetatillo,-96.912,18.185
+20,323,San Pedro Ocotepec,-95.838,16.976
+20,324,San Pedro Pochutla,-96.43,15.79
+20,325,San Pedro Quiatoni,-96.027,16.759
+20,326,San Pedro Sochiápam,-96.637,17.815
+20,327,San Pedro Tapanatepec,-94.284,16.309
+20,328,San Pedro Taviche,-96.542,16.652
+20,329,San Pedro Teozacoalco,-97.303,17.005
+20,330,San Pedro Teutila,-96.641,17.978
+20,331,San Pedro Tidaá,-97.391,17.338
+20,332,San Pedro Topiltepec,-97.362,17.457
+20,333,San Pedro Totolápam,-96.241,16.661
+20,334,Villa de Tututepec,-97.565,16.105
+20,335,San Pedro Yaneri,-96.369,17.425
+20,336,San Pedro Yólox,-96.507,17.636
+20,337,San Pedro y San Pablo Ayutla,-96.135,17.038
+20,338,Villa de Etla,-96.796,17.197
+20,339,San Pedro y San Pablo Teposcolula,-97.473,17.493
+20,340,San Pedro y San Pablo Tequixtepec,-97.729,18.102
+20,341,San Pedro Yucunama,-97.48,17.579
+20,342,San Raymundo Jalpan,-96.755,16.98
+20,343,San Sebastián Abasolo,-96.587,16.986
+20,344,San Sebastián Coatlán,-96.869,16.105
+20,345,San Sebastián Ixcapa,-98.149,16.529
+20,346,San Sebastián Nicananduta,-97.672,17.517
+20,347,San Sebastián Río Hondo,-96.42,16.202
+20,348,San Sebastián Tecomaxtlahuaca,-98.094,17.348
+20,349,San Sebastián Teitipac,-96.631,16.949
+20,350,San Sebastián Tutla,-96.677,17.044
+20,351,San Simón Almolongas,-96.718,16.412
+20,352,San Simón Zahuatlán,-97.994,17.837
+20,353,Santa Ana,-96.724,16.33
+20,354,Santa Ana Ateixtlahuaca,-96.89,18.219
+20,355,Santa Ana Cuauhtémoc,-96.801,17.985
+20,356,Santa Ana del Valle,-96.463,17.017
+20,357,Santa Ana Tavela,-95.88,16.608
+20,358,Santa Ana Tlapacoyan,-96.866,16.746
+20,359,Santa Ana Yareni,-96.625,17.397
+20,360,Santa Ana Zegache,-96.731,16.839
+20,361,Santa Catalina Quierí,-96.238,16.335
+20,362,Santa Catarina Cuixtla,-96.647,16.295
+20,363,Santa Catarina Ixtepeji,-96.58,17.222
+20,364,Santa Catarina Juquila,-97.33,16.179
+20,365,Santa Catarina Lachatao,-96.497,17.188
+20,366,Santa Catarina Loxicha,-96.712,16.066
+20,367,Santa Catarina Mechoacán,-97.834,16.341
+20,368,Santa Catarina Minas,-96.615,16.791
+20,369,Santa Catarina Quiané,-96.731,16.88
+20,370,Santa Catarina Tayata,-97.551,17.342
+20,371,Santa Catarina Ticuá,-97.537,17.056
+20,372,Santa Catarina Yosonotú,-97.672,17.006
+20,373,Santa Catarina Zapoquila,-97.543,18.024
+20,374,Santa Cruz Acatepec,-96.882,18.158
+20,375,Santa Cruz Amilpas,-96.684,17.048
+20,376,Santa Cruz de Bravo,-98.216,17.573
+20,377,Santa Cruz Itundujia,-97.673,16.757
+20,378,Santa Cruz Mixtepec,-96.855,16.78
+20,379,Santa Cruz Nundaco,-97.723,17.154
+20,380,Santa Cruz Papalutla,-96.585,16.954
+20,381,Santa Cruz Tacache de Mina,-98.166,17.817
+20,382,Santa Cruz Tacahua,-97.463,16.919
+20,383,Santa Cruz Tayata,-97.577,17.376
+20,384,Santa Cruz Xitla,-96.67,16.338
+20,385,Santa Cruz Xoxocotlán,-96.738,17.009
+20,386,Santa Cruz Zenzontepec,-97.472,16.471
+20,387,Santa Gertrudis,-96.784,16.775
+20,388,Santa Inés del Monte,-96.853,16.923
+20,389,Santa Inés Yatzeche,-96.759,16.808
+20,390,Santa Lucía del Camino,-96.673,17.069
+20,391,Santa Lucía Miahuatlán,-96.618,16.177
+20,392,Santa Lucía Monteverde,-97.722,16.955
+20,393,Santa Lucía Ocotlán,-96.668,16.726
+20,394,Santa María Alotepec,-95.829,17.08
+20,395,Santa María Apazco,-97.079,17.625
+20,396,Santa María la Asunción,-96.819,18.103
+20,397,Heroica Ciudad de Tlaxiaco,-97.705,17.231
+20,398,Ayoquezco de Aldama,-96.89,16.668
+20,399,Santa María Atzompa,-96.794,17.086
+20,400,Santa María Camotlán,-97.643,17.865
+20,401,Santa María Colotepec,-96.942,15.855
+20,402,Santa María Cortijo,-98.307,16.432
+20,403,Santa María Coyotepec,-96.71,16.972
+20,404,Santa María Chachoápam,-97.241,17.573
+20,405,Villa de Chilapa de Díaz,-97.651,17.595
+20,406,Santa María Chilchotla,-96.758,18.288
+20,407,Santa María Chimalapa,-94.381,16.936
+20,408,Santa María del Rosario,-97.606,17.342
+20,409,Santa María del Tule,-96.631,17.03
+20,410,Santa María Ecatepec,-95.981,16.228
+20,411,Santa María Guelacé,-96.615,16.993
+20,412,Santa María Guienagati,-95.291,16.773
+20,413,Santa María Huatulco,-96.206,15.819
+20,414,Santa María Huazolotitlán,-97.924,16.19
+20,415,Santa María Ipalapa,-97.988,16.622
+20,416,Santa María Ixcatlán,-97.163,17.848
+20,417,Santa María Jacatepec,-96.207,17.87
+20,418,Santa María Jalapa del Marqués,-95.471,16.512
+20,419,Santa María Jaltianguis,-96.545,17.362
+20,420,Santa María Lachixío,-97.035,16.738
+20,421,Santa María Mixtequilla,-95.277,16.422
+20,422,Santa María Nativitas,-97.336,17.644
+20,423,Santa María Nduayaco,-97.51,17.404
+20,424,Santa María Ozolotepec,-96.36,16.098
+20,425,Santa María Pápalo,-96.807,17.797
+20,426,Santa María Peñoles,-97.069,17.058
+20,427,Santa María Petapa,-95.126,16.903
+20,428,Santa María Quiegolani,-96.043,16.306
+20,429,Santa María Sola,-97.024,16.566
+20,430,Santa María Tataltepec,-97.398,17.137
+20,431,Santa María Tecomavaca,-97.076,17.956
+20,432,Santa María Temaxcalapa,-96.164,17.378
+20,433,Santa María Temaxcaltepec,-97.197,16.169
+20,434,Santa María Teopoxco,-96.973,18.177
+20,435,Santa María Tepantlali,-95.989,16.943
+20,436,Santa María Texcatitlán,-97.049,17.72
+20,437,Santa María Tlahuitoltepec,-96.027,17.125
+20,438,Santa María Tlalixtac,-96.742,17.915
+20,439,Santa María Tonameca,-96.681,15.784
+20,440,Santa María Totolapilla,-95.619,16.626
+20,441,Santa María Xadani,-95.017,16.368
+20,442,Santa María Yalina,-96.286,17.263
+20,443,Santa María Yavesía,-96.41,17.202
+20,444,Santa María Yolotepec,-97.463,16.885
+20,445,Santa María Yosoyúa,-97.499,17.107
+20,446,Santa María Yucuhiti,-97.801,17.027
+20,447,Santa María Zacatepec,-97.981,16.769
+20,448,Santa María Zaniza,-97.349,16.636
+20,449,Santa María Zoquitlán,-96.355,16.553
+20,450,Santiago Amoltepec,-97.52,16.648
+20,451,Santiago Apoala,-97.141,17.639
+20,452,Santiago Apóstol,-96.74,16.793
+20,453,Santiago Astata,-95.609,15.984
+20,454,Santiago Atitlán,-95.927,17.091
+20,455,Santiago Ayuquililla,-97.961,17.921
+20,456,Santiago Cacaloxtepec,-97.735,17.73
+20,457,Santiago Camotlán,-96.16,17.544
+20,458,Santiago Comaltepec,-96.351,17.635
+20,459,Santiago Chazumba,-97.699,18.18
+20,460,Santiago Choápam,-95.885,17.36
+20,461,Santiago del Río,-98.101,17.432
+20,462,Santiago Huajolotitlán,-97.68,17.812
+20,463,Santiago Huauclilla,-97.044,17.491
+20,464,Santiago Ihuitlán Plumas,-97.43,17.879
+20,465,Santiago Ixcuintepec,-95.576,16.927
+20,466,Santiago Ixtayutla,-97.69,16.531
+20,467,Santiago Jamiltepec,-97.781,16.226
+20,468,Santiago Jocotepec,-95.993,17.651
+20,469,Santiago Juxtlahuaca,-98.04,17.209
+20,470,Santiago Lachiguiri,-95.517,16.793
+20,471,Santiago Lalopa,-96.248,17.416
+20,472,Santiago Laollaga,-95.26,16.635
+20,473,Santiago Laxopa,-96.345,17.199
+20,474,Santiago Llano Grande,-98.261,16.487
+20,475,Santiago Matatlán,-96.455,16.805
+20,476,Santiago Miltepec,-97.728,17.989
+20,477,Santiago Minas,-97.277,16.434
+20,478,Santiago Nacaltepec,-96.895,17.515
+20,479,Santiago Nejapilla,-97.384,17.431
+20,480,Santiago Nundiche,-97.704,17.338
+20,481,Santiago Nuyoó,-97.749,17.009
+20,482,Santiago Pinotepa Nacional,-98.16,16.298
+20,483,Santiago Suchilquitongo,-96.907,17.232
+20,484,Santiago Tamazola,-98.245,17.745
+20,485,Santiago Tapextla,-98.476,16.331
+20,486,Villa Tejúpam de la Unión,-97.456,17.664
+20,487,Santiago Tenango,-96.998,17.298
+20,488,Santiago Tepetlapa,-97.395,17.8
+20,489,Santiago Tetepec,-97.654,16.357
+20,490,Santiago Texcalcingo,-96.976,18.215
+20,491,Santiago Textitlán,-97.315,16.719
+20,492,Santiago Tilantongo,-97.371,17.197
+20,493,Santiago Tillo,-97.317,17.468
+20,494,Santiago Tlazoyaltepec,-96.975,17.028
+20,495,Santiago Xanica,-96.253,16.017
+20,496,Santiago Xiacuí,-96.394,17.273
+20,497,Santiago Yaitepec,-97.238,16.211
+20,498,Santiago Yaveo,-95.48,17.486
+20,499,Santiago Yolomécatl,-97.571,17.466
+20,500,Santiago Yosondúa,-97.495,16.845
+20,501,Santiago Yucuyachi,-98.244,17.611
+20,502,Santiago Zacatepec,-95.9,17.204
+20,503,Santiago Zoochila,-96.25,17.213
+20,504,Nuevo Zoquiápam,-96.656,17.25
+20,505,Santo Domingo Ingenio,-94.743,16.571
+20,506,Santo Domingo Albarradas,-96.206,17.064
+20,507,Santo Domingo Armenta,-98.359,16.341
+20,508,Santo Domingo Chihuitán,-95.176,16.639
+20,509,Santo Domingo de Morelos,-96.643,15.842
+20,510,Santo Domingo Ixcatlán,-97.524,16.909
+20,511,Santo Domingo Nuxaá,-97.039,17.16
+20,512,Santo Domingo Ozolotepec,-96.322,16.176
+20,513,Santo Domingo Petapa,-95.211,16.85
+20,514,Santo Domingo Roayaga,-96.06,17.333
+20,515,Santo Domingo Tehuantepec,-95.395,16.191
+20,516,Santo Domingo Teojomulco,-97.281,16.59
+20,517,Santo Domingo Tepuxtepec,-96.098,16.936
+20,518,Santo Domingo Tlatayápam,-97.343,17.401
+20,519,Santo Domingo Tomaltepec,-96.591,17.071
+20,520,Santo Domingo Tonalá,-97.98,17.677
+20,521,Santo Domingo Tonaltepec,-97.35,17.614
+20,522,Santo Domingo Xagacía,-96.296,17.129
+20,523,Santo Domingo Yanhuitlán,-97.336,17.525
+20,524,Santo Domingo Yodohino,-97.699,17.64
+20,525,Santo Domingo Zanatepec,-94.368,16.44
+20,526,Santos Reyes Nopala,-97.18,16.082
+20,527,Santos Reyes Pápalo,-96.875,17.792
+20,528,Santos Reyes Tepejillo,-97.956,17.407
+20,529,Santos Reyes Yucuná,-98.01,17.773
+20,530,Santo Tomás Jalieza,-96.637,16.876
+20,531,Santo Tomás Mazaltepec,-96.915,17.142
+20,532,Santo Tomás Ocotepec,-97.773,17.121
+20,533,Santo Tomás Tamazulapan,-96.592,16.241
+20,534,San Vicente Coatlán,-96.835,16.376
+20,535,San Vicente Lachixío,-97.041,16.648
+20,536,San Vicente Nuñú,-97.435,17.419
+20,537,Silacayoápam,-98.072,17.585
+20,538,Sitio de Xitlapehua,-96.547,16.369
+20,539,Soledad Etla,-96.827,17.159
+20,540,Villa de Tamazulápam del Progreso,-97.576,17.696
+20,541,Tanetze de Zaragoza,-96.296,17.383
+20,542,Taniche,-96.765,16.567
+20,543,Tataltepec de Valdés,-97.52,16.311
+20,544,Teococuilco de Marcos Pérez,-96.672,17.321
+20,545,Teotitlán de Flores Magón,-97.09,18.119
+20,546,Teotitlán del Valle,-96.503,17.05
+20,547,Teotongo,-97.542,17.746
+20,548,Tepelmeme Villa de Morelos,-97.288,18.004
+20,549,"Heroica Villa Tezoatlán de Segura y Luna, Cuna de la Independencia de Oaxaca",-97.862,17.57
+20,550,San Jerónimo Tlacochahuaya,-96.545,17.019
+20,551,Tlacolula de Matamoros,-96.468,16.93
+20,552,Tlacotepec Plumas,-97.471,17.872
+20,553,Tlalixtac de Cabrera,-96.637,17.077
+20,554,Totontepec Villa de Morelos,-96.034,17.236
+20,555,Trinidad Zaachila,-96.789,16.925
+20,556,La Trinidad Vista Hermosa,-97.496,17.774
+20,557,Unión Hidalgo,-94.813,16.486
+20,558,Valerio Trujano,-96.989,17.771
+20,559,San Juan Bautista Valle Nacional,-96.338,17.816
+20,560,Villa Díaz Ordaz,-96.383,17.053
+20,561,Yaxe,-96.445,16.708
+20,562,Magdalena Yodocono de Porfirio Díaz,-97.393,17.378
+20,563,Yogana,-96.815,16.44
+20,564,Yutanduchi de Guerrero,-97.293,17.076
+20,565,Villa de Zaachila,-96.784,16.954
+20,566,San Mateo Yucutindoo,-97.296,16.791
+20,567,Zapotitlán Lagunas,-98.39,17.786
+20,568,Zapotitlán Palmas,-97.836,17.883
+20,569,Santa Inés de Zaragoza,-97.146,17.264
+20,570,Zimatlán de Álvarez,-96.801,16.875
+21,001,Acajete,-97.934,19.1
+21,002,Acateno,-97.217,20.098
+21,003,Acatlán,-98.078,18.223
+21,004,Acatzingo,-97.765,19.029
+21,005,Acteopan,-98.68,18.752
+21,006,Ahuacatlán,-97.855,20.028
+21,007,Ahuatlán,-98.287,18.572
+21,008,Ahuazotepec,-98.136,20.057
+21,009,Ahuehuetitla,-98.193,18.233
+21,010,Ajalpan,-97.027,18.433
+21,011,Albino Zertuche,-98.535,18.012
+21,012,Aljojuca,-97.521,19.106
+21,013,Altepexi,-97.292,18.357
+21,014,Amixtlán,-97.8,20.056
+21,015,Amozoc,-98.06,19.065
+21,016,Aquixtla,-97.923,19.779
+21,017,Atempan,-97.442,19.802
+21,018,Atexcal,-97.688,18.375
+21,019,Atlixco,-98.452,18.9
+21,020,Atoyatempan,-97.908,18.804
+21,021,Atzala,-98.54,18.547
+21,022,Atzitzihuacán,-98.62,18.815
+21,023,Atzitzintla,-97.308,18.945
+21,024,Axutla,-98.396,18.185
+21,025,Ayotoxco de Guerrero,-97.41,20.072
+21,026,Calpan,-98.466,19.103
+21,027,Caltepec,-97.445,18.142
+21,028,Camocuautla,-97.753,20.034
+21,029,Caxhuacan,-97.61,20.075
+21,030,Coatepec,-97.73,20.054
+21,031,Coatzingo,-98.15,18.573
+21,032,Cohetzala,-98.802,18.209
+21,033,Cohuecan,-98.739,18.759
+21,034,Coronango,-98.292,19.136
+21,035,Coxcatlán,-97.138,18.25
+21,036,Coyomeapan,-96.956,18.286
+21,037,Coyotepec,-97.833,18.397
+21,038,Cuapiaxtla de Madero,-97.832,18.928
+21,039,Cuautempan,-97.794,19.918
+21,040,Cuautinchán,-98.045,18.963
+21,041,Cuautlancingo,-98.249,19.119
+21,042,Cuayuca de Andrade,-98.192,18.435
+21,043,Cuetzalan del Progreso,-97.498,20.026
+21,044,Cuyoaco,-97.578,19.586
+21,045,Chalchicomula de Sesma,-97.458,18.977
+21,046,Chapulco,-97.411,18.648
+21,047,Chiautla,-98.577,18.283
+21,048,Chiautzingo,-98.516,19.199
+21,049,Chiconcuautla,-97.953,20.085
+21,050,Chichiquila,-97.089,19.209
+21,051,Chietla,-98.621,18.509
+21,052,Chigmecatitlán,-98.068,18.648
+21,053,Chignahuapan,-98.118,19.82
+21,054,Chignautla,-97.419,19.757
+21,055,Chila,-97.879,17.968
+21,056,Chila de la Sal,-98.499,18.149
+21,057,Honey,-98.238,20.26
+21,058,Chilchotla,-97.21,19.254
+21,059,Chinantla,-98.287,18.229
+21,060,Domingo Arenas,-98.44,19.131
+21,061,Eloxochitlán,-96.917,18.502
+21,062,Epatlán,-98.379,18.615
+21,063,Esperanza,-97.363,18.857
+21,064,Francisco Z. Mena,-97.831,20.708
+21,065,General Felipe Ángeles,-97.663,19.028
+21,066,Guadalupe,-98.155,18.05
+21,067,Guadalupe Victoria,-97.404,19.309
+21,068,Hermenegildo Galeana,-97.729,20.119
+21,069,Huaquechula,-98.525,18.756
+21,070,Huatlatlauca,-98.073,18.678
+21,071,Huauchinango,-98.049,20.178
+21,072,Huehuetla,-97.619,20.121
+21,073,Huehuetlán el Chico,-98.726,18.385
+21,074,Huejotzingo,-98.436,19.165
+21,075,Hueyapan,-97.393,19.929
+21,076,Hueytamalco,-97.243,20.032
+21,077,Hueytlalpan,-97.672,20.051
+21,078,Huitzilan de Serdán,-97.712,19.944
+21,079,Huitziltepec,-97.876,18.785
+21,080,Atlequizayan,-97.626,20.016
+21,081,Ixcamilpa de Guerrero,-98.686,18.028
+21,082,Ixcaquixtla,-97.828,18.478
+21,083,Ixtacamaxtitlán,-97.83,19.597
+21,084,Ixtepec,-97.648,20.04
+21,085,Izúcar de Matamoros,-98.424,18.506
+21,086,Jalpan,-97.866,20.45
+21,087,Jolalpan,-98.914,18.3
+21,088,Jonotla,-97.565,20.045
+21,089,Jopala,-97.8,20.204
+21,090,Juan C. Bonilla,-98.347,19.121
+21,091,Juan Galindo,-97.991,20.223
+21,092,Juan N. Méndez,-97.749,18.541
+21,093,Lafragua,-97.281,19.284
+21,094,Libres,-97.652,19.452
+21,095,La Magdalena Tlatlauquitepec,-98.094,18.742
+21,096,Mazapiltepec de Juárez,-97.679,19.145
+21,097,Mixtla,-97.893,18.905
+21,098,Molcaxac,-97.88,18.674
+21,099,Cañada Morelos,-97.43,18.725
+21,100,Naupan,-98.117,20.238
+21,101,Nauzontla,-97.587,19.962
+21,102,Nealtican,-98.445,19.058
+21,103,Nicolás Bravo,-97.32,18.611
+21,104,Nopalucan,-97.824,19.193
+21,105,Ocotepec,-97.67,19.551
+21,106,Ocoyucan,-98.323,18.93
+21,107,Olintla,-97.67,20.114
+21,108,Oriental,-97.567,19.326
+21,109,Pahuatlán,-98.145,20.288
+21,110,Palmar de Bravo,-97.517,18.837
+21,111,Pantepec,-97.851,20.58
+21,112,Petlalcingo,-97.912,18.062
+21,113,Piaxtla,-98.219,18.084
+21,114,Puebla,-98.183,19.036
+21,115,Quecholac,-97.64,18.952
+21,116,Quimixtlán,-97.131,19.242
+21,117,Rafael Lara Grajales,-97.828,19.266
+21,118,Los Reyes de Juárez,-97.824,18.968
+21,119,San Andrés Cholula,-98.289,19.022
+21,120,San Antonio Cañada,-97.273,18.494
+21,121,San Diego la Mesa Tochimiltzingo,-98.348,18.762
+21,122,San Felipe Teotlalcingo,-98.519,19.234
+21,123,San Felipe Tepatlán,-97.783,20.119
+21,124,San Gabriel Chilac,-97.371,18.311
+21,125,San Gregorio Atzompa,-98.342,19.013
+21,126,San Jerónimo Tecuanipan,-98.412,19.039
+21,127,San Jerónimo Xayacatlán,-97.92,18.205
+21,128,San José Chiapa,-97.722,19.249
+21,129,San José Miahuatlán,-97.279,18.225
+21,130,San Juan Atenco,-97.551,19.047
+21,131,San Juan Atzompa,-98.042,18.745
+21,132,San Martín Texmelucan,-98.424,19.266
+21,133,San Martín Totoltepec,-98.355,18.658
+21,134,San Matías Tlalancaleca,-98.494,19.35
+21,135,San Miguel Ixitlán,-97.778,18.007
+21,136,San Miguel Xoxtla,-98.305,19.172
+21,137,San Nicolás Buenos Aires,-97.484,19.222
+21,138,San Nicolás de los Ranchos,-98.544,19.086
+21,139,San Pablo Anicano,-98.13,18.141
+21,140,San Pedro Cholula,-98.323,19.071
+21,141,San Pedro Yeloixtlahuaca,-98.044,18.053
+21,142,San Salvador el Seco,-97.612,19.142
+21,143,San Salvador el Verde,-98.544,19.258
+21,144,San Salvador Huixcolotla,-97.777,18.923
+21,145,San Sebastián Tlacotepec,-96.823,18.376
+21,146,Santa Catarina Tlaltempan,-98.083,18.616
+21,147,Santa Inés Ahuatempan,-98.053,18.402
+21,148,Santa Isabel Cholula,-98.39,18.969
+21,149,Santiago Miahuatlán,-97.447,18.551
+21,150,Huehuetlán el Grande,-98.173,18.757
+21,151,Santo Tomás Hueyotlipan,-97.863,18.888
+21,152,Soltepec,-97.754,19.123
+21,153,Tecali de Herrera,-97.987,18.899
+21,154,Tecamachalco,-97.727,18.863
+21,155,Tecomatlán,-98.332,18.058
+21,156,Tehuacán,-97.4,18.466
+21,157,Tehuitzingo,-98.303,18.369
+21,158,Tenampulco,-97.391,20.195
+21,159,Teopantlán,-98.256,18.735
+21,160,Teotlalco,-98.838,18.45
+21,161,Tepanco de López,-97.574,18.555
+21,162,Tepango de Rodríguez,-97.798,20.012
+21,163,Tepatlaxco de Hidalgo,-98.008,19.146
+21,164,Tepeaca,-97.884,19.019
+21,165,Tepemaxalco,-98.631,18.743
+21,166,Tepeojuma,-98.438,18.729
+21,167,Tepetzintla,-97.865,19.943
+21,168,Tepexco,-98.644,18.649
+21,169,Tepexi de Rodríguez,-97.942,18.474
+21,170,Tepeyahualco,-97.454,19.519
+21,171,Tepeyahualco de Cuauhtémoc,-97.867,18.809
+21,172,Tetela de Ocampo,-97.807,19.811
+21,173,Teteles de Avila Castillo,-97.446,19.851
+21,174,Teziutlán,-97.372,19.874
+21,175,Tianguismanalco,-98.5,19.001
+21,176,Tilapa,-98.551,18.62
+21,177,Tlacotepec de Benito Juárez,-97.638,18.635
+21,178,Tlacuilotepec,-97.975,20.379
+21,179,Tlachichuca,-97.336,19.149
+21,180,Tlahuapan,-98.587,19.351
+21,181,Tlaltenango,-98.34,19.162
+21,182,Tlanepantla,-97.885,18.857
+21,183,Tlaola,-97.917,20.164
+21,184,Tlapacoya,-97.827,20.136
+21,185,Tlapanalá,-98.538,18.695
+21,186,Tlatlauquitepec,-97.505,19.839
+21,187,Tlaxco,-98.045,20.402
+21,188,Tochimilco,-98.618,18.927
+21,189,Tochtepec,-97.823,18.819
+21,190,Totoltepec de Guerrero,-97.854,18.283
+21,191,Tulcingo,-98.372,17.975
+21,192,Tuzamapan de Galeana,-97.524,20.102
+21,193,Tzicatlacoyan,-98.032,18.816
+21,194,Venustiano Carranza,-97.68,20.504
+21,195,Vicente Guerrero,-97.172,18.534
+21,196,Xayacatlán de Bravo,-97.957,18.276
+21,197,Xicotepec,-97.904,20.333
+21,198,Xicotlán,-98.546,18.11
+21,199,Xiutetelco,-97.36,19.746
+21,200,Xochiapulco,-97.646,19.853
+21,201,Xochiltepec,-98.325,18.653
+21,202,Xochitlán de Vicente Suárez,-97.648,19.934
+21,203,Xochitlán Todos Santos,-97.782,18.695
+21,204,Yaonáhuac,-97.447,19.916
+21,205,Yehualtepec,-97.672,18.767
+21,206,Zacapala,-98.046,18.594
+21,207,Zacapoaxtla,-97.579,19.841
+21,208,Zacatlán,-98.011,19.961
+21,209,Zapotitlán,-97.506,18.262
+21,210,Zapotitlán de Méndez,-97.686,20.003
+21,211,Zaragoza,-97.573,19.746
+21,212,Zautla,-97.672,19.713
+21,213,Zihuateutla,-97.788,20.29
+21,214,Zinacatepec,-97.226,18.329
+21,215,Zongozotla,-97.743,19.97
+21,216,Zoquiapan,-97.597,20.007
+21,217,Zoquitlán,-96.936,18.384
+22,001,Amealco de Bonfil,-100.069,20.186
+22,002,Pinal de Amoles,-99.624,21.167
+22,003,Arroyo Seco,-99.667,21.433
+22,004,Cadereyta de Montes,-99.664,20.792
+22,005,Colón,-100.08,20.749
+22,006,Corregidora,-100.441,20.478
+22,007,Ezequiel Montes,-99.88,20.653
+22,008,Huimilpan,-100.333,20.419
+22,009,Jalpan de Serra,-99.326,21.384
+22,010,Landa de Matamoros,-99.167,21.282
+22,011,El Marqués,-100.283,20.736
+22,012,Pedro Escobedo,-100.172,20.469
+22,013,Peñamiller,-99.856,21.092
+22,014,Querétaro,-100.486,20.727
+22,015,San Joaquín,-99.491,20.999
+22,016,San Juan del Río,-100.016,20.377
+22,017,Tequisquiapan,-99.948,20.542
+22,018,Tolimán,-99.981,20.914
+23,001,Cozumel,-86.914,20.437
+23,002,Felipe Carrillo Puerto,-88.078,19.734
+23,003,Isla Mujeres,-86.995,21.391
+23,004,Othón P. Blanco,-88.835,18.487
+23,005,Benito Juárez,-86.93,21.071
+23,006,José María Morelos,-88.78,19.704
+23,007,Lázaro Cárdenas,-87.427,21.079
+23,008,Solidaridad,-87.355,20.604
+23,009,Tulum,-87.545,20.144
+23,010,Bacalar,-88.664,18.922
+23,011,Puerto Morelos,-87.085,20.926
+24,001,Ahualulco,-101.199,22.473
+24,002,Alaquines,-99.6,22.082
+24,003,Aquismón,-99.069,21.747
+24,004,Armadillo de los Infante,-100.685,22.262
+24,005,Cárdenas,-99.651,22.009
+24,006,Catorce,-101.056,23.644
+24,007,Cedral,-100.686,23.943
+24,008,Cerritos,-100.298,22.418
+24,009,Cerro de San Pedro,-100.762,22.2
+24,010,Ciudad del Maíz,-99.701,22.431
+24,011,Ciudad Fernández,-100.049,21.987
+24,012,Tancanhuitz,-98.959,21.64
+24,013,Ciudad Valles,-99.074,22.08
+24,014,Coxcatlán,-98.9,21.514
+24,015,Charcas,-101.109,23.272
+24,016,Ebano,-98.447,22.167
+24,017,Guadalcázar,-100.297,22.908
+24,018,Huehuetlán,-98.992,21.517
+24,019,Lagunillas,-99.621,21.599
+24,020,Matehuala,-100.607,23.524
+24,021,Mexquitic de Carmona,-101.179,22.255
+24,022,Moctezuma,-101.143,22.706
+24,023,Rayón,-99.65,21.804
+24,024,Rioverde,-100.248,21.983
+24,025,Salinas,-101.725,22.823
+24,026,San Antonio,-98.878,21.619
+24,027,San Ciro de Acosta,-99.899,21.589
+24,028,San Luis Potosí,-100.926,22.309
+24,029,San Martín Chalchicuautla,-98.672,21.364
+24,030,San Nicolás Tolentino,-100.442,22.149
+24,031,Santa Catarina,-99.389,21.574
+24,032,Santa María del Río,-100.738,21.737
+24,033,Santo Domingo,-101.556,23.413
+24,034,San Vicente Tancuayalab,-98.588,21.812
+24,035,Soledad de Graciano Sánchez,-100.867,22.297
+24,036,Tamasopo,-99.348,21.931
+24,037,Tamazunchale,-98.798,21.245
+24,038,Tampacán,-98.751,21.409
+24,039,Tampamolón Corona,-98.786,21.552
+24,040,Tamuín,-98.694,22.083
+24,041,Tanlajás,-98.821,21.744
+24,042,Tanquián de Escobedo,-98.672,21.611
+24,043,Tierra Nueva,-100.528,21.645
+24,044,Vanegas,-100.948,24.144
+24,045,Venado,-101.086,22.921
+24,046,Villa de Arriaga,-101.213,21.981
+24,047,Villa de Guadalupe,-100.776,23.277
+24,048,Villa de la Paz,-100.757,23.664
+24,049,Villa de Ramos,-101.877,22.915
+24,050,Villa de Reyes,-101.004,21.836
+24,051,Villa Hidalgo,-100.631,22.681
+24,052,Villa Juárez,-100.223,22.298
+24,053,Axtla de Terrazas,-98.878,21.423
+24,054,Xilitla,-99.013,21.395
+24,055,Zaragoza,-100.672,22.038
+24,056,Villa de Arista,-100.798,22.667
+24,057,Matlapa,-98.818,21.332
+24,058,El Naranjo,-99.34,22.451
+25,001,Ahome,-109.201,25.914
+25,002,Angostura,-108.146,25.116
+25,003,Badiraguato,-107.288,25.609
+25,004,Concordia,-105.97,23.423
+25,005,Cosalá,-106.796,24.521
+25,006,Culiacán,-107.266,24.655
+25,007,Choix,-108.327,26.662
+25,008,Elota,-106.882,24.029
+25,009,Escuinapa,-105.697,22.715
+25,010,El Fuerte,-108.645,26.243
+25,011,Guasave,-108.545,25.51
+25,012,Mazatlán,-106.408,23.473
+25,013,Mocorito,-107.824,25.36
+25,014,Rosario,-105.752,23.086
+25,015,Salvador Alvarado,-107.989,25.384
+25,016,San Ignacio,-106.28,23.927
+25,017,Sinaloa,-108.084,26.019
+25,018,Navolato,-107.745,24.726
+26,001,Aconchi,-110.244,29.779
+26,002,Agua Prieta,-109.069,31.042
+26,003,Alamos,-108.921,27.083
+26,004,Altar,-111.896,31.098
+26,005,Arivechi,-109.053,28.858
+26,006,Arizpe,-110.143,30.452
+26,007,Atil,-111.544,30.833
+26,008,Bacadéhuachi,-109.124,29.791
+26,009,Bacanora,-109.394,28.85
+26,010,Bacerac,-108.73,30.249
+26,011,Bacoachi,-110.008,30.673
+26,012,Bácum,-110.104,27.659
+26,013,Banámichi,-110.309,30.06
+26,014,Baviácora,-110.127,29.612
+26,015,Bavispe,-109.066,30.637
+26,016,Benjamín Hill,-111.141,30.157
+26,017,Caborca,-112.602,30.895
+26,018,Cajeme,-109.902,27.71
+26,019,Cananea,-110.229,30.989
+26,020,Carbó,-111.039,29.75
+26,021,La Colorada,-110.34,28.722
+26,022,Cucurpe,-110.628,30.436
+26,023,Cumpas,-109.842,30.065
+26,024,Divisaderos,-109.39,29.625
+26,025,Empalme,-110.662,28.004
+26,026,Etchojoa,-109.698,27.042
+26,027,Fronteras,-109.613,30.804
+26,028,Granados,-109.335,29.749
+26,029,Guaymas,-110.994,28.05
+26,030,Hermosillo,-111.307,28.976
+26,031,Huachinera,-108.921,30.145
+26,032,Huásabas,-109.353,29.969
+26,033,Huatabampo,-109.232,26.617
+26,034,Huépac,-110.266,29.936
+26,035,Imuris,-110.776,30.826
+26,036,Magdalena,-111.135,30.754
+26,037,Mazatán,-110.135,28.937
+26,038,Moctezuma,-109.701,29.75
+26,039,Naco,-109.886,31.185
+26,040,Nácori Chico,-108.898,29.608
+26,041,Nacozari de García,-109.47,30.481
+26,042,Navojoa,-109.396,27.023
+26,043,Nogales,-110.957,31.204
+26,044,Onavas,-109.496,28.456
+26,045,Opodepe,-110.866,30.037
+26,046,Oquitoa,-111.714,30.789
+26,047,Pitiquito,-112.25,30.097
+26,048,Puerto Peñasco,-113.364,31.528
+26,049,Quiriego,-109.382,27.594
+26,050,Rayón,-110.518,29.752
+26,051,Rosario,-109.352,28.046
+26,052,Sahuaripa,-109.011,29.024
+26,053,San Felipe de Jesús,-110.318,29.872
+26,054,San Javier,-109.754,28.616
+26,055,San Luis Río Colorado,-114.263,32.002
+26,056,San Miguel de Horcasitas,-110.797,29.479
+26,057,San Pedro de la Cueva,-109.685,29.276
+26,058,Santa Ana,-111.043,30.46
+26,059,Santa Cruz,-110.59,31.154
+26,060,Sáric,-111.437,31.246
+26,061,Soyopa,-109.633,28.804
+26,062,Suaqui Grande,-109.919,28.38
+26,063,Tepache,-109.526,29.474
+26,064,Trincheras,-111.643,30.284
+26,065,Tubutama,-111.365,30.944
+26,066,Ures,-110.32,29.36
+26,067,Villa Hidalgo,-109.355,30.258
+26,068,Villa Pesqueira,-109.99,29.136
+26,069,Yécora,-108.934,28.416
+26,070,General Plutarco Elías Calles,-112.722,31.719
+26,071,Benito Juárez,-109.857,27.099
+26,072,San Ignacio Río Muerto,-110.388,27.324
+27,001,Balancán,-91.338,17.803
+27,002,Cárdenas,-93.747,18.186
+27,003,Centla,-92.645,18.364
+27,004,Centro,-92.755,18.016
+27,005,Comalcalco,-93.311,18.287
+27,006,Cunduacán,-93.195,18.082
+27,007,Emiliano Zapata,-91.643,17.69
+27,008,Huimanguillo,-93.658,17.751
+27,009,Jalapa,-92.807,17.775
+27,010,Jalpa de Méndez,-93.078,18.241
+27,011,Jonuta,-92.212,18.134
+27,012,Macuspana,-92.414,17.847
+27,013,Nacajuca,-92.956,18.179
+27,014,Paraíso,-93.187,18.364
+27,015,Tacotalpa,-92.716,17.509
+27,016,Teapa,-92.972,17.624
+27,017,Tenosique,-91.312,17.448
+28,001,Abasolo,-98.247,24.123
+28,002,Aldama,-98.05,22.96
+28,003,Altamira,-98.105,22.566
+28,004,Antiguo Morelos,-99.087,22.565
+28,005,Burgos,-98.859,24.927
+28,006,Bustamante,-99.885,23.322
+28,007,Camargo,-98.863,26.18
+28,008,Casas,-98.669,23.548
+28,009,Ciudad Madero,-97.824,22.278
+28,010,Cruillas,-98.491,24.657
+28,011,Gómez Farías,-99.173,22.993
+28,012,González,-98.603,22.795
+28,013,Güémez,-99.002,23.887
+28,014,Guerrero,-99.529,26.92
+28,015,Gustavo Díaz Ordaz,-98.642,26.141
+28,016,Hidalgo,-99.388,24.165
+28,017,Jaumave,-99.427,23.475
+28,018,Jiménez,-98.515,24.212
+28,019,Llera,-98.952,23.302
+28,020,Mainero,-99.556,24.601
+28,021,El Mante,-98.933,22.606
+28,022,Matamoros,-97.494,25.551
+28,023,Méndez,-98.481,25.21
+28,024,Mier,-99.258,26.417
+28,025,Miguel Alemán,-99.081,26.242
+28,026,Miquihuana,-99.792,23.594
+28,027,Nuevo Laredo,-99.684,27.477
+28,028,Nuevo Morelos,-99.206,22.517
+28,029,Ocampo,-99.318,22.843
+28,030,Padilla,-98.813,23.979
+28,031,Palmillas,-99.588,23.268
+28,032,Reynosa,-98.371,25.833
+28,033,Río Bravo,-98.054,25.729
+28,034,San Carlos,-98.96,24.497
+28,035,San Fernando,-97.999,24.874
+28,036,San Nicolás,-98.774,24.622
+28,037,Soto la Marina,-98.037,23.882
+28,038,Tampico,-97.895,22.27
+28,039,Tula,-99.807,22.951
+28,040,Valle Hermoso,-97.835,25.781
+28,041,Victoria,-99.126,23.689
+28,042,Villagrán,-99.313,24.589
+28,043,Xicoténcatl,-98.887,22.986
+29,001,Amaxac de Guerrero,-98.219,19.378
+29,002,Apetatitlán de Antonio Carvajal,-98.191,19.35
+29,003,Atlangatepec,-98.186,19.547
+29,004,Atltzayanca,-97.795,19.413
+29,005,Apizaco,-98.078,19.424
+29,006,Calpulalpan,-98.612,19.552
+29,007,El Carmen Tequexquitla,-97.661,19.34
+29,008,Cuapiaxtla,-97.779,19.338
+29,009,Cuaxomulco,-98.096,19.346
+29,010,Chiautempan,-98.12,19.289
+29,011,Muñoz de Domingo Arenas,-98.221,19.501
+29,012,Españita,-98.424,19.44
+29,013,Huamantla,-97.914,19.322
+29,014,Hueyotlipan,-98.33,19.479
+29,015,Ixtacuixtla de Mariano Matamoros,-98.38,19.347
+29,016,Ixtenco,-97.902,19.259
+29,017,Mazatecochco de José María Morelos,-98.166,19.193
+29,018,Contla de Juan Cuamatzi,-98.146,19.32
+29,019,Tepetitla de Lardizábal,-98.376,19.283
+29,020,Sanctórum de Lázaro Cárdenas,-98.416,19.551
+29,021,Nanacamilpa de Mariano Arista,-98.543,19.508
+29,022,Acuamanala de Miguel Hidalgo,-98.17,19.216
+29,023,Natívitas,-98.338,19.231
+29,024,Panotla,-98.28,19.352
+29,025,San Pablo del Monte,-98.13,19.161
+29,026,Santa Cruz Tlaxcala,-98.14,19.362
+29,027,Tenancingo,-98.188,19.151
+29,028,Teolocholco,-98.079,19.209
+29,029,Tepeyanco,-98.225,19.247
+29,030,Terrenate,-97.915,19.479
+29,031,Tetla de la Solidaridad,-98.085,19.495
+29,032,Tetlatlahuca,-98.287,19.233
+29,033,Tlaxcala,-98.233,19.317
+29,034,Tlaxco,-98.168,19.623
+29,035,Tocatlán,-98.016,19.391
+29,036,Totolac,-98.245,19.338
+29,037,Ziltlaltépec de Trinidad Sánchez Santos,-97.927,19.211
+29,038,Tzompantepec,-98.086,19.384
+29,039,Xaloztoc,-98.042,19.413
+29,040,Xaltocan,-98.245,19.419
+29,041,Papalotla de Xicohténcatl,-98.19,19.171
+29,042,Xicohtzinco,-98.238,19.172
+29,043,Yauhquemehcan,-98.181,19.404
+29,044,Zacatelco,-98.257,19.196
+29,045,Benito Juárez,-98.419,19.597
+29,046,Emiliano Zapata,-97.925,19.565
+29,047,Lázaro Cárdenas,-97.99,19.536
+29,048,La Magdalena Tlaltelulco,-98.192,19.28
+29,049,San Damián Texóloc,-98.308,19.291
+29,050,San Francisco Tetlanohcan,-98.165,19.264
+29,051,San Jerónimo Zacualpan,-98.263,19.246
+29,052,San José Teacalco,-98.053,19.323
+29,053,San Juan Huactzinco,-98.252,19.238
+29,054,San Lorenzo Axocomanitla,-98.264,19.215
+29,055,San Lucas Tecopilco,-98.253,19.488
+29,056,Santa Ana Nopalucan,-98.329,19.293
+29,057,Santa Apolonia Teacalco,-98.315,19.242
+29,058,Santa Catarina Ayometla,-98.216,19.193
+29,059,Santa Cruz Quilehtla,-98.212,19.212
+29,060,Santa Isabel Xiloxoxtla,-98.207,19.263
+30,001,Acajete,-97.042,19.567
+30,002,Acatlán,-96.843,19.688
+30,003,Acayucan,-95.031,18.03
+30,004,Actopan,-96.527,19.562
+30,005,Acula,-95.805,18.563
+30,006,Acultzingo,-97.288,18.71
+30,007,Camarón de Tejeda,-96.552,19.001
+30,008,Alpatláhuac,-97.138,19.1
+30,009,Alto Lucero de Gutiérrez Barrios,-96.559,19.727
+30,010,Altotonga,-97.128,19.766
+30,011,Alvarado,-95.918,18.828
+30,012,Amatitlán,-95.709,18.439
+30,013,Naranjos Amatlán,-97.678,21.308
+30,014,Amatlán de los Reyes,-96.868,18.873
+30,015,Angel R. Cabada,-95.387,18.593
+30,016,La Antigua,-96.319,19.319
+30,017,Apazapan,-96.604,19.341
+30,018,Aquila,-97.323,18.788
+30,019,Astacinga,-97.107,18.556
+30,020,Atlahuilco,-97.096,18.685
+30,021,Atoyac,-96.799,18.925
+30,022,Atzacan,-97.078,18.934
+30,023,Atzalan,-97.09,19.904
+30,024,Tlaltetela,-96.933,19.284
+30,025,Ayahualulco,-97.189,19.399
+30,026,Banderilla,-96.935,19.589
+30,027,Benito Juárez,-98.182,20.817
+30,028,Boca del Río,-96.112,19.113
+30,029,Calcahualco,-97.227,19.101
+30,030,Camerino Z. Mendoza,-97.16,18.789
+30,031,Carrillo Puerto,-96.582,18.823
+30,032,Catemaco,-95.013,18.433
+30,033,Cazones de Herrera,-97.301,20.709
+30,034,Cerro Azul,-97.776,21.186
+30,035,Citlaltépetl,-97.883,21.336
+30,036,Coacoatzintla,-96.954,19.681
+30,037,Coahuitlán,-97.712,20.268
+30,038,Coatepec,-96.929,19.444
+30,039,Coatzacoalcos,-94.386,18.132
+30,040,Coatzintla,-97.543,20.428
+30,041,Coetzala,-96.917,18.775
+30,042,Colipa,-96.708,19.936
+30,043,Comapa,-96.688,19.143
+30,044,Córdoba,-96.928,18.923
+30,045,Cosamaloapan de Carpio,-95.988,18.28
+30,046,Cosautlán de Carvajal,-96.969,19.33
+30,047,Coscomatepec,-97.095,19.06
+30,048,Cosoleacaque,-94.618,18.007
+30,049,Cotaxtla,-96.355,18.856
+30,050,Coxquihui,-97.554,20.213
+30,051,Coyutla,-97.627,20.332
+30,052,Cuichapa,-96.833,18.771
+30,053,Cuitláhuac,-96.725,18.794
+30,054,Chacaltianguis,-95.785,18.21
+30,055,Chalma,-98.384,21.209
+30,056,Chiconamel,-98.358,21.17
+30,057,Chiconquiaco,-96.774,19.758
+30,058,Chicontepec,-98.063,21.009
+30,059,Chinameca,-94.705,18.06
+30,060,Chinampa de Gorostiza,-97.661,21.377
+30,061,Las Choapas,-93.899,17.556
+30,062,Chocamán,-97.036,19.001
+30,063,Chontla,-98.011,21.427
+30,064,Chumatlán,-97.587,20.222
+30,065,Emiliano Zapata,-96.796,19.46
+30,066,Espinal,-97.431,20.253
+30,067,Filomeno Mata,-97.716,20.215
+30,068,Fortín,-96.997,18.896
+30,069,Gutiérrez Zamora,-97.103,20.451
+30,070,Hidalgotitlán,-94.606,17.581
+30,071,Huatusco,-96.97,19.149
+30,072,Huayacocotla,-98.485,20.525
+30,073,Hueyapan de Ocampo,-95.183,18.2
+30,074,Huiloapan de Cuauhtémoc,-97.135,18.816
+30,075,Ignacio de la Llave,-95.973,18.657
+30,076,Ilamatlán,-98.427,20.764
+30,077,Isla,-95.584,18.121
+30,078,Ixcatepec,-98.051,21.25
+30,079,Ixhuacán de los Reyes,-97.085,19.373
+30,080,Ixhuatlán del Café,-96.928,19.028
+30,081,Ixhuatlancillo,-97.167,18.893
+30,082,Ixhuatlán del Sureste,-94.399,17.984
+30,083,Ixhuatlán de Madero,-98.02,20.705
+30,084,Ixmatlahuacan,-95.922,18.5
+30,085,Ixtaczoquitlán,-97.027,18.851
+30,086,Jalacingo,-97.291,19.774
+30,087,Xalapa,-96.905,19.543
+30,088,Jalcomulco,-96.753,19.336
+30,089,Jáltipan,-94.677,17.859
+30,090,Jamapa,-96.261,18.99
+30,091,Jesús Carranza,-94.915,17.394
+30,092,Xico,-97.07,19.448
+30,093,Jilotepec,-96.904,19.61
+30,094,Juan Rodríguez Clara,-95.346,17.968
+30,095,Juchique de Ferrer,-96.654,19.823
+30,096,Landero y Coss,-96.857,19.743
+30,097,Lerdo de Tejada,-95.49,18.659
+30,098,Magdalena,-97.049,18.769
+30,099,Maltrata,-97.267,18.844
+30,100,Manlio Fabio Altamirano,-96.319,19.086
+30,101,Mariano Escobedo,-97.217,18.928
+30,102,Martínez de la Torre,-97.055,20.121
+30,103,Mecatlán,-97.666,20.21
+30,104,Mecayapan,-94.857,18.496
+30,105,Medellín de Bravo,-96.135,18.99
+30,106,Miahuatlán,-96.883,19.732
+30,107,Las Minas,-97.156,19.704
+30,108,Minatitlán,-94.387,17.705
+30,109,Misantla,-96.86,19.958
+30,110,Mixtla de Altamirano,-96.977,18.602
+30,111,Moloacán,-94.278,17.992
+30,112,Naolinco,-96.856,19.64
+30,113,Naranjal,-96.95,18.797
+30,114,Nautla,-96.797,20.123
+30,115,Nogales,-97.201,18.835
+30,116,Oluta,-94.904,17.897
+30,117,Omealca,-96.69,18.706
+30,118,Orizaba,-97.112,18.859
+30,119,Otatitlán,-96.04,18.172
+30,120,Oteapan,-94.672,17.988
+30,121,Ozuluama de Mascareñas,-97.843,21.695
+30,122,Pajapan,-94.661,18.218
+30,123,Pánuco,-98.234,22.08
+30,124,Papantla,-97.317,20.417
+30,125,Paso del Macho,-96.641,18.947
+30,126,Paso de Ovejas,-96.436,19.257
+30,127,La Perla,-97.188,18.984
+30,128,Perote,-97.271,19.51
+30,129,Platón Sánchez,-98.421,21.299
+30,130,Playa Vicente,-95.66,17.757
+30,131,Poza Rica de Hidalgo,-97.444,20.539
+30,132,Las Vigas de Ramírez,-97.097,19.618
+30,133,Pueblo Viejo,-97.902,22.165
+30,134,Puente Nacional,-96.536,19.311
+30,135,Rafael Delgado,-97.122,18.797
+30,136,Rafael Lucio,-96.983,19.599
+30,137,Los Reyes,-97.042,18.671
+30,138,Río Blanco,-97.15,18.845
+30,139,Saltabarranca,-95.523,18.546
+30,140,San Andrés Tenejapan,-97.097,18.772
+30,141,San Andrés Tuxtla,-95.198,18.459
+30,142,San Juan Evangelista,-95.229,17.764
+30,143,Santiago Tuxtla,-95.403,18.405
+30,144,Sayula de Alemán,-94.951,17.745
+30,145,Soconusco,-94.81,18.005
+30,146,Sochiapa,-96.923,19.171
+30,147,Soledad Atzompa,-97.183,18.706
+30,148,Soledad de Doblado,-96.481,19.061
+30,149,Soteapan,-94.918,18.233
+30,150,Tamalín,-97.633,21.506
+30,151,Tamiahua,-97.497,21.341
+30,152,Tampico Alto,-97.636,21.853
+30,153,Tancoco,-97.8,21.268
+30,154,Tantima,-97.855,21.415
+30,155,Tantoyuca,-98.194,21.391
+30,156,Tatatila,-97.079,19.713
+30,157,Castillo de Teayo,-97.674,20.732
+30,158,Tecolutla,-96.995,20.42
+30,159,Tehuipango,-97.063,18.52
+30,160,Álamo Temapache,-97.745,20.99
+30,161,Tempoal,-98.425,21.552
+30,162,Tenampa,-96.843,19.258
+30,163,Tenochtitlán,-96.941,19.826
+30,164,Teocelo,-96.952,19.374
+30,165,Tepatlaxco,-96.849,19.048
+30,166,Tepetlán,-96.783,19.664
+30,167,Tepetzintla,-97.859,21.151
+30,168,Tequila,-96.999,18.749
+30,169,José Azueta,-95.712,18.139
+30,170,Texcatepec,-98.301,20.621
+30,171,Texhuacán,-97.031,18.616
+30,172,Texistepec,-94.817,17.779
+30,173,Tezonapa,-96.781,18.559
+30,174,Tierra Blanca,-96.209,18.521
+30,175,Tihuatlán,-97.492,20.675
+30,176,Tlacojalpan,-95.933,18.194
+30,177,Tlacolulan,-97.015,19.701
+30,178,Tlacotalpan,-95.627,18.523
+30,179,Tlacotepec de Mejía,-96.782,19.183
+30,180,Tlachichilco,-98.17,20.616
+30,181,Tlalixcoyan,-96.188,18.778
+30,182,Tlalnelhuayocan,-96.992,19.543
+30,183,Tlapacoyan,-97.16,20.022
+30,184,Tlaquilpa,-97.105,18.612
+30,185,Tlilapan,-97.103,18.794
+30,186,Tomatlán,-96.99,19.019
+30,187,Tonayán,-96.938,19.722
+30,188,Totutla,-96.936,19.235
+30,189,Tuxpan,-97.404,20.933
+30,190,Tuxtilla,-95.865,18.19
+30,191,Ursulo Galván,-96.398,19.446
+30,192,Vega de Alatorre,-96.718,19.996
+30,193,Veracruz,-96.213,19.184
+30,194,Villa Aldama,-97.196,19.651
+30,195,Xoxocotla,-97.178,18.631
+30,196,Yanga,-96.79,18.822
+30,197,Yecuatla,-96.774,19.847
+30,198,Zacualpan,-98.357,20.505
+30,199,Zaragoza,-94.64,17.948
+30,200,Zentla,-96.784,19.077
+30,201,Zongolica,-96.947,18.654
+30,202,Zontecomatlán de López y Fuentes,-98.306,20.736
+30,203,Zozocolco de Hidalgo,-97.557,20.127
+30,204,Agua Dulce,-94.164,18.093
+30,205,El Higo,-98.385,21.765
+30,206,Nanchital de Lázaro Cárdenas del Río,-94.38,18.064
+30,207,Tres Valles,-96.17,18.292
+30,208,Carlos A. Carrillo,-95.716,18.327
+30,209,Tatahuicapan de Juárez,-94.761,18.348
+30,210,Uxpanapa,-94.283,17.305
+30,211,San Rafael,-96.917,20.214
+30,212,Santiago Sochiapan,-95.642,17.633
+31,001,Abalá,-89.653,20.659
+31,002,Acanceh,-89.467,20.822
+31,003,Akil,-89.344,20.259
+31,004,Baca,-89.398,21.133
+31,005,Bokobá,-89.173,20.995
+31,006,Buctzotz,-88.658,21.211
+31,007,Cacalchén,-89.246,20.983
+31,008,Calotmul,-88.144,21.002
+31,009,Cansahcab,-89.07,21.166
+31,010,Cantamayec,-89.062,20.415
+31,011,Celestún,-90.297,20.928
+31,012,Cenotillo,-88.601,21.033
+31,013,Conkal,-89.53,21.076
+31,014,Cuncunul,-88.315,20.614
+31,015,Cuzamá,-89.355,20.713
+31,016,Chacsinkín,-89.014,20.21
+31,017,Chankom,-88.577,20.461
+31,018,Chapab,-89.5,20.501
+31,019,Chemax,-87.861,20.738
+31,020,Chicxulub Pueblo,-89.525,21.153
+31,021,Chichimilá,-88.18,20.467
+31,022,Chikindzonot,-88.497,20.243
+31,023,Chocholá,-89.873,20.735
+31,024,Chumayel,-89.278,20.47
+31,025,Dzán,-89.473,20.401
+31,026,Dzemul,-89.329,21.253
+31,027,Dzidzantún,-89.039,21.293
+31,028,Dzilam de Bravo,-88.651,21.436
+31,029,Dzilam González,-88.799,21.327
+31,030,Dzitás,-88.527,20.834
+31,031,Dzoncauich,-88.826,21.091
+31,032,Espita,-88.364,21.008
+31,033,Halachó,-90.277,20.591
+31,034,Hocabá,-89.264,20.809
+31,035,Hoctún,-89.183,20.89
+31,036,Homún,-89.241,20.669
+31,037,Huhí,-89.136,20.689
+31,038,Hunucmá,-89.99,21.082
+31,039,Ixil,-89.477,21.232
+31,040,Izamal,-89.103,20.897
+31,041,Kanasín,-89.539,20.916
+31,042,Kantunil,-88.963,20.75
+31,043,Kaua,-88.412,20.594
+31,044,Kinchil,-90.102,20.851
+31,045,Kopomá,-89.899,20.643
+31,046,Mama,-89.383,20.51
+31,047,Maní,-89.374,20.39
+31,048,Maxcanú,-90.073,20.603
+31,049,Mayapán,-89.191,20.493
+31,050,Mérida,-89.665,20.948
+31,051,Mocochá,-89.443,21.144
+31,052,Motul,-89.279,21.16
+31,053,Muna,-89.732,20.461
+31,054,Muxupip,-89.325,21.055
+31,055,Opichén,-89.845,20.551
+31,056,Oxkutzcab,-89.576,20.147
+31,057,Panabá,-88.304,21.347
+31,058,Peto,-88.83,20.049
+31,059,Progreso,-89.666,21.243
+31,060,Quintana Roo,-88.619,20.837
+31,061,Río Lagartos,-88.133,21.519
+31,062,Sacalum,-89.611,20.506
+31,063,Samahil,-89.893,20.848
+31,064,Sanahcat,-89.203,20.759
+31,065,San Felipe,-88.298,21.5
+31,066,Santa Elena,-89.732,20.256
+31,067,Seyé,-89.355,20.847
+31,068,Sinanché,-89.197,21.27
+31,069,Sotuta,-88.958,20.614
+31,070,Sucilá,-88.382,21.215
+31,071,Sudzal,-88.814,20.777
+31,072,Suma,-89.159,21.11
+31,073,Tahdziú,-88.89,20.241
+31,074,Tahmek,-89.273,20.897
+31,075,Teabo,-89.218,20.384
+31,076,Tecoh,-89.441,20.663
+31,077,Tekal de Venegas,-88.872,21.023
+31,078,Tekantó,-89.096,21.006
+31,079,Tekax,-89.332,19.989
+31,080,Tekit,-89.284,20.569
+31,081,Tekom,-88.392,20.506
+31,082,Telchac Pueblo,-89.255,21.221
+31,083,Telchac Puerto,-89.273,21.313
+31,084,Temax,-88.89,21.172
+31,085,Temozón,-88.077,20.898
+31,086,Tepakán,-89.016,21.066
+31,087,Tetiz,-90.049,20.959
+31,088,Teya,-89.078,21.062
+31,089,Ticul,-89.607,20.373
+31,090,Timucuy,-89.575,20.747
+31,091,Tinum,-88.46,20.735
+31,092,Tixcacalcupul,-88.32,20.411
+31,093,Tixkokob,-89.355,20.974
+31,094,Tixmehuac,-89.091,20.248
+31,095,Tixpéhual,-89.444,20.958
+31,096,Tizimín,-87.845,21.261
+31,097,Tunkás,-88.759,20.904
+31,098,Tzucacab,-89.01,19.913
+31,099,Uayma,-88.325,20.781
+31,100,Ucú,-89.78,21.088
+31,101,Umán,-89.779,20.85
+31,102,Valladolid,-88.087,20.621
+31,103,Xocchel,-89.125,20.799
+31,104,Yaxcabá,-88.787,20.493
+31,105,Yaxkukul,-89.447,21.056
+31,106,Yobaín,-89.121,21.285
+32,001,Apozol,-103.078,21.463
+32,002,Apulco,-102.676,21.456
+32,003,Atolinga,-103.465,21.766
+32,004,Benito Juárez,-103.59,21.491
+32,005,Calera,-102.856,22.978
+32,006,Cañitas de Felipe Pescador,-102.718,23.576
+32,007,Concepción del Oro,-101.187,24.449
+32,008,Cuauhtémoc,-102.353,22.461
+32,009,Chalchihuites,-103.942,23.443
+32,010,Fresnillo,-103.015,23.225
+32,011,Trinidad García de la Cadena,-103.494,21.223
+32,012,Genaro Codina,-102.585,22.458
+32,013,General Enrique Estrada,-102.793,23.015
+32,014,General Francisco R. Murguía,-102.761,24.129
+32,015,El Plateado de Joaquín Amaro,-103.065,22.004
+32,016,General Pánfilo Natera,-102.097,22.703
+32,017,Guadalupe,-102.451,22.782
+32,018,Huanusco,-102.931,21.768
+32,019,Jalpa,-102.996,21.631
+32,020,Jerez,-103.001,22.71
+32,021,Jiménez del Teul,-103.966,23.148
+32,022,Juan Aldama,-103.307,24.255
+32,023,Juchipila,-103.126,21.378
+32,024,Loreto,-101.913,22.274
+32,025,Luis Moya,-102.254,22.435
+32,026,Mazapil,-101.979,24.382
+32,027,Melchor Ocampo,-101.977,24.9
+32,028,Mezquital del Oro,-103.36,21.193
+32,029,Miguel Auza,-103.464,24.161
+32,030,Momax,-103.238,21.945
+32,031,Monte Escobedo,-103.472,22.38
+32,032,Morelos,-102.683,22.855
+32,033,Moyahua de Estrada,-103.189,21.196
+32,034,Nochistlán de Mejía,-102.827,21.436
+32,035,Noria de Ángeles,-101.955,22.399
+32,036,Ojocaliente,-102.232,22.565
+32,037,Pánuco,-102.475,22.978
+32,038,Pinos,-101.604,22.274
+32,039,Río Grande,-103.049,23.812
+32,040,Sain Alto,-103.22,23.58
+32,041,El Salvador,-100.878,24.434
+32,042,Sombrerete,-103.646,23.575
+32,043,Susticacán,-103.193,22.63
+32,044,Tabasco,-102.925,21.94
+32,045,Tepechitlán,-103.365,21.615
+32,046,Tepetongo,-103.158,22.423
+32,047,Teúl de González Ortega,-103.404,21.352
+32,048,Tlaltenango de Sánchez Román,-103.245,21.774
+32,049,Valparaíso,-103.526,22.667
+32,050,Vetagrande,-102.445,22.871
+32,051,Villa de Cos,-102.117,23.53
+32,052,Villa García,-101.902,22.125
+32,053,Villa González Ortega,-101.939,22.544
+32,054,Villa Hidalgo,-101.722,22.407
+32,055,Villanueva,-102.844,22.335
+32,056,Zacatecas,-102.668,22.73
+32,057,Trancoso,-102.322,22.757
+32,058,Santa María de la Paz,-103.37,21.511
