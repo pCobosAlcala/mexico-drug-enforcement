@@ -114,7 +114,6 @@ f1,fentanyl,2020,Army + navy + federal police,467.728,"",""
 f1,fentanyl,2021,Army + navy + federal police,1152.157,"",""
 f1,fentanyl,2022,Army + navy + federal police,1442.118,"",""
 f1,fentanyl,2023,Army + navy + federal police,1710.801,"",""
-f1,fentanyl,2024,Army + navy + federal police,468.712,"",""
 f1,heroin,2015,Army + navy + federal police,541.747,"",""
 f1,heroin,2016,Army + navy + federal police,531.811,"",""
 f1,heroin,2018,Army + navy + federal police,620.13,"",""
@@ -149,7 +148,6 @@ f1,fentanyl,2020,Those three + FGR,791.548,"",""
 f1,fentanyl,2021,Those three + FGR,1949.12,"",""
 f1,fentanyl,2022,Those three + FGR,2190.118,"",""
 f1,fentanyl,2023,Those three + FGR,2908.821,"",""
-f1,fentanyl,2024,Those three + FGR,955.722,"",""
 f1,heroin,2015,Those three + FGR,1209.547,"",""
 f1,heroin,2016,Those three + FGR,1000.547,"",""
 f1,heroin,2018,Those three + FGR,1111.942,"",""
@@ -426,7 +424,6 @@ f4,fentanyl,2020,"kg, army",418.8,"",""
 f4,fentanyl,2021,"kg, army",984.099,"",""
 f4,fentanyl,2022,"kg, army",1371.005,"",""
 f4,fentanyl,2023,"kg, army",1499.191,"",""
-f4,fentanyl,2024,"kg, army",340.797,"",""
 f4,fentanyl,2015,"kg, FGR",31.51,"",""
 f4,fentanyl,2016,"kg, FGR",11.602,"",""
 f4,fentanyl,2017,"kg, FGR",6.689,"",""
@@ -468,10 +465,10 @@ f5,cocaine,10,"used, agrees",0.2,Army,Yearly public sheets
 f5,cocaine,25,"agrees, adds no years",0,Army,Municipal extract
 f5,cocaine,29,"agrees, adds no years",0.1,Army,President's report
 f5,cocaine,25,"agrees, adds no years",0,Army,"Compiled file, SEDENA column"
-f5,fentanyl,9,"used, agrees",0,Army,GI-TOC tables
+f5,fentanyl,8,"used, agrees",0,Army,GI-TOC tables
 f5,fentanyl,10,"used, agrees",0,Army,Municipal extract
 f5,fentanyl,8,"agrees, adds no years",0,Army,Fentanyl request (InSight Crime)
-f5,fentanyl,11,"agrees, adds no years",0,Army,"Compiled file, SEDENA column"
+f5,fentanyl,10,"agrees, adds no years",0,Army,"Compiled file, SEDENA column"
 f5,heroin,30,"used, agrees",0,Army,GI-TOC tables
 f5,heroin,10,"used, agrees",0.4,Army,Yearly public sheets
 f5,heroin,25,"agrees, adds no years",0,Army,Municipal extract
@@ -605,7 +602,7 @@ f1m,heroin,,r_fgr,1,"",""
 f1m,marijuana,,r_fgr,1,"",""
 f1m,meth,,r_fgr,0.25,"",""
 f1m,cocaine,,years_seiz,8,"",""
-f1m,fentanyl,,years_seiz,5,"",""
+f1m,fentanyl,,years_seiz,4,"",""
 f1m,heroin,,years_seiz,6,"",""
 f1m,marijuana,,years_seiz,9,"",""
 f1m,meth,,years_seiz,7,"",""
@@ -615,12 +612,12 @@ f1m,heroin,,seiz_within25,3,"",""
 f1m,marijuana,,seiz_within25,5,"",""
 f1m,meth,,seiz_within25,4,"",""
 f1m,cocaine,,r_seiz,0.85,"",""
-f1m,fentanyl,,r_seiz,0.83,"",""
+f1m,fentanyl,,r_seiz,0.86,"",""
 f1m,heroin,,r_seiz,0.87,"",""
 f1m,marijuana,,r_seiz,0.99,"",""
 f1m,meth,,r_seiz,0.51,"",""
 f1m,cocaine,,years_all,8,"",""
-f1m,fentanyl,,years_all,5,"",""
+f1m,fentanyl,,years_all,4,"",""
 f1m,heroin,,years_all,6,"",""
 f1m,marijuana,,years_all,9,"",""
 f1m,meth,,years_all,7,"",""
@@ -637,9 +634,9 @@ f5m,"",,within 25%,11,fgr,""
 f5m,"",,within 5%,7,fgr,""
 f5m,"",,more than 25%,13,fgr,""
 f5m,"",,same (within 1%),4,fgr,""
-f5m,"",,same (within 1%),339,sedena,""
+f5m,"",,same (within 1%),338,sedena,""
 f5m,"",,within 5%,35,sedena,""
-f5m,"",,within 25%,35,sedena,""
+f5m,"",,within 25%,34,sedena,""
 f5m,"",,more than 25%,43,sedena,""
 f5m,"",,more than 25%,14,semar,""
 f5m,"",,within 25%,13,semar,""
@@ -648,3 +645,193 @@ f5m,"",,within 5%,3,semar,""
 f5m,"",,within 25%,10,pfgn,""
 f5m,"",,more than 25%,19,pfgn,""
 f5m,"",,same (within 1%),50,pfgn,""
+f2r,cocaine,,2016 to 2018,607.04,Center,kg
+f2r,cocaine,,2022 to 2024,1023.87666666667,Center,kg
+f2r,heroin,,2016 to 2018,19.2593333333333,Center,kg
+f2r,marijuana,,2016 to 2018,20881.845,Center,kg
+f2r,marijuana,,2022 to 2024,5381.21333333333,Center,kg
+f2r,meth,,2016 to 2018,742.537,Center,kg
+f2r,meth,,2022 to 2024,453.81,Center,kg
+f2r,cocaine,,2016 to 2018,2640.83233333333,North border,kg
+f2r,cocaine,,2022 to 2024,1560.81333333333,North border,kg
+f2r,fentanyl,,2022 to 2024,596.266666666667,North border,kg
+f2r,heroin,,2016 to 2018,378.245333333333,North border,kg
+f2r,heroin,,2022 to 2024,110.986666666667,North border,kg
+f2r,marijuana,,2016 to 2018,240470.210666667,North border,kg
+f2r,marijuana,,2022 to 2024,34270.4833333333,North border,kg
+f2r,meth,,2016 to 2018,8522.35533333333,North border,kg
+f2r,meth,,2022 to 2024,11537.6366666667,North border,kg
+f2r,cocaine,,2016 to 2018,5703.94433333333,Pacific,kg
+f2r,cocaine,,2022 to 2024,24519.6333333333,Pacific,kg
+f2r,heroin,,2016 to 2018,22.7073333333333,Pacific,kg
+f2r,marijuana,,2016 to 2018,234672.895666667,Pacific,kg
+f2r,marijuana,,2022 to 2024,20321.6566666667,Pacific,kg
+f2r,meth,,2016 to 2018,9868.079,Pacific,kg
+f2r,meth,,2022 to 2024,6102.70666666667,Pacific,kg
+f2r,cocaine,,2016 to 2018,1050.59333333333,Gulf and Southeast,kg
+f2r,cocaine,,2022 to 2024,1146.97666666667,Gulf and Southeast,kg
+f2r,marijuana,,2016 to 2018,5618.2,Gulf and Southeast,kg
+f2r,marijuana,,2022 to 2024,8637.17333333333,Gulf and Southeast,kg
+f2r,meth,,2016 to 2018,4.542,Gulf and Southeast,kg
+f2r,meth,,2022 to 2024,259.963333333333,Gulf and Southeast,kg
+f2r,cocaine,,2016 to 2018,3841.67866666667,South,kg
+f2r,cocaine,,2022 to 2024,5183.98333333333,South,kg
+f2r,heroin,,2016 to 2018,1.22733333333333,South,kg
+f2r,heroin,,2022 to 2024,0.00666666666666667,South,kg
+f2r,marijuana,,2016 to 2018,3973.64733333333,South,kg
+f2r,marijuana,,2022 to 2024,1982.58333333333,South,kg
+f2r,meth,,2016 to 2018,0.928333333333333,South,kg
+f2r,meth,,2022 to 2024,478.46,South,kg
+f2r,fentanyl,,2022 to 2024,9.27333333333333,Center,kg
+f2r,heroin,,2022 to 2024,3.29,Center,kg
+f2r,heroin,,2022 to 2024,7.83,Pacific,kg
+f2r,fentanyl,,2022 to 2024,205.47,Pacific,kg
+f2r,heroin,,2016 to 2018,5.47733333333333,Gulf and Southeast,kg
+f2r,cocaine,,2016 to 2018,4.38483178355835,Center,share
+f2r,cocaine,,2022 to 2024,3.06226406535611,Center,share
+f2r,heroin,,2016 to 2018,4.51126293187585,Center,share
+f2r,marijuana,,2016 to 2018,4.12997452914269,Center,share
+f2r,marijuana,,2022 to 2024,7.62285913360855,Center,share
+f2r,meth,,2016 to 2018,3.87981954295304,Center,share
+f2r,meth,,2022 to 2024,2.40970743426329,Center,share
+f2r,cocaine,,2016 to 2018,19.0755231125602,North border,share
+f2r,cocaine,,2022 to 2024,4.66816242522246,North border,share
+f2r,fentanyl,,2022 to 2024,73.5214937752514,North border,share
+f2r,heroin,,2016 to 2018,88.5993363263713,North border,share
+f2r,heroin,,2022 to 2024,90.8882458917945,North border,share
+f2r,marijuana,,2016 to 2018,47.5597747742553,North border,share
+f2r,marijuana,,2022 to 2024,48.5464988485893,North border,share
+f2r,meth,,2016 to 2018,44.5300379297688,North border,share
+f2r,meth,,2022 to 2024,61.2642490238103,North border,share
+f2r,cocaine,,2016 to 2018,41.2012987685285,Pacific,share
+f2r,cocaine,,2022 to 2024,73.3346061072211,Pacific,share
+f2r,heroin,,2016 to 2018,5.31891469841889,Pacific,share
+f2r,marijuana,,2016 to 2018,46.4131920231901,Pacific,share
+f2r,marijuana,,2022 to 2024,28.7870256270997,Pacific,share
+f2r,meth,,2016 to 2018,51.561559566196,Pacific,share
+f2r,meth,,2022 to 2024,32.4050541499632,Pacific,share
+f2r,cocaine,,2016 to 2018,7.58875039469313,Gulf and Southeast,share
+f2r,cocaine,,2022 to 2024,3.43043800536061,Gulf and Southeast,share
+f2r,marijuana,,2016 to 2018,1.1111577018041,Gulf and Southeast,share
+f2r,marijuana,,2022 to 2024,12.2351506164459,Gulf and Southeast,share
+f2r,meth,,2016 to 2018,0.0237323397542381,Gulf and Southeast,share
+f2r,meth,,2022 to 2024,1.38039174317269,Gulf and Southeast,share
+f2r,cocaine,,2016 to 2018,27.7495959406597,South,share
+f2r,cocaine,,2022 to 2024,15.5045293968398,South,share
+f2r,heroin,,2016 to 2018,0.287487800117119,South,share
+f2r,heroin,,2022 to 2024,0.00545940929191462,South,share
+f2r,marijuana,,2016 to 2018,0.78590097160775,South,share
+f2r,marijuana,,2022 to 2024,2.80846577425663,South,share
+f2r,meth,,2016 to 2018,0.00485062132801652,South,share
+f2r,meth,,2022 to 2024,2.54059764879049,South,share
+f2r,fentanyl,,2022 to 2024,1.14343020842324,Center,share
+f2r,heroin,,2022 to 2024,2.69421848555986,Center,share
+f2r,heroin,,2022 to 2024,6.41207621335371,Pacific,share
+f2r,fentanyl,,2022 to 2024,25.3350760163253,Pacific,share
+f2r,heroin,,2016 to 2018,1.28299824321686,Gulf and Southeast,share
+f2s,cocaine,,rise,821.526,16,8272
+f2s,cocaine,,rise,3497.976,12,10603
+f2s,cocaine,,rise,210.690666666667,25,2483
+f2s,cocaine,,rise,2970.15166666667,07,4472
+f2s,marijuana,,rise,849.934333333333,30,6015
+f2s,marijuana,,rise,5535.21966666667,16,6547
+f2s,marijuana,,rise,133.207333333333,06,1028
+f2s,marijuana,,rise,213.044,27,854
+f2s,meth,,rise,5422.54133333333,02,6900
+f2s,meth,,rise,2934.508,26,4086
+f2s,meth,,rise,0.31,20,475
+f2s,meth,,rise,3.43133333333333,06,340
+f2s,fentanyl,,rise,0,02,345
+f2s,fentanyl,,rise,0,25,205
+f2s,fentanyl,,rise,0,26,184
+f2s,fentanyl,,rise,0,08,56
+f2s,heroin,,rise,0.425333333333333,08,8
+f2s,heroin,,rise,0.514,19,3
+f2s,heroin,,rise,0.042,16,1
+f2s,heroin,,rise,0.271666666666667,14,0
+f2s,marijuana,,fall,108690.600666667,25,4795
+f2s,marijuana,,fall,61307.821,10,988
+f2s,marijuana,,fall,58932.9146666667,26,3980
+f2s,marijuana,,fall,53202.7213333333,28,3915
+f2s,meth,,fall,6930.18166666667,25,5231
+f2s,meth,,fall,1466.81366666667,10,247
+f2s,meth,,fall,699.813,03,3
+f2s,meth,,fall,487.296333333333,22,13
+f2s,cocaine,,fall,1188.783,26,668
+f2s,cocaine,,fall,706.568,28,238
+f2s,cocaine,,fall,356.678333333333,30,82
+f2s,cocaine,,fall,316.180333333333,09,54
+f2s,heroin,,fall,213.588666666667,02,42
+f2s,heroin,,fall,146.838333333333,26,57
+f2s,heroin,,fall,13.4203333333333,28,1
+f2s,heroin,,fall,8.213,03,0
+f2s,fentanyl,,fall,0,09,0
+f2s,fentanyl,,fall,0,18,1
+f2s,fentanyl,,fall,0,28,3
+f2s,fentanyl,,fall,0,19,8
+f5e,"",,within 25%,16,"Peña Nieto, 2013 to 2018",All agencies
+f5e,"",,same (within 1%),126,"Peña Nieto, 2013 to 2018",All agencies
+f5e,"",,within 5%,25,"Peña Nieto, 2013 to 2018",All agencies
+f5e,"",,within 25%,54,"López Obrador, 2019 to 2024",All agencies
+f5e,"",,same (within 1%),55,"López Obrador, 2019 to 2024",All agencies
+f5e,"",,more than 25%,51,"López Obrador, 2019 to 2024",All agencies
+f5e,"",,within 5%,22,"López Obrador, 2019 to 2024",All agencies
+f5e,"",,more than 25%,18,"Peña Nieto, 2013 to 2018",All agencies
+f5e,"",,same (within 1%),119,1990 to 2006,All agencies
+f5e,"",,same (within 1%),101,"Calderón, 2007 to 2012",All agencies
+f5e,"",,within 5%,1,1990 to 2006,All agencies
+f5e,"",,within 5%,3,"Calderón, 2007 to 2012",All agencies
+f5e,"",,within 25%,6,"Calderón, 2007 to 2012",All agencies
+f5e,"",,more than 25%,12,1990 to 2006,All agencies
+f5e,"",,more than 25%,10,"Calderón, 2007 to 2012",All agencies
+f5e,"",,within 25%,15,"Peña Nieto, 2013 to 2018",Without the army
+f5e,"",,same (within 1%),31,"Peña Nieto, 2013 to 2018",Without the army
+f5e,"",,within 5%,8,"Peña Nieto, 2013 to 2018",Without the army
+f5e,"",,within 25%,22,"López Obrador, 2019 to 2024",Without the army
+f5e,"",,same (within 1%),7,"López Obrador, 2019 to 2024",Without the army
+f5e,"",,more than 25%,37,"López Obrador, 2019 to 2024",Without the army
+f5e,"",,within 5%,6,"López Obrador, 2019 to 2024",Without the army
+f5e,"",,more than 25%,7,"Peña Nieto, 2013 to 2018",Without the army
+f5e,"",,more than 25%,4,"Calderón, 2007 to 2012",Without the army
+f5e,"",,within 25%,5,"Calderón, 2007 to 2012",Without the army
+f5e,"",,same (within 1%),25,"Calderón, 2007 to 2012",Without the army
+f5e,"",,within 5%,2,"Calderón, 2007 to 2012",Without the army
+f4o,meth,2016,Army,1027,"",""
+f4o,meth,2018,Army,440,"",""
+f4o,meth,2019,Army,18837,"",""
+f4o,meth,2020,Army,853,"",""
+f4o,meth,2021,Army,1402,"",""
+f4o,meth,2022,Army,3303,"",""
+f4o,meth,2023,Army,310,"",""
+f4o,meth,2024,Army,279,"",""
+f4o,mdma,2016,FGR,3094,"",""
+f4o,mdma,2017,FGR,85,"",""
+f4o,mdma,2018,FGR,228,"",""
+f4o,mdma,2019,FGR,1774,"",""
+f4o,mdma,2022,FGR,265,"",""
+f4o,mdma,2023,FGR,2490,"",""
+f4o,mdma,2024,FGR,1919,"",""
+f4o,psychotropics,2000,President's report,3418369,"",""
+f4o,psychotropics,2001,President's report,8350246,"",""
+f4o,psychotropics,2002,President's report,5343064,"",""
+f4o,psychotropics,2003,President's report,8414323,"",""
+f4o,psychotropics,2004,President's report,21631745,"",""
+f4o,psychotropics,2005,President's report,11360933,"",""
+f4o,psychotropics,2006,President's report,3364815,"",""
+f4o,psychotropics,2007,President's report,2657002,"",""
+f4o,psychotropics,2008,President's report,31848106,"",""
+f4o,psychotropics,2009,President's report,9106275,"",""
+f4o,psychotropics,2010,President's report,17382432,"",""
+f4o,psychotropics,2011,President's report,1026293,"",""
+f4o,psychotropics,2012,President's report,221677,"",""
+f4o,psychotropics,2013,President's report,1227543,"",""
+f4o,psychotropics,2014,President's report,421011,"",""
+f4o,psychotropics,2015,President's report,7784428,"",""
+f4o,psychotropics,2016,President's report,56547,"",""
+f4o,psychotropics,2017,President's report,74903,"",""
+f4o,psychotropics,2018,President's report,59061,"",""
+f4o,psychotropics,2019,President's report,395981,"",""
+f4o,psychotropics,2020,President's report,128816,"",""
+f4o,psychotropics,2021,President's report,36505,"",""
+f4o,psychotropics,2022,President's report,57722,"",""
+f4o,psychotropics,2023,President's report,79885,"",""

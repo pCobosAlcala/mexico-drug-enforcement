@@ -51,10 +51,10 @@ sedena,cocaine,kg,sedena_alejandro,Municipal extract,4,"agrees, adds no years",0
 sedena,cocaine,kg,informe_sedena,President's report,5,"agrees, adds no years",0,,,29,0.1
 sedena,cocaine,kg,alejandro_consolidated|SEDENA,"Compiled file, SEDENA column",7,"agrees, adds no years",0,,,25,0
 sedena,fentanyl,kg,sedena_folio179,Register (transparency answer),1,base,9,2013,2022,,
-sedena,fentanyl,kg,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,9,0
-sedena,fentanyl,kg,sedena_alejandro,Municipal extract,4,"used, agrees",2,2024,2025,10,0
+sedena,fentanyl,kg,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,8,0
+sedena,fentanyl,kg,sedena_alejandro,Municipal extract,4,"used, agrees",1,2025,2025,10,0
 sedena,fentanyl,kg,sedena_insight_fentanyl,Fentanyl request (InSight Crime),6,"agrees, adds no years",0,,,8,0
-sedena,fentanyl,kg,alejandro_consolidated|SEDENA,"Compiled file, SEDENA column",7,"agrees, adds no years",0,,,11,0
+sedena,fentanyl,kg,alejandro_consolidated|SEDENA,"Compiled file, SEDENA column",7,"agrees, adds no years",0,,,10,0
 sedena,heroin,kg,sedena_folio179,Register (transparency answer),1,base,30,1990,2022,,
 sedena,heroin,kg,sedena_gitoc,GI-TOC tables,2,"used, agrees",2,2023,2024,30,0
 sedena,heroin,kg,sedena_yearly_sheets,Yearly public sheets,3,"used, agrees",3,2024,2026,10,0.4

@@ -36,7 +36,7 @@ window.dash = (function () {
     const load = (id, url) => d3.csv(url).then(
       rows => { store[id] = { status: 'ok', data: rows }; },
       err => { store[id] = { status: 'error', data: [] }; console.error(url, err); });
-    Promise.all([load('seizures', 'data/dash_seizures.csv?v=2026-11-30'), load('sources', 'data/dash_sources.csv?v=2026-11-30')]).then(api.all);
+    Promise.all([load('seizures', 'data/dash_seizures.csv?v=2026-12-09'), load('sources', 'data/dash_sources.csv?v=2026-12-09')]).then(api.all);
     const chart = document.getElementById('chart');
     let lastW = chart ? chart.clientWidth : 0, timer = null;
     window.addEventListener('resize', () => {
@@ -210,7 +210,6 @@ window.dash = (function () {
     <p>&ldquo;All agencies&rdquo; and &ldquo;all federal agencies&rdquo;: UNODC's figure for Mexico (2015 to 2024) and the Esfuerzo Nacional table in the president's yearly report (2000 to 2024). Both are the FGR's count of drugs put at its disposal: for cocaine and heroin they are within a few kilograms of the INEGI census of the FGR in most years (16,490 kilograms of cocaine in 2018 in both). Methamphetamine is the exception: UNODC runs well above the FGR, reason not known.</p>
     <p>Main source: the version drawn in the one-line-per-agency view, the longest yearly series of that agency's own records. Comparison only: pooled totals of all federal agencies, or compiled files that mix several registers. These are never added to agency lines, since that would count the same seizure twice.</p>
     <p>Kilograms, pills and ampoules are separate series and are never added. Tons, grams and milligrams were converted to kilograms. Cannabis plants are kept apart from marijuana.</p>
-    <p>Download the data: <a href="data/dash_seizures.csv">dash_seizures.csv</a> (one row per source, agency, place, year, drug and unit) and <a href="data/dash_sources.csv">dash_sources.csv</a> (one row per source, with its years, detail and notes).</p>
     <p>Known gaps: the navy and Guardia Nacional answers stop in 2022 and 2021; after that the Guardia Nacional appears only in INEGI's police census. The INEGI prosecutor census has no table for 2020 and 2021. SEDENA's yearly public sheets count marijuana seized plus incinerated, so they run well above the register. The Informe annex and GI-TOC tables cover January to June of 2024 only.</p>
     <p>Checks: a sample of values was recounted independently from the raw files and matched. INEGI's census tables (police and prosecutors) hold some values that cannot be right, such as one state's police seizing more than every other source reports for the whole country, or tonnes of LSD; these are kept in the table, marked, and left out of the chart. Census figures are lumpy by state, and some states seem to switch units between years (Quintana Roo from 2023), so read state police figures with care.</p>
   </details>
@@ -625,7 +624,7 @@ dash.draw('coverage', box => {
 </script>
 
 </main>
-<footer class="site-foot">Working draft, November 2026. Data: <a href="data/dash_seizures.csv">seizures by source</a> and <a href="data/dash_sources.csv">source list</a>. See also <a href="index.html">what data exists</a> for every stage of enforcement, from precursors to arrests.</footer>
+<footer class="site-foot">Working draft, November 2026. See also <a href="index.html">what data exists</a> for every stage of enforcement, from precursors to arrests.</footer>
 </div>
 </body>
 </html>

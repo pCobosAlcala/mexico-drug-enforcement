@@ -98,7 +98,7 @@
     <p class="lt-cap">Gap: the median difference, in percent, between a version and the line already built, over the years both cover. &ldquo;Not tested&rdquo;: the two share fewer than two years, so the version is used without a test. The Guardia Nacional continues the Federal Police, a different institution, so it is joined without a test.</p>
   </section>
 </main>
-<footer class="site-foot">Working draft, November 2026. Data: <a href="data/seizures_long_pieces.csv">every year of every line, with its source</a> and <a href="data/seizures_long_joins.csv">how each line is built</a>.</footer>
+<footer class="site-foot">Working draft, November 2026.</footer>
 </div>
 
 <script>
@@ -120,7 +120,7 @@ const OFF = {};
 const fmt = v => Math.abs(v) >= 100 ? d3.format(',.0f')(v) : Math.abs(v) >= 1 ? d3.format(',.1f')(v) : d3.format(',.2~f')(v);
 let P = null, J = null;
 
-Promise.all([d3.csv('data/seizures_long_pieces.csv?v=2026-11-30b'), d3.csv('data/seizures_long_joins.csv?v=2026-11-30b')]).then(([p, j]) => {
+Promise.all([d3.csv('data/seizures_long_pieces.csv?v=2026-12-09'), d3.csv('data/seizures_long_joins.csv?v=2026-12-09')]).then(([p, j]) => {
   P = p.map(r => ({ panel: r.panel, panelLabel: r.panel_label, drug: r.drug, unit: r.unit, year: +r.year, v: +r.amount, source: r.source, label: r.label, rank: +r.rank, partial: r.partial === '1' }));
   J = j;
   controls(); draw();

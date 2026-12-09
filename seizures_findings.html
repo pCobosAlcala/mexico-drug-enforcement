@@ -39,6 +39,9 @@
 .fd-measure thead th { color: var(--color-fg-muted); font-weight: 600; vertical-align: bottom; }
 .fd-measure td.weak { color: var(--color-warn); }
 .fd-scroll { overflow-x: auto; }
+.fd-sub { font-size: 16px; font-weight: 600; margin: 10px 0 0; }
+.fd-list { margin: 0; padding-left: 20px; max-width: 74ch; line-height: 1.6; display: flex; flex-direction: column; gap: 6px; }
+.fd-list b { font-weight: 600; }
 .fd-tip div { display: flex; justify-content: space-between; gap: 12px; }
 .fd-tip b { font-weight: 600; }
 </style>
@@ -96,6 +99,17 @@
     </div>
     <div class="fd-charts" id="c2b"></div>
     <p class="fd-cap">National total: UNODC from 2015, and the president's report before, where the two agree. Each chart has its own scale. Shaded: López Obrador's term.</p>
+    <h3 class="fd-sub">Where it changed</h3>
+    <p>The FGR&rsquo;s figures by state, 2016 to 2018 against 2022 to 2024 (it has no state figures for 2020 and 2021), yearly averages:</p>
+    <ul class="fd-list">
+      <li><b>Cocaine rose on the Pacific.</b> Guerrero went from 3,498 to 10,603 kilograms a year, Michoacán from 822 to 8,272 and Sinaloa from 211 to 2,483. The Pacific went from 41 to 73 percent of the cocaine seized, and the northern border fell from 19 to 5.</li>
+      <li><b>Marijuana fell most in the north and northwest.</b> Sinaloa went from 108,691 to 4,795 kilograms a year, Durango from 61,308 to 988, Sonora from 58,933 to 3,980 and Tamaulipas from 53,203 to 3,915.</li>
+      <li><b>Methamphetamine moved to the northern border,</b> from 45 to 61 percent, led by Baja California (5,423 to 6,900) and Sonora (2,935 to 4,086).</li>
+      <li><b>Fentanyl,</b> reported by state only from 2019, is 74 percent on the northern border (Baja California, Sonora, Chihuahua) and 25 percent on the Pacific (Sinaloa).</li>
+    </ul>
+    <div class="fd-legend" id="lg2r"></div>
+    <div class="fd-charts" id="c2r"></div>
+    <p class="fd-cap">Regions: northern border (Baja California, Sonora, Chihuahua, Coahuila, Nuevo León, Tamaulipas); Pacific (Baja California Sur, Sinaloa, Nayarit, Jalisco, Colima, Michoacán, Guerrero, Durango); Gulf and Southeast (Veracruz, Tabasco, Campeche, Yucatán, Quintana Roo); South (Chiapas, Oaxaca); Center (the rest). The state is where the FGR registered the seizure.</p>
   </section>
 
   <section class="fd-card" aria-labelledby="f3">
@@ -117,16 +131,20 @@
       <div class="fd-chart" id="c4b"><h3>Fentanyl seized by weight</h3><p class="unit">Kilograms</p></div>
     </div>
     <div class="fd-charts"><div class="fd-chart" id="c4c"><h3>Pills and kilograms on one scale</h3><p class="unit">Index, 2018 = 100, logarithmic scale</p></div></div>
-    <p class="fd-cap">The FGR's pills include those other agencies hand it. Pills and kilograms are never added; the index only compares how fast each grew. The army's 2024 kilograms (340.797) match its 2018 figure (340.794) almost to the gram, which looks like an error in that file (not checked); the index leaves that year out.</p>
+    <p class="fd-cap">The FGR's pills include those other agencies hand it. Pills and kilograms are never added; the index only compares how fast each grew. The army's 2024 kilograms in one file equal its 2018 figure to the gram, so they are left out as a likely copy; only January to June 2024 remains (158 kilograms).</p>
+    <p>Fentanyl is the only drug whose pill seizures grew. The army&rsquo;s methamphetamine pills stay in the hundreds or low thousands a year (one year, 2019, reaches 18,837); the FGR&rsquo;s ecstasy (MDMA) pills, in the hundreds or thousands. Psychotropic pills in the president&rsquo;s report fell from millions a year up to 2015 to tens of thousands from 2016, a drop that may reflect a change in what is counted (not checked).</p>
+    <div class="fd-charts" id="c4o"></div>
   </section>
 
   <section class="fd-card" aria-labelledby="f5">
     <div class="fd-num">Finding 5 · One number is not enough</div>
     <h2 id="f5">The same agency can give very different numbers in different documents</h2>
     <p>The army&rsquo;s own register says it seized 461,781 kilograms of marijuana in 2015. The president&rsquo;s report says 1,153,700 kilograms for the army that year, two and a half times more, and the army&rsquo;s yearly public sheets say about the same as the report; the sheets add marijuana incinerated. The navy goes the other way: its register says 9,803 kilograms of cocaine in 2020, the president&rsquo;s report 1,012.</p>
-    <p>How often they differ: we compared every year in which two documents of the same agency both give a figure, 621 cases for the five main drugs. In 65 percent they agree within 1 percent, and in 15 percent they differ by more than 25 percent. The army&rsquo;s documents agree most (339 of 452 years within 1 percent); the navy&rsquo;s least (14 of 31 years more than 25 percent apart).</p>
+    <p>How often they differ: we compared every year in which two documents of the same agency both give a figure, 619 cases for the five main drugs. In 65 percent they agree within 1 percent, and in 15 percent they differ by more than 25 percent. The army&rsquo;s documents agree most (338 of 450 years within 1 percent); the navy&rsquo;s least (14 of 31 years more than 25 percent apart).</p>
     <div class="fd-legend" id="lg5"></div>
     <div class="fd-charts"><div class="fd-chart" id="c5m"><h3>Years in which two documents of the same agency agree or differ</h3><p class="unit">Share of the years both give a figure, kilograms, five main drugs</p></div></div>
+    <p>It got worse over time. Documents of the same agency agree within 1 percent in 90 percent of the years up to 2006, 84 percent under Calderón, 68 percent under Peña Nieto and 30 percent under López Obrador. The years more than 25 percent apart went from about 1 in 10 to 28 percent. Without the army the drop is sharper: under López Obrador only 7 of 72 years agree within 1 percent. Part of this is that recent years have more kinds of documents (INEGI censuses, journalists&rsquo; requests), which differ more by nature.</p>
+    <div class="fd-charts"><div class="fd-chart" id="c5e"><h3>Agreement between documents of the same agency, by period</h3><p class="unit">Share of the years both give a figure</p></div></div>
     <div class="fd-charts">
       <div class="fd-chart" id="c5a"><h3>Army, marijuana, three documents</h3><p class="unit">Kilograms</p></div>
       <div class="fd-chart" id="c5b"><h3>Navy, cocaine, two documents</h3><p class="unit">Kilograms</p></div>
@@ -134,7 +152,7 @@
     <p class="fd-cap"><a href="seizures_long.html">See how each long line is built</a>.</p>
   </section>
 </main>
-<footer class="site-foot">Working draft, November 2026. Data behind the charts: <a href="data/seizures_findings.csv">seizures_findings.csv</a>.</footer>
+<footer class="site-foot">Working draft, November 2026.</footer>
 </div>
 
 <script>
@@ -251,13 +269,20 @@ function draw() {
   });
   b2.forEach(([dr, div]) => lines(div, [{ n: DRUG[dr], c: DCOL[dr], pts: f('f2').filter(r => r.drug === dr && r.series === 'value' && +r.year >= 2005).map(r => ({ y: +r.year, v: +r.value })).sort((a, b) => a.y - b.y) }],
     { x: [2005, 2024], h: 160, fmt: v => n0(v) + ' kg', label: DRUG[dr] + ', national total, kilograms, 2005 to 2024' }));
+  // 2 by region: share of each region, before and after
+  const REGS = [['North border', 'var(--s1)'], ['Pacific', 'var(--s2)'], ['Gulf and Southeast', 'var(--s3)'], ['South', 'var(--s4)'], ['Center', 'var(--s8)']];
+  legend('lg2r', [{ n: 'hollow: 2016 to 2018, filled: 2022 to 2024', c: 'transparent', sq: true }]);
+  const c2r = document.getElementById('c2r'); c2r.replaceChildren();
+  const b2r = ['cocaine', 'marijuana', 'meth'].map(dr => { const div = document.createElement('div'); div.className = 'fd-chart';
+    div.innerHTML = `<h3>${DRUG[dr]}</h3><p class="unit">Share of the kilograms registered by the FGR, percent</p>`; c2r.append(div); return [dr, div]; });
+  b2r.forEach(([dr, div]) => dumbbell(div, f('f2r').filter(r => r.drug === dr && r.extra === 'share').map(r => ({ group: r.group, extra: r.series === '2016 to 2018' ? 'A' : 'B', value: r.value })), REGS, ['A', 'B'], 'region'));
   // 3: shares
   const AG = [['Army (SEDENA)', 'var(--s1)'], ['Navy (SEMAR)', 'var(--s2)'], ['Federal Police / Guardia Nacional', 'var(--s3)']];
   legend('lg3', AG.map(a => ({ n: a[0], c: a[1], sq: true })).concat([{ n: 'hollow: Peña Nieto, filled: López Obrador', c: 'transparent', sq: true }]));
   const c3 = document.getElementById('c3'); c3.replaceChildren();
   const b3 = ['cocaine', 'meth', 'marijuana', 'heroin'].map(dr => { const div = document.createElement('div'); div.className = 'fd-chart';
     div.innerHTML = `<h3>${DRUG[dr]}</h3><p class="unit">Share of the three agencies' kilograms, percent</p>`; c3.append(div); return [dr, div]; });
-  b3.forEach(([dr, div]) => dumbbell(div, f('f3').filter(r => r.series === 'share' && r.drug === dr), AG));
+  b3.forEach(([dr, div]) => dumbbell(div, f('f3').filter(r => r.series === 'share' && r.drug === dr), AG, ['2013 to 2018', '2019 to 2022'], 'agency'));
   // 4: fentanyl pills and kilograms
   const ser4 = (k, n, c, w) => ({ n, c, w, pts: f('f4').filter(r => r.series === k).map(r => ({ y: +r.year, v: +r.value })).sort((a, b) => a.y - b.y) });
   lines(document.getElementById('c4a'), [ser4('pills, army', 'Army', 'var(--s1)'), ser4('pills, FGR', 'FGR', 'var(--s5)')],
@@ -268,6 +293,12 @@ function draw() {
     const b0 = (pts.find(p => p.y === 2018) || {}).v; return { n, c, dash, pts: b0 ? pts.filter(p => p.y >= 2018).map(p => ({ y: p.y, v: 100 * p.v / b0 })) : [] }; };
   lines(document.getElementById('c4c'), [idx4('pills, army', 'Army, pills', 'var(--s1)'), idx4('kg, army', 'Army, kg', 'var(--s1)', true), idx4('pills, FGR', 'FGR, pills', 'var(--s5)'), idx4('kg, FGR', 'FGR, kg', 'var(--s5)', true)],
     { x: [2018, 2025], log: true, r: 80, labelEnd: true, fmt: v => d3.format(',.0f')(v), label: 'Fentanyl pills and kilograms, army and FGR, index 2018 equals 100, logarithmic scale' });
+  // 4, other drugs as pills
+  const c4o = document.getElementById('c4o'); c4o.replaceChildren();
+  const O = [['meth', 'Army', 'Methamphetamine pills, army'], ['mdma', 'FGR', 'Ecstasy (MDMA) pills, FGR'], ['psychotropics', "President's report", 'Psychotropic pills, president\u2019s report']];
+  const b4o = O.map(o => { const div = document.createElement('div'); div.className = 'fd-chart'; div.innerHTML = `<h3>${o[2]}</h3><p class="unit">Pills, own scale</p>`; c4o.append(div); return [o, div]; });
+  b4o.forEach(([o, div]) => lines(div, [{ n: o[1], c: 'var(--s8)', pts: f('f4o').filter(r => r.drug === o[0] && r.series === o[1] && +r.year >= 2005).map(r => ({ y: +r.year, v: +r.value })).sort((a, b) => a.y - b.y) }],
+    { x: [2005, 2024], h: 160, fmt: n0, label: o[2] + ', 2005 to 2024' }));
   // 5: the same agency in different documents
   const ex = (g, k, n, c, dash) => ({ n, c, dash, pts: f('f5ex').filter(r => r.group === g && r.series === k).map(r => ({ y: +r.year, v: +r.value })).sort((a, b) => a.y - b.y) });
   lines(document.getElementById('c5a'), [ex('army_marijuana', 'Register (transparency answer)', 'Register', 'var(--s1)'), ex('army_marijuana', "President's report", "President's report", 'var(--s2)'), ex('army_marijuana', 'Yearly public sheets', 'Yearly sheets', 'var(--s3)', true)],
@@ -275,35 +306,39 @@ function draw() {
   const BANDS = [['same (within 1%)', 'Same (within 1%)', 'var(--s8)'], ['within 5%', 'Within 5%', 'var(--s7)'], ['within 25%', 'Within 25%', 'var(--s5)'], ['more than 25%', 'More than 25% apart', 'var(--s2)']];
   legend('lg5', BANDS.map(b => ({ n: b[1], c: b[2], sq: true })));
   bands(document.getElementById('c5m'), f('f5m'), BANDS);
+  bands(document.getElementById('c5e'), f('f5e').filter(r => r.extra === 'All agencies').map(r => ({ group: r.group, series: r.series, value: r.value })), BANDS,
+    [['1990 to 2006', '1990 to 2006'], ['Calderón, 2007 to 2012', 'Calderón, 2007 to 2012'], ['Peña Nieto, 2013 to 2018', 'Peña Nieto, 2013 to 2018'], ['López Obrador, 2019 to 2024', 'López Obrador, 2019 to 2024']]);
   lines(document.getElementById('c5b'), [ex('navy_cocaine', 'Register (transparency answer)', 'Register', 'var(--s1)'), ex('navy_cocaine', "President's report", "President's report", 'var(--s2)')],
     { x: [2005, 2024], r: 96, labelEnd: true, fmt: v => n0(v) + ' kg', label: 'Navy cocaine seized, kilograms, in its register and the president report, 2005 to 2024' });
 }
 
 // One row per agency: hollow dot for the first period, filled for the second
-function dumbbell(box, rows, AG) {
+function dumbbell(box, rows, AG, P, kind) {
+  P = P || ['2013 to 2018', '2019 to 2022'];
   box.querySelectorAll('svg').forEach(n => n.remove());
-  const w = Math.max(280, box.clientWidth), left = 150, right = 40, rowH = 30, h = AG.length * rowH + 24;
+  const w = Math.max(280, box.clientWidth), left = 140, right = 40, rowH = 30, h = AG.length * rowH + 24;
   const x = d3.scaleLinear().domain([0, 100]).range([left, w - right]);
   const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', 'Share of kilograms by agency, Peña Nieto against López Obrador');
   svg.append('g').attr('class', 'grid').attr('transform', `translate(0,${h - 20})`).call(d3.axisBottom(x).ticks(5).tickSize(-(h - 20)).tickFormat('')).call(g => g.select('.domain').remove());
   AG.forEach(([ag, c], i) => {
     const y = i * rowH + rowH / 2;
-    const a = rows.find(r => r.group === ag && r.extra === '2013 to 2018'), b = rows.find(r => r.group === ag && r.extra === '2019 to 2022');
+    const a = rows.find(r => r.group === ag && r.extra === P[0]), b = rows.find(r => r.group === ag && r.extra === P[1]);
     svg.append('text').attr('x', 0).attr('y', y).attr('dominant-baseline', 'middle').text(ag.replace(' / Guardia Nacional', ' / GN'));
     if (a && b) svg.append('line').attr('x1', x(+a.value)).attr('x2', x(+b.value)).attr('y1', y).attr('y2', y).style('stroke', c).attr('stroke-width', 2.5);
-    if (a) svg.append('circle').attr('cx', x(+a.value)).attr('cy', y).attr('r', 6).style('fill', 'var(--color-bg)').style('stroke', c).attr('stroke-width', 2).append('title').text(ag + ', Peña Nieto: ' + d3.format('.0f')(+a.value) + '%');
-    if (b) svg.append('circle').attr('cx', x(+b.value)).attr('cy', y).attr('r', 6).style('fill', c).append('title').text(ag + ', López Obrador: ' + d3.format('.0f')(+b.value) + '%');
+    if (a) svg.append('circle').attr('cx', x(+a.value)).attr('cy', y).attr('r', 6).style('fill', 'var(--color-bg)').style('stroke', c).attr('stroke-width', 2).append('title').text(ag + (kind === 'region' ? ', 2016 to 2018: ' : ', Peña Nieto: ') + d3.format('.0f')(+a.value) + '%');
+    if (b) svg.append('circle').attr('cx', x(+b.value)).attr('cy', y).attr('r', 6).style('fill', c).append('title').text(ag + (kind === 'region' ? ', 2022 to 2024: ' : ', López Obrador: ') + d3.format('.0f')(+b.value) + '%');
     if (b) svg.append('text').attr('class', 'muted').attr('x', Math.min(x(+b.value) + (a && +b.value < +a.value ? -10 : 10), w - 4)).attr('text-anchor', a && +b.value < +a.value ? 'end' : 'start').attr('y', y - 11).style('font-size', '11px').text(d3.format('.0f')(+b.value) + '%');
   });
   svg.append('g').attr('transform', `translate(0,${h - 20})`).call(d3.axisBottom(x).ticks(5).tickFormat(d => d + '%')).call(g => g.select('.domain').remove());
 }
 // One stacked bar per agency: share of overlapping years in each band
-function bands(box, rows, BANDS) {
+function bands(box, rows, BANDS, ROWS) {
   box.querySelectorAll('svg').forEach(n => n.remove());
-  const PAN = [['all', 'All agencies'], ['sedena', 'Army'], ['semar', 'Navy'], ['pfgn', 'Federal Police / GN'], ['fgr', 'FGR'], ['national', 'National total']];
+  const PAN = ROWS || [['all', 'All agencies'], ['sedena', 'Army'], ['semar', 'Navy'], ['pfgn', 'Federal Police / GN'], ['fgr', 'FGR'], ['national', 'National total']];
   const tot = {}; rows.forEach(r => { tot[r.group] = tot[r.group] || {}; tot[r.group][r.series] = (tot[r.group][r.series] || 0) + +r.value;
     tot.all = tot.all || {}; tot.all[r.series] = (tot.all[r.series] || 0) + +r.value; });
-  const w = Math.max(300, box.clientWidth), left = 170, right = 10, rowH = 30, h = PAN.length * rowH + 22;
+  if (ROWS) delete tot.all;
+  const w = Math.max(300, box.clientWidth), left = ROWS ? 230 : 170, right = 10, rowH = 30, h = PAN.length * rowH + 22;
   const x = d3.scaleLinear().domain([0, 100]).range([left, w - right]);
   const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', 'Share of overlapping years in which two documents of the same agency agree or differ, by agency');
   PAN.forEach(([k, name], i) => {
@@ -345,7 +380,7 @@ function stacked(box, rows, AG) {
   svg.append('g').attr('transform', `translate(0,${h - 18})`).call(d3.axisBottom(x).ticks(5).tickFormat(d => d + '%')).call(g => g.select('.domain').remove());
 }
 
-d3.csv('data/seizures_findings.csv?v=2026-12-09a').then(rows => { F = rows; draw(); });
+d3.csv('data/seizures_findings.csv?v=2026-12-09b').then(rows => { F = rows; draw(); });
 let rt = null;
 window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
 </script>
