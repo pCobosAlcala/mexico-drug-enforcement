@@ -42,6 +42,11 @@
 .fd-sub { font-size: 16px; font-weight: 600; margin: 10px 0 0; }
 .fd-list { margin: 0; padding-left: 20px; max-width: 74ch; line-height: 1.6; display: flex; flex-direction: column; gap: 6px; }
 .fd-list b { font-weight: 600; }
+.fd-views { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); overflow: hidden; align-self: flex-start; }
+.fd-views button { font: inherit; font-size: 13px; padding: 6px 12px; background: var(--color-bg); color: var(--color-fg); border: 0; cursor: pointer; }
+.fd-views button + button { border-left: 1px solid var(--color-border-line); }
+.fd-views button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); }
+.map-state { fill: var(--color-panel); stroke: var(--color-border-line); stroke-width: .7; }
 .fd-tip div { display: flex; justify-content: space-between; gap: 12px; }
 .fd-tip b { font-weight: 600; }
 </style>
@@ -57,6 +62,7 @@
   <a class="tab" href="labs.html">Labs</a>
   <a class="tab" href="arrests.html">Arrests</a>
   <a class="tab" href="eradication.html">Eradication, incineration, airstrips</a>
+  <a class="tab" href="limitations.html">Limitations</a>
 </nav>
 <nav class="site-subnav" aria-label="Seizures">
   <a href="seizures.html">By source</a>
@@ -107,6 +113,12 @@
       <li><b>Methamphetamine moved to the northern border,</b> from 45 to 61 percent, led by Baja California (5,423 to 6,900) and Sonora (2,935 to 4,086).</li>
       <li><b>Fentanyl,</b> reported by state only from 2019, is 74 percent on the northern border (Baja California, Sonora, Chihuahua) and 25 percent on the Pacific (Sinaloa).</li>
     </ul>
+    <div class="fd-views" role="group" aria-label="Drug on the maps"><button type="button" data-mapdrug="cocaine" aria-pressed="true">Cocaine</button><button type="button" data-mapdrug="marijuana" aria-pressed="false">Marijuana</button><button type="button" data-mapdrug="meth" aria-pressed="false">Methamphetamine</button><button type="button" data-mapdrug="fentanyl" aria-pressed="false">Fentanyl</button></div>
+    <div class="fd-charts">
+      <div class="fd-chart" id="c2m1"><h3>2016 to 2018</h3><p class="unit">Circle area: kilograms seized a year, by state; same scale in both maps</p></div>
+      <div class="fd-chart" id="c2m2"><h3>2022 to 2024</h3><p class="unit">Point at a circle to read it</p></div>
+    </div>
+    <p class="fd-cap" id="c2mnote"></p>
     <div class="fd-legend" id="lg2r"></div>
     <div class="fd-charts" id="c2r"></div>
     <p class="fd-cap">Regions: northern border (Baja California, Sonora, Chihuahua, Coahuila, Nuevo León, Tamaulipas); Pacific (Baja California Sur, Sinaloa, Nayarit, Jalisco, Colima, Michoacán, Guerrero, Durango); Gulf and Southeast (Veracruz, Tabasco, Campeche, Yucatán, Quintana Roo); South (Chiapas, Oaxaca); Center (the rest). The state is where the FGR registered the seizure.</p>
@@ -269,6 +281,15 @@ function draw() {
   });
   b2.forEach(([dr, div]) => lines(div, [{ n: DRUG[dr], c: DCOL[dr], pts: f('f2').filter(r => r.drug === dr && r.series === 'value' && +r.year >= 2005).map(r => ({ y: +r.year, v: +r.value })).sort((a, b) => a.y - b.y) }],
     { x: [2005, 2024], h: 160, fmt: v => n0(v) + ' kg', label: DRUG[dr] + ', national total, kilograms, 2005 to 2024' }));
+  // 2 on the map: each state's yearly kilograms, before and after, same scale
+  if (GEO) {
+    const st = f('f2st').filter(r => r.drug === MAPDRUG);
+    const vmax = d3.max(st, r => +r.value) || 1;
+    const DC = { cocaine: 'var(--s1)', marijuana: 'var(--s4)', meth: 'var(--s5)', fentanyl: 'var(--s2)' };
+    stateMap(document.getElementById('c2m1'), st.filter(r => r.series === '2016 to 2018'), DC[MAPDRUG], vmax, DRUG[MAPDRUG] + ', 2016 to 2018, kilograms a year by state');
+    stateMap(document.getElementById('c2m2'), st.filter(r => r.series === '2022 to 2024'), DC[MAPDRUG], vmax, DRUG[MAPDRUG] + ', 2022 to 2024, kilograms a year by state');
+    document.getElementById('c2mnote').textContent = MAPDRUG === 'fentanyl' ? 'The FGR reports fentanyl by state only from 2019, so the first map is empty.' : '';
+  }
   // 2 by region: share of each region, before and after
   const REGS = [['North border', 'var(--s1)'], ['Pacific', 'var(--s2)'], ['Gulf and Southeast', 'var(--s3)'], ['South', 'var(--s4)'], ['Center', 'var(--s8)']];
   legend('lg2r', [{ n: 'hollow: 2016 to 2018, filled: 2022 to 2024', c: 'transparent', sq: true }]);
@@ -357,6 +378,26 @@ function bands(box, rows, BANDS, ROWS) {
   });
   svg.append('g').attr('transform', `translate(0,${h - 18})`).call(d3.axisBottom(x).ticks(5).tickFormat(d => d + '%')).call(g => g.select('.domain').remove());
 }
+// Mexico by state: one circle per state, area = kilograms a year
+function stateMap(box, rows, color, vmax, label) {
+  box.querySelectorAll('svg, .fd-tip').forEach(n => n.remove());
+  const w = Math.max(280, box.clientWidth), h = Math.round(w * 0.66);
+  const proj = d3.geoMercator().fitSize([w, h], GEO), path = d3.geoPath(proj);
+  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', label);
+  svg.append('g').selectAll('path').data(GEO.features).join('path').attr('class', 'map-state').attr('d', path);
+  const r = d3.scaleSqrt().domain([0, vmax]).range([0, Math.min(38, w / 14)]);
+  const val = {}; rows.forEach(x => { val[x.group] = +x.value; });
+  const data = GEO.features.map(f => ({ f, v: val[f.properties.CVE_ENT] || 0, c: path.centroid(f) })).filter(d => d.v >= 1).sort((a, b) => b.v - a.v);
+  const tip = d3.select(box).append('div').attr('class', 'fd-tip').style('display', 'none');
+  svg.append('g').selectAll('circle').data(data).join('circle').attr('cx', d => d.c[0]).attr('cy', d => d.c[1]).attr('r', d => Math.max(2, r(d.v)))
+    .style('fill', color).style('fill-opacity', .55).style('stroke', color)
+    .on('mousemove', (ev, d) => { const [px, py] = d3.pointer(ev, box); tip.style('display', null).style('left', Math.min(px + 12, w - 190) + 'px').style('top', (py + 12) + 'px')
+      .html(`<b>${d.f.properties.name}</b><div><span>kg a year</span><span>${n0(d.v)}</span></div>`); })
+    .on('mouseleave', () => tip.style('display', 'none'));
+  const k = +d3.format('.2~r')(vmax), kg = svg.append('g').attr('transform', `translate(${Math.max(44, w * 0.09)},${h - 12})`);
+  [k, k / 4].forEach(v => { kg.append('circle').attr('cy', -r(v)).attr('r', r(v)).style('fill', 'none').style('stroke', 'var(--color-fg-muted)');
+    kg.append('text').attr('class', 'muted').attr('x', r(k) + 4).attr('y', -2 * r(v)).attr('dominant-baseline', 'middle').style('font-size', '11px').text(n0(v) + ' kg'); });
+}
 function stacked(box, rows, AG) {
   box.querySelectorAll('svg').forEach(n => n.remove());
   const drugs = ['cocaine', 'meth', 'marijuana', 'heroin'], periods = ['2013 to 2018', '2019 to 2022'];
@@ -380,7 +421,13 @@ function stacked(box, rows, AG) {
   svg.append('g').attr('transform', `translate(0,${h - 18})`).call(d3.axisBottom(x).ticks(5).tickFormat(d => d + '%')).call(g => g.select('.domain').remove());
 }
 
-d3.csv('data/seizures_findings.csv?v=2026-12-09b').then(rows => { F = rows; draw(); });
+let GEO = null, MAPDRUG = 'cocaine';
+document.querySelectorAll('[data-mapdrug]').forEach(b => b.addEventListener('click', () => {
+  MAPDRUG = b.dataset.mapdrug;
+  document.querySelectorAll('[data-mapdrug]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  draw();
+}));
+Promise.all([d3.csv('data/seizures_findings.csv?v=2026-12-09c'), d3.json('data/geo_states.json?v=2026-12-09')]).then(([rows, g]) => { F = rows; GEO = g; draw(); });
 let rt = null;
 window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
 </script>

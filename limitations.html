@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data limitations</title>
+<meta name="description" content="What to keep in mind when reading Mexico's drug enforcement data: what each count measures, where versions disagree, known errors, gaps, and the limits of the portals the data comes from.">
+<link rel="stylesheet" href="site.css">
+<style>
+.lm { max-width: 820px; display: flex; flex-direction: column; gap: 30px; }
+.lm h1 { font-family: var(--font-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.lm .intro { margin: 8px 0 0; line-height: 1.55; color: var(--color-fg-muted); }
+.lm h2 { font-size: 19px; font-weight: 600; margin: 0 0 8px; }
+.lm ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 9px; line-height: 1.55; }
+.lm li b { font-weight: 600; }
+.lm section { border-top: 1px solid var(--color-border-line); padding-top: 18px; }
+.lm .note { font-size: 13px; color: var(--color-fg-muted); }
+</style>
+</head>
+<body>
+<div class="site-wrap">
+<nav class="site-nav" aria-label="Pages">
+  <a class="site-name" href="index.html">Mexico drug enforcement data</a>
+  <a class="tab" href="index.html">What data exists</a>
+  <span class="site-sep" aria-hidden="true">·</span>
+  <a class="tab" href="seizures.html">Seizures</a>
+  <a class="tab" href="precursors.html">Precursors</a>
+  <a class="tab" href="labs.html">Labs</a>
+  <a class="tab" href="arrests.html">Arrests</a>
+  <a class="tab" href="eradication.html">Eradication, incineration, airstrips</a>
+  <a class="tab" href="limitations.html" aria-current="page">Limitations</a>
+</nav>
+<main class="lm">
+  <header>
+    <h1>Limitations</h1>
+    <p class="intro">What to keep in mind before using any number on this site: what each count measures, where the sources disagree, the errors we found, the gaps, and the limits of the portals the data comes from. Each point links to where it shows on the site.</p>
+  </header>
+
+  <section>
+    <h2>What the numbers count</h2>
+    <ul>
+      <li><b>The national total is the federal prosecutor&rsquo;s count.</b> The army, the navy and the police hand what they seize to the FGR, and the FGR&rsquo;s count is what Mexico reports to UNODC and the president&rsquo;s yearly report calls the national effort. Adding the agencies to it, or to each other together with the FGR, counts the same drugs twice. <a href="seizures_findings.html#f1">Seizures, finding 1</a>.</li>
+      <li><b>For labs it is the other way round.</b> The official national figure (the FGR&rsquo;s, the one sent to UNODC) leaves out most of the labs the army reports: about one in ten since 2019. <a href="labs_findings.html#f2">Labs, finding 2</a>.</li>
+      <li><b>Kilograms, pills, litres and ampoules are different counts</b> and are never added. Pills are counted, not weighed; this matters most for fentanyl, which is increasingly seized as pills. <a href="seizures_findings.html#f4">Seizures, finding 4</a>.</li>
+      <li><b>Arrests are counted in five different ways</b> by different offices (people detained, crimes in police handovers, people and crimes in prosecutors&rsquo; files, crimes of people in prison, people convicted). They never add up to each other: people leave at every step and some enter without an arrest. <a href="arrests.html">Arrests</a>.</li>
+      <li><b>Methamphetamine and fentanyl national totals are uncertain:</b> UNODC&rsquo;s figure runs well above the FGR&rsquo;s census for them, for reasons we have not found (labs destroyed on site, or liquids and pills converted to kilograms, are possible).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Versions of the same records disagree</h2>
+    <ul>
+      <li><b>The same agency gives different numbers in different documents.</b> For seizures, two documents of one agency agree within 1 percent in 65 percent of the years they overlap, and differ by more than 25 percent in 15 percent. The army&rsquo;s marijuana in the president&rsquo;s report is two and a half times its own register. <a href="seizures_findings.html#f5">Seizures, finding 5</a>.</li>
+      <li><b>Agreement got worse over time:</b> 90 percent of years within 1 percent up to 2006, 30 percent under López Obrador. Recent years also have more kinds of documents, which differ more by nature.</li>
+      <li><b>Lab documents agree much better:</b> the army&rsquo;s within 1 percent in 50 of 56 years. <a href="labs_findings.html#f5">Labs, finding 5</a>.</li>
+      <li><b>The long trends join versions only where they agree</b> (within 25 percent, median gap) and say, year by year, which document each value comes from. They are an idea of the trend, not exact figures. <a href="seizures_long.html">Seizures, long trend</a>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Errors and odd values we found</h2>
+    <ul>
+      <li><b>Copied values:</b> the army&rsquo;s fentanyl figure for 2018 (340.794 kilograms) appears, to the gram, for 2020 in GI-TOC&rsquo;s tables and for 2024 in a municipal extract. Both are flagged and left out.</li>
+      <li><b>Unit errors in INEGI&rsquo;s census tables:</b> some states jump about a thousandfold for one to three years (Quintana Roo 2023 to 2025, Jalisco 2022 and 2023), and some tables report tonnes of LSD. Values where one state exceeds the whole country in every other source are flagged and left out of the charts.</li>
+      <li><b>A fentanyl file (FGR, obtained by InSight Crime)</b> reports 66,807 kilograms in Mexico City in 2020, about sixty times the country&rsquo;s yearly total. Flagged.</li>
+      <li><b>Single events can dominate a year:</b> the navy&rsquo;s methamphetamine in 2018 is almost all two seizures in Culiacán in August (46,200 and 29,800 kilograms), more than twice that year&rsquo;s national total.</li>
+      <li><b>The army&rsquo;s yearly public sheets count marijuana seized plus incinerated,</b> so they run well above its register.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Gaps</h2>
+    <ul>
+      <li><b>Part-years:</b> the president&rsquo;s report and GI-TOC&rsquo;s tables cover only January to June of 2024; the army&rsquo;s yearly sheets run to September 2026. Part-years are drawn as hollow points and never compared.</li>
+      <li><b>Series that stop:</b> the navy&rsquo;s register ends in 2022, the Guardia Nacional&rsquo;s answers in 2021, the Federal Police&rsquo;s register in early 2020. After that, only INEGI&rsquo;s censuses or summary tables remain.</li>
+      <li><b>INEGI&rsquo;s census of the FGR has no state tables for 2020 and 2021,</b> and every INEGI census reports the year before its edition.</li>
+      <li><b>Drug produced by a lab</b> is recorded only in the army&rsquo;s records; fentanyl appears as pill-pressing sites, not labs.</li>
+      <li><b>Courts:</b> the federal sentences cover only the new (accusatory) system; the first years are thin and the latest months lag; dates are sentence dates, about seven months after the offence. State courts are not yet on the site.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Limits of the portals</h2>
+    <ul>
+      <li><b>Plataforma Nacional de Transparencia:</b> its search engine blocks automated searches with a CAPTCHA, so answers others obtained must be found by hand. Answers arrive as scanned PDFs or spreadsheets with merged cells, and some agencies refuse to &ldquo;create documents&rdquo;, as the navy has done. Agencies have 20 working days to answer, extendable by 10; INAI, the body that heard appeals, was dissolved in 2025.</li>
+      <li><b>INEGI&rsquo;s censuses:</b> table codes and names change from one edition to the next, values come with codes for &ldquo;not applicable&rdquo; or &ldquo;not known&rdquo;, and the latest edition is sometimes released only as summary tables, without the open data.</li>
+      <li><b>The president&rsquo;s yearly report:</b> tables come as PDF annexes, national only, and the last year is half a year.</li>
+      <li><b>Third-party copies</b> (GI-TOC, InSight Crime, Quinto Elemento, compiled files): they redistribute official answers we could not always see ourselves, and can carry copy errors.</li>
+      <li><b>The federal judiciary&rsquo;s portal</b> has no download or programming interface: rulings are read one by one, about three a minute, and the same sentence number can belong to two different rulings.</li>
+    </ul>
+  </section>
+  <p class="note">Working draft, December 2026. If you find another problem, tell us and we will add it.</p>
+</main>
+</div>
+</body>
+</html>
