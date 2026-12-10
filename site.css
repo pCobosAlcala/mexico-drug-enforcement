@@ -84,3 +84,12 @@ select { font: inherit; font-size: 14px; color: var(--color-fg); background: var
 .site-subnav a:hover { color: var(--color-fg); }
 .site-subnav a[aria-current="page"] { color: var(--color-bg); background: var(--color-fg); border-color: var(--color-fg); }
 .site-nav .site-sep { color: var(--color-fg-muted); margin: 0 -8px; }
+/* review status dots next to the tabs (set in status.js) */
+.site-nav .st-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+.site-nav .st-green { background: #2b8a3e; }
+.site-nav .st-yellow { background: #d4a017; }
+.site-nav .st-red { background: #c92a2a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .site-nav .st-green { background: #51cf66; } :root:not([data-theme="light"]) .site-nav .st-yellow { background: #fcc419; } :root:not([data-theme="light"]) .site-nav .st-red { background: #ff6b6b; } }
+:root[data-theme="dark"] .site-nav .st-green { background: #51cf66; }
+:root[data-theme="dark"] .site-nav .st-yellow { background: #fcc419; }
+:root[data-theme="dark"] .site-nav .st-red { background: #ff6b6b; }
