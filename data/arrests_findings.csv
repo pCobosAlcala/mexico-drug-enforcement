@@ -1,0 +1,336 @@
+finding,series,group,unit,year,value,partial
+f1,sedena,"","",2000,1986,0
+f1,sedena,"","",2001,1896,0
+f1,sedena,"","",2002,1994,0
+f1,sedena,"","",2003,2696,0
+f1,sedena,"","",2004,2365,0
+f1,sedena,"","",2005,2210,0
+f1,sedena,"","",2006,1872,0
+f1,sedena,"","",2007,3658,0
+f1,sedena,"","",2008,6334,0
+f1,sedena,"","",2009,8641,0
+f1,sedena,"","",2010,9140,0
+f1,sedena,"","",2011,12624,0
+f1,sedena,"","",2012,10185,0
+f1,sedena,"","",2013,7040,0
+f1,sedena,"","",2014,6203,0
+f1,sedena,"","",2015,5430,0
+f1,sedena,"","",2016,4384,0
+f1,sedena,"","",2017,8986,0
+f1,sedena,"","",2018,8010,0
+f1,sedena,"","",2019,9019,0
+f1,sedena,"","",2020,6661,0
+f1,sedena,"","",2021,6364,0
+f1,sedena,"","",2022,7487,0
+f1,sedena,"","",2023,9921,0
+f1,sedena,"","",2024,4899,1
+f1,semar,"","",2000,109,0
+f1,semar,"","",2001,106,0
+f1,semar,"","",2002,97,0
+f1,semar,"","",2003,83,0
+f1,semar,"","",2004,70,0
+f1,semar,"","",2005,119,0
+f1,semar,"","",2006,98,0
+f1,semar,"","",2007,167,0
+f1,semar,"","",2008,179,0
+f1,semar,"","",2009,219,0
+f1,semar,"","",2010,899,0
+f1,semar,"","",2011,1563,0
+f1,semar,"","",2012,1291,0
+f1,semar,"","",2013,959,0
+f1,semar,"","",2014,882,0
+f1,semar,"","",2015,657,0
+f1,semar,"","",2016,418,0
+f1,semar,"","",2017,311,0
+f1,semar,"","",2018,428,0
+f1,semar,"","",2019,865,0
+f1,semar,"","",2020,398,0
+f1,semar,"","",2021,102,0
+f1,semar,"","",2022,355,0
+f1,semar,"","",2023,2635,0
+f1,semar,"","",2024,1167,1
+f1,other,"","",2000,13940,0
+f1,other,"","",2001,14579,0
+f1,other,"","",2002,12140,0
+f1,other,"","",2003,10792,0
+f1,other,"","",2004,21024,0
+f1,other,"","",2005,26322,0
+f1,other,"","",2006,16944,0
+f1,other,"","",2007,25556,0
+f1,other,"","",2008,22117,0
+f1,other,"","",2009,33282,0
+f1,other,"","",2010,22279,0
+f1,other,"","",2011,27488,0
+f1,other,"","",2012,17337,0
+f1,other,"","",2013,12486,0
+f1,other,"","",2014,20291,0
+f1,other,"","",2015,18948,0
+f1,other,"","",2016,15507,0
+f1,other,"","",2017,14337,0
+f1,other,"","",2018,11586,0
+f1,other,"","",2019,18458,0
+f1,other,"","",2020,5626,0
+f1,other,"","",2021,6065,0
+f1,other,"","",2022,5150,0
+f1,other,"","",2023,5641,0
+f1,other,"","",2024,1422,1
+f1,allfed,"","",2000,16035,0
+f1,allfed,"","",2001,16581,0
+f1,allfed,"","",2002,14231,0
+f1,allfed,"","",2003,13571,0
+f1,allfed,"","",2004,23459,0
+f1,allfed,"","",2005,28651,0
+f1,allfed,"","",2006,18914,0
+f1,allfed,"","",2007,29381,0
+f1,allfed,"","",2008,28630,0
+f1,allfed,"","",2009,42142,0
+f1,allfed,"","",2010,32318,0
+f1,allfed,"","",2011,41675,0
+f1,allfed,"","",2012,28813,0
+f1,allfed,"","",2013,20485,0
+f1,allfed,"","",2014,27376,0
+f1,allfed,"","",2015,25035,0
+f1,allfed,"","",2016,20309,0
+f1,allfed,"","",2017,23634,0
+f1,allfed,"","",2018,20024,0
+f1,allfed,"","",2019,28342,0
+f1,allfed,"","",2020,12685,0
+f1,allfed,"","",2021,12531,0
+f1,allfed,"","",2022,12992,0
+f1,allfed,"","",2023,18197,0
+f1,allfed,"","",2024,7488,1
+f1,share,"","",2000,13.1,0
+f1,share,"","",2001,12.1,0
+f1,share,"","",2002,14.7,0
+f1,share,"","",2003,20.5,0
+f1,share,"","",2004,10.4,0
+f1,share,"","",2005,8.1,0
+f1,share,"","",2006,10.4,0
+f1,share,"","",2007,13,0
+f1,share,"","",2008,22.7,0
+f1,share,"","",2009,21,0
+f1,share,"","",2010,31.1,0
+f1,share,"","",2011,34,0
+f1,share,"","",2012,39.8,0
+f1,share,"","",2013,39,0
+f1,share,"","",2014,25.9,0
+f1,share,"","",2015,24.3,0
+f1,share,"","",2016,23.6,0
+f1,share,"","",2017,39.3,0
+f1,share,"","",2018,42.1,0
+f1,share,"","",2019,34.9,0
+f1,share,"","",2020,55.6,0
+f1,share,"","",2021,51.6,0
+f1,share,"","",2022,60.4,0
+f1,share,"","",2023,69,0
+f1,share,"","",2024,81,1
+f2,army,"","",2014,6167,0
+f2,army,"","",2015,5419,0
+f2,army,"","",2016,4357,0
+f2,army,"","",2017,8986,0
+f2,army,"","",2018,8010,0
+f2,army,"","",2019,10391,0
+f2,army,"","",2020,6898,0
+f2,army,"","",2021,6352,0
+f2,army,"","",2022,7502,0
+f2,army,"","",2023,10973,0
+f2,army,"","",2024,13288,0
+f2,army,"","",2025,27906,0
+f2,army,"","",2026,32359,1
+f3,Simple possession,people in prosecutors' files,"",2019,65078,0
+f3,Simple possession,people in prosecutors' files,"",2020,56819,0
+f3,Simple possession,people in prosecutors' files,"",2021,60408,0
+f3,Simple possession,people in prosecutors' files,"",2022,71158,0
+f3,Simple possession,people in prosecutors' files,"",2023,72300,0
+f3,Simple possession,people in prosecutors' files,"",2024,76746,0
+f3,Simple possession,crimes in police handovers,"",2020,44717,0
+f3,Simple possession,crimes in police handovers,"",2021,54643,0
+f3,Simple possession,crimes in police handovers,"",2022,60344,0
+f3,Simple possession,crimes in police handovers,"",2023,49065,0
+f3,Simple possession,crimes in police handovers,"",2024,49380,0
+f3,Possession for sale or supply,people in prosecutors' files,"",2019,7456,0
+f3,Possession for sale or supply,people in prosecutors' files,"",2020,12198,0
+f3,Possession for sale or supply,people in prosecutors' files,"",2021,11183,0
+f3,Possession for sale or supply,people in prosecutors' files,"",2022,10901,0
+f3,Possession for sale or supply,people in prosecutors' files,"",2023,8910,0
+f3,Possession for sale or supply,people in prosecutors' files,"",2024,16736,0
+f3,Possession for sale or supply,crimes in police handovers,"",2020,3507,0
+f3,Possession for sale or supply,crimes in police handovers,"",2021,1134,0
+f3,Possession for sale or supply,crimes in police handovers,"",2022,10343,0
+f3,Possession for sale or supply,crimes in police handovers,"",2023,5659,0
+f3,Possession for sale or supply,crimes in police handovers,"",2024,8356,0
+f3,Trade,people in prosecutors' files,"",2019,3079,0
+f3,Trade,people in prosecutors' files,"",2020,3892,0
+f3,Trade,people in prosecutors' files,"",2021,9048,0
+f3,Trade,people in prosecutors' files,"",2022,8915,0
+f3,Trade,people in prosecutors' files,"",2023,6055,0
+f3,Trade,people in prosecutors' files,"",2024,2764,0
+f3,Trade,crimes in police handovers,"",2020,313,0
+f3,Trade,crimes in police handovers,"",2021,297,0
+f3,Trade,crimes in police handovers,"",2022,21,0
+f3,Trade,crimes in police handovers,"",2023,43,0
+f3,Trade,crimes in police handovers,"",2024,252,0
+f3,Supply,people in prosecutors' files,"",2019,166,0
+f3,Supply,people in prosecutors' files,"",2020,139,0
+f3,Supply,people in prosecutors' files,"",2021,277,0
+f3,Supply,people in prosecutors' files,"",2022,232,0
+f3,Supply,people in prosecutors' files,"",2023,286,0
+f3,Supply,people in prosecutors' files,"",2024,2758,0
+f3,Supply,crimes in police handovers,"",2020,10,0
+f3,Supply,crimes in police handovers,"",2021,0,0
+f3,Supply,crimes in police handovers,"",2022,9,0
+f3,Supply,crimes in police handovers,"",2023,3,0
+f3,Supply,crimes in police handovers,"",2024,0,0
+f3,Other,people in prosecutors' files,"",2019,5174,0
+f3,Other,people in prosecutors' files,"",2020,1122,0
+f3,Other,people in prosecutors' files,"",2021,342,0
+f3,Other,people in prosecutors' files,"",2022,398,0
+f3,Other,people in prosecutors' files,"",2023,4242,0
+f3,Other,people in prosecutors' files,"",2024,396,0
+f3,Other,crimes in police handovers,"",2020,427,0
+f3,Other,crimes in police handovers,"",2021,7550,0
+f3,Other,crimes in police handovers,"",2022,676,0
+f3,Other,crimes in police handovers,"",2023,4412,0
+f3,Other,crimes in police handovers,"",2024,1182,0
+f3,Not specified,people in prosecutors' files,"",2019,376,0
+f3,Not specified,people in prosecutors' files,"",2020,1886,0
+f3,Not specified,people in prosecutors' files,"",2021,368,0
+f3,Not specified,people in prosecutors' files,"",2022,2819,0
+f3,Not specified,people in prosecutors' files,"",2023,144,0
+f3,Not specified,people in prosecutors' files,"",2024,351,0
+f3,Not specified,crimes in police handovers,"",2020,706,0
+f3,Not specified,crimes in police handovers,"",2021,1263,0
+f3,Not specified,crimes in police handovers,"",2022,306,0
+f3,Not specified,crimes in police handovers,"",2023,6,0
+f3,Not specified,crimes in police handovers,"",2024,1086,0
+f3,All,people in prosecutors' files,"",2019,82627,0
+f3,All,people in prosecutors' files,"",2020,76056,0
+f3,All,people in prosecutors' files,"",2021,81626,0
+f3,All,people in prosecutors' files,"",2022,94423,0
+f3,All,people in prosecutors' files,"",2023,91937,0
+f3,All,people in prosecutors' files,"",2024,99751,0
+f3,All,crimes in police handovers,"",2020,49680,0
+f3,All,crimes in police handovers,"",2021,64887,0
+f3,All,crimes in police handovers,"",2022,71699,0
+f3,All,crimes in police handovers,"",2023,59188,0
+f3,All,crimes in police handovers,"",2024,60256,0
+f3,All,crimes in police handovers,"",2025,67014,0
+f3d,Methamphetamine,people in prosecutors' files,"",2020,25755,0
+f3d,Methamphetamine,people in prosecutors' files,"",2021,28445,0
+f3d,Methamphetamine,people in prosecutors' files,"",2022,32962,0
+f3d,Methamphetamine,people in prosecutors' files,"",2023,41542,0
+f3d,Methamphetamine,people in prosecutors' files,"",2024,44383,0
+f3d,Marijuana,people in prosecutors' files,"",2020,23633,0
+f3d,Marijuana,people in prosecutors' files,"",2021,33014,0
+f3d,Marijuana,people in prosecutors' files,"",2022,34267,0
+f3d,Marijuana,people in prosecutors' files,"",2023,34851,0
+f3d,Marijuana,people in prosecutors' files,"",2024,36313,0
+f3d,Cocaine,people in prosecutors' files,"",2020,4283,0
+f3d,Cocaine,people in prosecutors' files,"",2021,4643,0
+f3d,Cocaine,people in prosecutors' files,"",2022,7237,0
+f3d,Cocaine,people in prosecutors' files,"",2023,4288,0
+f3d,Cocaine,people in prosecutors' files,"",2024,5542,0
+f3d,Heroin,people in prosecutors' files,"",2020,485,0
+f3d,Heroin,people in prosecutors' files,"",2021,497,0
+f3d,Heroin,people in prosecutors' files,"",2022,360,0
+f3d,Heroin,people in prosecutors' files,"",2023,674,0
+f3d,Heroin,people in prosecutors' files,"",2024,688,0
+f3d,Not specified,people in prosecutors' files,"",2020,21612,0
+f3d,Not specified,people in prosecutors' files,"",2021,14585,0
+f3d,Not specified,people in prosecutors' files,"",2022,17194,0
+f3d,Not specified,people in prosecutors' files,"",2023,10008,0
+f3d,Not specified,people in prosecutors' files,"",2024,12020,0
+f5,all,"narcomenudeo, state prisons","",2020,13169,0
+f5,all,"narcomenudeo, state prisons","",2021,13269,0
+f5,all,"narcomenudeo, state prisons","",2022,14308,0
+f5,all,"narcomenudeo, state prisons","",2023,15302,0
+f5,all,"narcomenudeo, state prisons","",2024,18335,0
+f5,all,"federal drug crimes, state prisons","",2020,7515,0
+f5,all,"federal drug crimes, state prisons","",2021,5433,0
+f5,all,"federal drug crimes, state prisons","",2022,6171,0
+f5,all,"federal drug crimes, state prisons","",2023,5559,0
+f5,all,"federal drug crimes, state prisons","",2024,5232,0
+f5,all,"federal drug crimes, federal prisons","",2019,2249,0
+f5,all,"federal drug crimes, federal prisons","",2020,2196,0
+f5,all,"federal drug crimes, federal prisons","",2021,2634,0
+f5,all,"federal drug crimes, federal prisons","",2022,1781,0
+f5,all,"federal drug crimes, federal prisons","",2023,2016,0
+f5,all,"federal drug crimes, federal prisons","",2024,1744,0
+f5,all,"narcomenudeo, federal prisons","",2019,2180,0
+f5,all,"narcomenudeo, federal prisons","",2020,1882,0
+f5,all,"narcomenudeo, federal prisons","",2021,2056,0
+f5,all,"narcomenudeo, federal prisons","",2022,1316,0
+f5,all,"narcomenudeo, federal prisons","",2023,1073,0
+f5,all,"narcomenudeo, federal prisons","",2024,923,0
+f5,unsentenced,"narcomenudeo, state prisons","",2020,7249,0
+f5,unsentenced,"narcomenudeo, state prisons","",2021,6724,0
+f5,unsentenced,"narcomenudeo, state prisons","",2022,6391,0
+f5,unsentenced,"narcomenudeo, state prisons","",2023,8271,0
+f5,unsentenced,"narcomenudeo, state prisons","",2024,10645,0
+f5,unsentenced,"federal drug crimes, state prisons","",2020,2731,0
+f5,unsentenced,"federal drug crimes, state prisons","",2021,2389,0
+f5,unsentenced,"federal drug crimes, state prisons","",2022,2709,0
+f5,unsentenced,"federal drug crimes, state prisons","",2023,2455,0
+f5,unsentenced,"federal drug crimes, state prisons","",2024,2212,0
+f5,unsentenced,"federal drug crimes, federal prisons","",2019,624,0
+f5,unsentenced,"federal drug crimes, federal prisons","",2020,773,0
+f5,unsentenced,"federal drug crimes, federal prisons","",2021,1203,0
+f5,unsentenced,"federal drug crimes, federal prisons","",2022,577,0
+f5,unsentenced,"federal drug crimes, federal prisons","",2023,473,0
+f5,unsentenced,"federal drug crimes, federal prisons","",2024,420,0
+f5,unsentenced,"narcomenudeo, federal prisons","",2019,755,0
+f5,unsentenced,"narcomenudeo, federal prisons","",2020,935,0
+f5,unsentenced,"narcomenudeo, federal prisons","",2021,1119,0
+f5,unsentenced,"narcomenudeo, federal prisons","",2022,493,0
+f5,unsentenced,"narcomenudeo, federal prisons","",2023,367,0
+f5,unsentenced,"narcomenudeo, federal prisons","",2024,298,0
+f5,oficiosa,"narcomenudeo, state prisons","",2022,2235,0
+f5,oficiosa,"narcomenudeo, state prisons","",2023,2946,0
+f5,oficiosa,"narcomenudeo, state prisons","",2024,4837,0
+f5,oficiosa,"federal drug crimes, state prisons","",2022,509,0
+f5,oficiosa,"federal drug crimes, state prisons","",2023,182,0
+f5,justificada,"narcomenudeo, state prisons","",2022,2261,0
+f5,justificada,"narcomenudeo, state prisons","",2023,3604,0
+f5,justificada,"narcomenudeo, state prisons","",2024,5299,0
+f5,justificada,"federal drug crimes, state prisons","",2022,120,0
+f5,justificada,"federal drug crimes, state prisons","",2023,22,0
+f5,other,"narcomenudeo, state prisons","",2022,1865,0
+f5,other,"narcomenudeo, state prisons","",2023,1721,0
+f5,other,"narcomenudeo, state prisons","",2024,509,0
+f5,other,"federal drug crimes, state prisons","",2022,472,0
+f5,other,"federal drug crimes, state prisons","",2023,238,0
+f5,other,"federal drug crimes, state prisons","",2024,66,0
+f5,sentenced,"narcomenudeo, state prisons","",2020,5920,0
+f5,sentenced,"narcomenudeo, state prisons","",2021,6545,0
+f5,sentenced,"narcomenudeo, state prisons","",2022,7917,0
+f5,sentenced,"narcomenudeo, state prisons","",2023,7031,0
+f5,sentenced,"narcomenudeo, state prisons","",2024,7690,0
+f5,sentenced,"federal drug crimes, state prisons","",2020,4784,0
+f5,sentenced,"federal drug crimes, state prisons","",2021,3044,0
+f5,sentenced,"federal drug crimes, state prisons","",2022,3462,0
+f5,sentenced,"federal drug crimes, state prisons","",2023,3104,0
+f5,sentenced,"federal drug crimes, state prisons","",2024,3020,0
+f5,sentenced,"federal drug crimes, federal prisons","",2019,1625,0
+f5,sentenced,"federal drug crimes, federal prisons","",2020,1423,0
+f5,sentenced,"federal drug crimes, federal prisons","",2021,1431,0
+f5,sentenced,"federal drug crimes, federal prisons","",2022,1204,0
+f5,sentenced,"federal drug crimes, federal prisons","",2023,1543,0
+f5,sentenced,"federal drug crimes, federal prisons","",2024,1324,0
+f5,sentenced,"narcomenudeo, federal prisons","",2019,1425,0
+f5,sentenced,"narcomenudeo, federal prisons","",2020,947,0
+f5,sentenced,"narcomenudeo, federal prisons","",2021,937,0
+f5,sentenced,"narcomenudeo, federal prisons","",2022,823,0
+f5,sentenced,"narcomenudeo, federal prisons","",2023,706,0
+f5,sentenced,"narcomenudeo, federal prisons","",2024,625,0
+f7,Handed to a prosecutor by state police,state,crimes,2024,60256,0
+f7,In state prosecutors' case files,state,crimes,2024,110406,0
+f7,In state prosecutors' case files,state,people,2024,99751,0
+f7,Sentenced in state courts,state,crimes,2024,4588,0
+f7,"Sentenced in state courts, convicted",state,crimes,2024,4466,0
+f7,Held in state prisons at year end,state,crimes,2024,18335,0
+f7,"Held in state prisons at year end, without sentence",state,crimes,2024,10645,0
+f7,Detained by federal agencies (drug and related),federal,people,2024,16119,0
+f7,In the FGR's case files,federal,crimes,2024,6617,0
+f7,Convicted in federal courts,federal,people,2024,1593,0
+f7,"Held in prison at year end (federal drug crimes, state and federal prisons)",federal,crimes,2024,6976,0
+f7,"Held in prison at year end, without sentence",federal,crimes,2024,2632,0

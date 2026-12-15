@@ -64,6 +64,11 @@ window.dash = (function () {
   <a class="tab" href="eradication.html">Eradication, incineration, airstrips</a>
   <a class="tab" href="limitations.html">Limitations</a>
 </nav>
+<nav class="site-subnav" aria-label="Arrests">
+  <a href="arrests.html" aria-current="page">By source</a>
+  <a href="arrests_long.html">Long trend</a>
+  <a href="arrests_findings.html">Findings</a>
+</nav>
 <main>
 <style>
 .mx { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-sans); color: var(--color-fg); }
@@ -168,6 +173,7 @@ window.dash = (function () {
   <header id="top">
     <h1 class="mx-title">Mexico drug arrests by source</h1>
     <p class="mx-intro">Arrests that can be tied to drugs, from every source we hold. A person caught with drugs can go through five steps, and a different office counts each one, so the numbers never match and are never added. Below the steps, pick what to count, then the crime, drug or legal status.</p>
+    <p class="mx-intro"><b>Know first.</b> The counts of people detained (step 1) are &ldquo;drug and related&rdquo;: everyone detained in an operation against drugs, also for firearms, organized crime or precursors. None of those sources says the crime, so they cannot separate an arrest for drugs from an arrest for a gun found in a drug operation. From step 2 on, the sources give the crime and can be limited to drug crimes.</p>
   </header>
 
   <section id="steps-sec" aria-labelledby="steps-title">

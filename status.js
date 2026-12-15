@@ -18,8 +18,7 @@ window.MX_REVIEW = {
       if (!st || a.querySelector('.st-dot')) return;
       const dot = document.createElement('span');
       dot.className = 'st-dot st-' + st;
-      dot.setAttribute('role', 'img');
-      dot.setAttribute('aria-label', TEXT[st]);
+      dot.setAttribute('aria-hidden', 'true');
       dot.title = TEXT[st];
       a.title = TEXT[st];
       a.prepend(dot);

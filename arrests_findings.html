@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrests findings</title>
+<meta name="description" content="Five findings from Mexico's drug arrest data: how few cases reach a sentence, the military's growing share of federal drug detentions, the army's jump in 2025, what street-dealing cases are about, and who is held in prison without a sentence.">
+<link rel="stylesheet" href="site.css?v=2026-12-09">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+.fd { display: flex; flex-direction: column; gap: 44px; }
+.fd-title { font-family: var(--font-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.fd-intro { margin: 8px 0 0; max-width: 72ch; line-height: 1.55; color: var(--color-fg-muted); }
+.fd-toc { margin: 14px 0 0; padding-left: 20px; line-height: 1.7; font-size: 15px; }
+.fd-card { border-top: 1px solid var(--color-border-line); padding-top: 22px; display: flex; flex-direction: column; gap: 12px; }
+.fd-num { font-size: 13px; color: var(--color-fg-muted); letter-spacing: .02em; }
+.fd-card h2 { font-size: 21px; font-weight: 600; margin: 0; max-width: 62ch; line-height: 1.3; }
+.fd-card p { margin: 0; max-width: 74ch; line-height: 1.6; }
+.fd-cap { font-size: 13px; color: var(--color-fg-muted); }
+.fd-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px 28px; }
+.fd-chart { position: relative; min-width: 0; }
+.fd-chart h3 { font-size: 14px; font-weight: 600; margin: 0 0 4px; }
+.fd-chart .unit { font-size: 12px; color: var(--color-fg-muted); margin: 0 0 4px; }
+.fd-chart svg { display: block; overflow: visible; }
+.fd-chart text { font-family: var(--font-sans); font-size: 12px; fill: var(--color-fg); }
+.fd-chart .muted { fill: var(--color-fg-muted); }
+.fd-chart .tick text { fill: var(--cds-text-secondary); font-size: 11px; }
+.fd-chart .domain, .fd-chart .tick line { stroke: var(--cds-chart-axis); }
+.fd-chart .grid line { stroke: var(--cds-chart-grid); }
+.fd-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; margin: 2px 0 4px; }
+.fd-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.fd-legend i { display: inline-block; width: 18px; height: 0; border-top: 2.5px solid; }
+.fd-legend i.sq { width: 11px; height: 11px; border: 0; border-radius: 3px; }
+.fd-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: 8px; padding: 6px 10px; font-size: 12px; font-variant-numeric: tabular-nums; z-index: 2; min-width: 170px; }
+.fd-tip div { display: flex; justify-content: space-between; gap: 12px; }
+.fd-tip b { font-weight: 600; }
+.fd-scroll { overflow-x: auto; }
+.fd-measure { border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+.fd-measure th, .fd-measure td { padding: 6px 12px; border-bottom: 1px solid var(--color-border-line); text-align: right; }
+.fd-measure th:first-child, .fd-measure td:first-child { text-align: left; }
+.fd-measure thead th { color: var(--color-fg-muted); font-weight: 600; }
+/* the chain diagrams: one row per step, bar length proportional to the count within the chain */
+.ch { border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 16px 18px; display: flex; flex-direction: column; }
+.ch h3 { font-size: 15px; font-weight: 600; margin: 0 0 2px; }
+.ch .unit { font-size: 12px; color: var(--color-fg-muted); margin: 0 0 12px; }
+.ch-step { display: flex; flex-direction: column; gap: 4px; }
+.ch-head { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; align-items: baseline; }
+.ch-head b { font-weight: 600; }
+.ch-head .v { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ch-track { height: 16px; background: var(--color-panel); border-radius: 4px; }
+.ch-bar { height: 100%; border-radius: 4px; min-width: 3px; }
+.ch-arrow { font-size: 12px; color: var(--color-fg-muted); padding: 6px 0 6px 10px; border-left: 2px solid var(--color-border-line); margin: 4px 0 4px 8px; line-height: 1.45; }
+.ch-arrow b { color: var(--color-fg); font-weight: 600; }
+.ch-stock { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--color-border-line); }
+.ch-stock .ch-track { background: transparent; border: 1px dashed var(--color-border-line); }
+.ch-sub { font-size: 12px; color: var(--color-fg-muted); }
+</style>
+<!-- visit counter (GoatCounter: no cookies, counts visits per page) -->
+<script data-goatcounter="https://pcobosalcala.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="status.js?v=2026-12-09" defer></script>
+</head>
+<body>
+<div class="site-wrap">
+<nav class="site-nav" aria-label="Pages">
+  <a class="site-name" href="index.html">Mexico drug enforcement data</a>
+  <a class="tab" href="index.html">What data exists</a>
+  <span class="site-sep" aria-hidden="true">·</span>
+  <a class="tab" href="seizures.html">Seizures</a>
+  <a class="tab" href="precursors.html">Precursors</a>
+  <a class="tab" href="labs.html">Labs</a>
+  <a class="tab" href="arrests.html" aria-current="page">Arrests</a>
+  <a class="tab" href="eradication.html">Eradication, incineration, airstrips</a>
+  <a class="tab" href="limitations.html">Limitations</a>
+</nav>
+<nav class="site-subnav" aria-label="Arrests">
+  <a href="arrests.html">By source</a>
+  <a href="arrests_long.html">Long trend</a>
+  <a href="arrests_findings.html" aria-current="page">Findings</a>
+</nav>
+<main class="fd">
+  <header>
+    <h1 class="fd-title">Arrests: findings</h1>
+    <p class="fd-intro">What the arrest records show when they are read together, from detention to prison and sentence.</p>
+    <p class="fd-intro"><b>Two things to know first.</b> The counts of people detained are &ldquo;drug and related&rdquo;: everyone detained in an operation against drugs, also for firearms, organized crime or precursors, and none of them says the crime. The later steps do say the crime, but most count crimes, not people (a person handed over for two crimes counts twice), and each office counts its own step in the same year, so the steps are ratios, not the same people followed through.</p>
+    <ol class="fd-toc">
+      <li><a href="#f1">Few drug cases reach a sentence</a></li>
+      <li><a href="#f2">The army and the navy now make most federal drug detentions</a></li>
+      <li><a href="#f3">The army&rsquo;s detentions doubled in 2025</a></li>
+      <li><a href="#f4">Street dealing cases are mostly simple possession, and methamphetamine leads</a></li>
+      <li><a href="#f5">Prisons hold more people for street dealing, and more of them without a sentence</a></li>
+    </ol>
+  </header>
+
+  <section class="fd-card" aria-labelledby="f1">
+    <div class="fd-num">Finding 1 · The chain</div>
+    <h2 id="f1">Few drug cases reach a sentence</h2>
+    <p>Street dealing (narcomenudeo, small amounts) is handled by the states. In 2024 state police handed 60,256 of these crimes to state prosecutors, whose case files held 110,406, and state courts sentenced 4,588: about 4 for every 100 crimes in the files. Federal drug crimes go to the federal prosecutor (FGR). In 2024 federal agencies detained 16,119 people in operations against drugs, the FGR&rsquo;s files held 6,617 drug crimes, and federal courts convicted 1,593 people: about 10 for every 100 detained.</p>
+    <p>Prison is a count on 31 December, not a step people pass through once, so it is shown apart. More than half of the street dealing crimes in state prisons belonged to people not yet sentenced.</p>
+    <div class="fd-charts">
+      <div class="ch" id="chain-state"><h3>Street dealing (state system), 2024</h3><p class="unit">Bar length: the count, within this chain</p></div>
+      <div class="ch" id="chain-fed"><h3>Federal drug crimes (federal system), 2024</h3><p class="unit">Bar length: the count, within this chain</p></div>
+    </div>
+    <p class="fd-cap">Sources: INEGI&rsquo;s censuses of state police, state prosecutors, state courts and prisons (2024 data); INEGI&rsquo;s census of the FGR; the federal judiciary&rsquo;s sentence data (people convicted of drug crimes). Prosecutors&rsquo; files also hold cases brought by municipal police and other agencies, or opened without an arrest, which is why they hold more crimes than state police handed over. Federal detentions include people held for related crimes, so the federal ratios are lower bounds.</p>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f2">
+    <div class="fd-num">Finding 2 · Who detains</div>
+    <h2 id="f2">The army and the navy now make most federal drug detentions</h2>
+    <p>Of everyone federal agencies detained in operations against drugs, the army and the navy made 12 percent under Fox, 27 percent under Calderón, 32 percent under Peña Nieto and 52 percent under López Obrador (2019 to 2023), and 81 percent in January to June 2024. The military did not detain many more people; the others detained far fewer. The army and the navy detained between 6,466 and 12,556 people a year from 2019 to 2023, while the rest (the police and the FGR) fell from 18,458 in 2019 to between 5,150 and 6,065 a year from 2020. The Federal Police, then the Guardia Nacional, handed 1,409 federal drug crimes to prosecutors in 2019 and 133 in 2022.</p>
+    <div class="fd-legend" id="lg2"></div>
+    <div class="fd-charts">
+      <div class="fd-chart" id="c2a"><h3>People detained by federal agencies, by who detained them</h3><p class="unit">People a year; 2024 is January to June</p></div>
+      <div class="fd-chart" id="c2b"><h3>Share detained by the army and the navy</h3><p class="unit">Percent of all federal drug detentions</p></div>
+    </div>
+    <div class="fd-scroll"><table class="fd-measure" id="m2"></table></div>
+    <p class="fd-cap">All three counts from the president&rsquo;s yearly report (army table, navy table and the all-agency table, which comes from the FGR), so the share does not move because of a change of document. Guardia Nacional handovers: INEGI&rsquo;s census of federal police. Shaded: López Obrador&rsquo;s term.</p>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f3">
+    <div class="fd-num">Finding 3 · Since October 2024</div>
+    <h2 id="f3">The army&rsquo;s detentions doubled in 2025</h2>
+    <p>The army&rsquo;s yearly sheets count 13,288 people detained in operations against drugs in 2024, 27,906 in 2025, and 32,359 in January to September 2026, already more than in all of 2025. From 2014 to 2023 the count stayed between 4,357 and 10,973 a year. Sheinbaum took office in October 2024. The sheets give no crime and no place, so this may also reflect a change in what the army counts (not checked); we do not yet have the navy&rsquo;s or the all-agency count for 2025.</p>
+    <div class="fd-charts"><div class="fd-chart" id="c3"><h3>People the army detained in operations against drugs</h3><p class="unit">People a year; 2026 is January to September</p></div></div>
+    <p class="fd-cap">The army&rsquo;s yearly public sheets, one document for the whole period. They match the president&rsquo;s report to 2018 and run 4 to 15 percent above it in 2019, 2020 and 2023.</p>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f4">
+    <div class="fd-num">Finding 4 · What street dealing cases are</div>
+    <h2 id="f4">Street dealing cases are mostly simple possession, and methamphetamine leads</h2>
+    <p>In 2024, 77 percent of the people named in state prosecutors&rsquo; street dealing files (76,746 of 99,751) were there for simple possession, having drugs with no proof they were for sale, and so were 82 percent of the crimes state police handed over (49,380 of 60,256). Possession for sale or supply was 17 percent, and trade or supply 6 percent. The share of simple possession stayed between 74 and 79 percent every year since 2019.</p>
+    <p>Methamphetamine is the most common drug in these files: 44,383 people in 2024, up 72 percent from 2020, against 36,313 for marijuana, up 54 percent. Part of the rise may be better recording, since files with no drug named fell from 21,612 to 12,020.</p>
+    <div class="fd-legend" id="lg4a"></div>
+    <div class="fd-charts">
+      <div class="fd-chart" id="c4a"><h3>People in state prosecutors&rsquo; street dealing files, by crime</h3><p class="unit">Percent of people named each year</p></div>
+      <div class="fd-chart" id="c4b"><h3>People in the same files, by drug</h3><p class="unit">People a year</p></div>
+    </div>
+    <p class="fd-cap">INEGI&rsquo;s census of state prosecutors (people named in files opened each year) and of state police (crimes handed over). A person named for two drugs counts under each.</p>
+  </section>
+
+  <section class="fd-card" aria-labelledby="f5">
+    <div class="fd-num">Finding 5 · Prison</div>
+    <h2 id="f5">Prisons hold more people for street dealing, and more of them without a sentence</h2>
+    <p>At the end of 2024 state prisons held 18,335 street dealing crimes, up from 13,169 in 2020, and 10,645 of them (58 percent) belonged to people not yet sentenced, up from 7,249 (55 percent); the share was between 45 and 58 percent each year. Mandatory pretrial detention, the kind a judge must order for some crimes, more than doubled, from 2,235 in 2022 to 4,837 in 2024. Federal drug crimes in prison went the other way: 9,711 in 2020 and 6,976 in 2024, counting state and federal prisons.</p>
+    <div class="fd-legend" id="lg5a"></div>
+    <div class="fd-charts">
+      <div class="fd-chart" id="c5a"><h3>Street dealing crimes of people in state prisons, by legal status</h3><p class="unit">Crimes, at year end</p></div>
+      <div class="fd-chart" id="c5b"><h3>Drug crimes of people in prison</h3><p class="unit">Crimes, at year end, state and federal prisons</p></div>
+    </div>
+    <p class="fd-cap">INEGI&rsquo;s censuses of state and federal prisons. They count crimes of the people held, so a person held for two crimes counts twice. The split of pretrial detention exists only from 2022 and only for state prisons. Federal prisons held 923 more street dealing crimes in 2024.</p>
+  </section>
+</main>
+<footer class="site-foot">Working draft, December 2026.</footer>
+</div>
+
+<script>
+const n0 = v => d3.format(',.0f')(v);
+const p0 = v => d3.format('.0f')(v) + '%';
+const AMLO = [2018.92, 2024.75];
+const intTicks = (y, n) => { const t = y.ticks(n).filter(Number.isInteger); return t.length ? t : [0]; };
+let D = null;
+const get = (f, series, group) => D.filter(r => r.finding === f && r.series === series && (group === undefined || r.group === group)).sort((a, b) => a.year - b.year);
+const val = (f, series, group, year) => { const r = D.find(r => r.finding === f && r.series === series && r.group === group && r.year === year); return r ? r.value : null; };
+
+function legend(id, items) {
+  document.getElementById(id).replaceChildren(...items.map(it => {
+    const s = document.createElement('span'); const i = document.createElement('i');
+    if (it.sq) { i.className = 'sq'; i.style.background = it.c; } else { i.style.borderTopColor = it.c; }
+    s.append(i, document.createTextNode(it.n)); return s; }));
+}
+
+// ---- Finding 1: the two chains -------------------------------------------------------------
+function chain(id, steps, stock) {
+  const box = document.getElementById(id);
+  box.querySelectorAll('.ch-step, .ch-arrow').forEach(n => n.remove());
+  const max = d3.max(steps.concat(stock ? [stock] : []), s => s.v);
+  const row = (s, cls) => {
+    const d = document.createElement('div'); d.className = 'ch-step' + (cls ? ' ' + cls : '');
+    const h = document.createElement('div'); h.className = 'ch-head';
+    const b = document.createElement('b'); b.textContent = s.n;
+    const v = document.createElement('span'); v.className = 'v'; v.textContent = n0(s.v) + ' ' + s.u;
+    h.append(b, v);
+    const t = document.createElement('div'); t.className = 'ch-track';
+    const bar = document.createElement('div'); bar.className = 'ch-bar'; bar.style.width = (100 * s.v / max) + '%'; bar.style.background = s.c;
+    t.append(bar); d.append(h, t);
+    if (s.sub) { const sb = document.createElement('div'); sb.className = 'ch-sub'; sb.textContent = s.sub; d.append(sb); }
+    return d;
+  };
+  steps.forEach((s, i) => {
+    box.append(row(s));
+    if (s.arrow) { const a = document.createElement('div'); a.className = 'ch-arrow'; a.innerHTML = s.arrow; box.append(a); }
+  });
+  if (stock) box.append(row(stock, 'ch-stock'));
+}
+function drawChains() {
+  const f = (series, group, unit) => { const r = D.find(r => r.finding === 'f7' && r.series === series && r.group === group && r.unit === unit); return r ? r.value : null; };
+  const pol = f('Handed to a prosecutor by state police', 'state', 'crimes');
+  const fil = f("In state prosecutors' case files", 'state', 'crimes');
+  const filp = f("In state prosecutors' case files", 'state', 'people');
+  const sen = f('Sentenced in state courts', 'state', 'crimes');
+  const con = f('Sentenced in state courts, convicted', 'state', 'crimes');
+  const pri = f('Held in state prisons at year end', 'state', 'crimes');
+  const prin = f('Held in state prisons at year end, without sentence', 'state', 'crimes');
+  chain('chain-state', [
+    { n: 'Handed to a prosecutor by state police', v: pol, u: 'crimes', c: 'var(--s6)',
+      arrow: 'Files also hold cases from municipal police and other agencies, or opened without an arrest' },
+    { n: 'In state prosecutors’ case files', v: fil, u: 'crimes', c: 'var(--s5)', sub: n0(filp) + ' people named',
+      arrow: '<b>' + d3.format('.0f')(100 * sen / fil) + ' sentenced for every 100 crimes in the files</b>; ' + d3.format('.0f')(100 * sen / pol) + ' for every 100 handed over by state police' },
+    { n: 'Sentenced in state courts', v: sen, u: 'crimes', c: 'var(--s9)', sub: n0(con) + ' convicted (' + p0(100 * con / sen) + ')' }
+  ], { n: 'Held in state prisons on 31 December', v: pri, u: 'crimes', c: 'var(--s8)', sub: n0(prin) + ' without a sentence (' + p0(100 * prin / pri) + ')' });
+
+  const det = f('Detained by federal agencies (drug and related)', 'federal', 'people');
+  const ff = f("In the FGR's case files", 'federal', 'crimes');
+  const fc = f('Convicted in federal courts', 'federal', 'people');
+  const fp = f('Held in prison at year end (federal drug crimes, state and federal prisons)', 'federal', 'crimes');
+  const fpn = f('Held in prison at year end, without sentence', 'federal', 'crimes');
+  chain('chain-fed', [
+    { n: 'Detained by federal agencies, drug and related', v: det, u: 'people', c: 'var(--s1)',
+      arrow: '<b>' + d3.format('.0f')(100 * ff / det) + ' drug crimes in the files for every 100 people detained</b>; many detained are charged with other crimes (firearms, organized crime)' },
+    { n: 'In the FGR’s case files, drug crimes', v: ff, u: 'crimes', c: 'var(--s5)',
+      arrow: '<b>' + d3.format('.0f')(100 * fc / ff) + ' people convicted for every 100 drug crimes in the files</b>; ' + d3.format('.0f')(100 * fc / det) + ' for every 100 people detained' },
+    { n: 'Convicted in federal courts', v: fc, u: 'people', c: 'var(--s9)' }
+  ], { n: 'Held in prison on 31 December, federal drug crimes', v: fp, u: 'crimes', c: 'var(--s8)', sub: n0(fpn) + ' without a sentence (' + p0(100 * fpn / fp) + ')' });
+}
+
+// ---- generic charts ---------------------------------------------------------------------------
+// stacked yearly bars; o.pct draws shares of the year's total
+function stack(box, rows, keys, o) {
+  box.querySelectorAll('svg, .fd-tip').forEach(n => n.remove());
+  const w = Math.max(280, box.clientWidth), h = o.h || 240, m = { t: 8, r: 10, b: 22, l: o.pct ? 40 : 52 };
+  rows.forEach(r => { r.tot = d3.sum(keys, k => r.parts[k.k] || 0); });
+  const x = d3.scaleBand().domain(rows.map(r => r.y)).range([m.l, w - m.r]).padding(0.22);
+  const y = d3.scaleLinear().domain([0, o.pct ? 100 : d3.max(rows, r => r.tot)]).nice().range([h - m.b, m.t]);
+  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', o.label);
+  if (o.amlo) { const xs = rows.map(r => r.y).filter(v => v >= 2019 && v <= 2024); if (xs.length) svg.append('rect').attr('x', x(xs[0]) - x.step() * x.padding() / 2).attr('width', x(xs[xs.length - 1]) + x.bandwidth() + x.step() * x.padding() / 2 - x(xs[0]) + x.step() * x.padding() / 2).attr('y', m.t).attr('height', h - m.t - m.b).style('fill', 'var(--amlo-band)').style('opacity', .45); }
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 5)).tickSize(-(w - m.l - m.r)).tickFormat('')).call(g => g.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 5)).tickFormat(o.pct ? (v => v + '%') : d3.format(',d'))).call(g => g.select('.domain').remove());
+  const every = o.every || 1;
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickValues(rows.map(r => r.y).filter((v, i, a) => (a.length - 1 - i) % every === 0)).tickFormat(d3.format('d')));
+  const tip = d3.select(box).append('div').attr('class', 'fd-tip').style('display', 'none');
+  rows.forEach(r => {
+    let acc = 0;
+    keys.forEach(k => {
+      const v = r.parts[k.k] || 0; if (!v) return;
+      const a = o.pct ? 100 * acc / r.tot : acc, b = o.pct ? 100 * (acc + v) / r.tot : acc + v;
+      svg.append('rect').attr('x', x(r.y)).attr('width', x.bandwidth()).attr('y', y(b)).attr('height', Math.max(0.5, y(a) - y(b) - 0.6)).style('fill', k.c).style('opacity', r.partial ? .45 : 1);
+      acc += v;
+    });
+    if (o.top) svg.append('text').attr('class', 'muted').attr('x', x(r.y) + x.bandwidth() / 2).attr('y', y(o.pct ? 100 : r.tot) - 4).attr('text-anchor', 'middle').style('font-size', '10px').text(o.top(r));
+    svg.append('rect').attr('x', x(r.y)).attr('width', x.bandwidth()).attr('y', m.t).attr('height', h - m.t - m.b).style('fill', 'transparent')
+      .on('mousemove', ev => { const [px, py] = d3.pointer(ev, box);
+        tip.style('display', null).style('left', Math.min(px + 12, w - 220) + 'px').style('top', Math.max(0, py - 20) + 'px')
+          .html(`<b>${r.y}${r.partial ? ', ' + o.partialNote : ''}</b>` + keys.slice().reverse().map(k => `<div><span>${k.n}</span><span>${r.parts[k.k] == null ? 'not split' : n0(r.parts[k.k]) + ' (' + p0(100 * (r.parts[k.k] || 0) / r.tot) + ')'}</span></div>`).join('') + `<div><span>Total</span><span>${n0(r.tot)}</span></div>`); })
+      .on('mouseleave', () => tip.style('display', 'none'));
+  });
+}
+// lines with end labels; o.pct for percent axes; o.mark adds a dashed vertical line with a label
+function lines(box, series, o) {
+  box.querySelectorAll('svg, .fd-tip').forEach(n => n.remove());
+  const w = Math.max(280, box.clientWidth), h = o.h || 240, m = { t: 8, r: o.right || 100, b: 22, l: 48 };
+  const all = series.flatMap(s => s.pts);
+  const x = d3.scaleLinear().domain(o.x).range([m.l, w - m.r]);
+  const y = d3.scaleLinear().domain([0, o.ymax || d3.max(all, p => p.v)]).nice().range([h - m.b, m.t]);
+  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', o.label);
+  if (o.amlo !== false) svg.append('rect').attr('x', x(Math.max(AMLO[0], o.x[0]))).attr('width', x(Math.min(AMLO[1], o.x[1])) - x(Math.max(AMLO[0], o.x[0]))).attr('y', m.t).attr('height', h - m.t - m.b).style('fill', 'var(--amlo-band)').style('opacity', .45);
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 5)).tickSize(-(w - m.l - m.r)).tickFormat('')).call(g => g.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(Math.min(8, o.x[1] - o.x[0])).tickFormat(d3.format('d')));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 5)).tickFormat(o.pct ? (v => v + '%') : d3.format(',d'))).call(g => g.select('.domain').remove());
+  const ln = d3.line().x(p => x(p.y)).y(p => y(p.v));
+  const labs = [];
+  series.forEach(s => {
+    if (s.pts.length > 1) svg.append('path').datum(s.pts).attr('d', ln).attr('fill', 'none').style('stroke', s.c).attr('stroke-width', s.w || 2);
+    s.pts.forEach(p => svg.append('circle').attr('cx', x(p.y)).attr('cy', y(p.v)).attr('r', 2.8).style('fill', p.partial ? 'var(--color-bg)' : s.c).style('stroke', s.c));
+    const last = s.pts[s.pts.length - 1]; if (s.n) labs.push({ n: s.n, x: x(last.y) + 7, y: y(last.v) });
+  });
+  labs.sort((a, b) => a.y - b.y); for (let i = 1; i < labs.length; i++) if (labs[i].y - labs[i - 1].y < 13) labs[i].y = labs[i - 1].y + 13;
+  labs.forEach(l => svg.append('text').attr('x', l.x).attr('y', l.y).attr('dominant-baseline', 'middle').text(l.n));
+  const tip = d3.select(box).append('div').attr('class', 'fd-tip').style('display', 'none');
+  const rule = svg.append('line').attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').style('display', 'none');
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+    .on('mousemove', ev => {
+      const yr = Math.round(x.invert(d3.pointer(ev)[0]));
+      const vals = series.map(s => ({ s, p: s.pts.find(p => p.y === yr) })).filter(d => d.p);
+      if (!vals.length) { tip.style('display', 'none'); rule.style('display', 'none'); return; }
+      rule.style('display', null).attr('x1', x(yr)).attr('x2', x(yr));
+      tip.style('display', null).style('left', Math.min(x(yr) + 12, w - 200) + 'px').style('top', '0px')
+        .html('<b>' + yr + (vals[0].p.partial && o.partialNote ? ', ' + o.partialNote : '') + '</b>' + vals.map(d => `<div><span>${d.s.n || d.s.tn}</span><span>${o.pct ? d3.format('.1f')(d.p.v) + '%' : n0(d.p.v)}</span></div>`).join(''));
+    })
+    .on('mouseleave', () => { tip.style('display', 'none'); rule.style('display', 'none'); });
+}
+// yearly bars of one series, with an optional dashed marker
+function bars(box, rows, o) {
+  box.querySelectorAll('svg, .fd-tip').forEach(n => n.remove());
+  const w = Math.max(280, box.clientWidth), h = 250, m = { t: 18, r: 10, b: 22, l: 52 };
+  const x = d3.scaleBand().domain(rows.map(r => r.y)).range([m.l, w - m.r]).padding(0.22);
+  const y = d3.scaleLinear().domain([0, d3.max(rows, r => r.v)]).nice().range([h - m.b, m.t]);
+  const svg = d3.select(box).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', o.label);
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 5)).tickSize(-(w - m.l - m.r)).tickFormat('')).call(g => g.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(intTicks(y, 5)).tickFormat(d3.format(',d'))).call(g => g.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickFormat(d3.format('d')));
+  rows.forEach(r => {
+    svg.append('rect').attr('x', x(r.y)).attr('width', x.bandwidth()).attr('y', y(r.v)).attr('height', y(0) - y(r.v)).style('fill', r.y >= o.hiFrom ? o.hi : o.c)
+      .style('opacity', r.partial ? .5 : 1).style('stroke', r.partial ? (r.y >= o.hiFrom ? o.hi : o.c) : 'none').style('stroke-dasharray', '3 2');
+    svg.append('text').attr('class', 'muted').attr('x', x(r.y) + x.bandwidth() / 2).attr('y', y(r.v) - 4).attr('text-anchor', 'middle').style('font-size', '10px').text(d3.format('.1f')(r.v / 1000) + 'k');
+  });
+  if (o.mark) {
+    const xm = x(o.mark.y) + x.bandwidth() + x.step() * x.padding() / 2 + (o.mark.frac || 0) * x.step();
+    svg.append('line').attr('x1', xm).attr('x2', xm).attr('y1', m.t - 10).attr('y2', h - m.b).style('stroke', 'var(--color-fg-muted)').style('stroke-dasharray', '4 3');
+    svg.append('text').attr('class', 'muted').attr('x', xm - 4).attr('y', m.t - 4).attr('text-anchor', 'end').style('font-size', '11px').text(o.mark.n);
+  }
+}
+
+// ---- draw everything -----------------------------------------------------------------------------
+function draw() {
+  drawChains();
+
+  // Finding 2
+  const yrs2 = [...new Set(get('f1', 'allfed').map(r => r.year))];
+  const k2 = [{ k: 'sedena', n: 'Army (SEDENA)', c: 'var(--s1)' }, { k: 'semar', n: 'Navy (SEMAR)', c: 'var(--s2)' }, { k: 'other', n: 'Police and FGR', c: 'var(--s8)' }];
+  legend('lg2', k2.map(k => ({ n: k.n, c: k.c, sq: true })));
+  const rows2 = yrs2.map(y => ({ y, partial: get('f1', 'allfed').find(r => r.year === y).partial, parts: Object.fromEntries(k2.map(k => [k.k, val('f1', k.k, '', y)])) }));
+  stack(document.getElementById('c2a'), rows2, k2, { label: 'People detained by federal agencies in operations against drugs, by who detained them, 2000 to 2024', amlo: true, every: 4, partialNote: 'January to June' });
+  lines(document.getElementById('c2b'), [{ tn: 'Army and navy', c: 'var(--s1)', w: 2.5, pts: get('f1', 'share').map(r => ({ y: r.year, v: r.value, partial: r.partial })) }],
+    { x: [2000, 2024], ymax: 100, pct: true, right: 16, partialNote: 'January to June', label: 'Share of federal drug detentions made by the army and the navy, 2000 to 2024' });
+  const terms = [['Fox', 2001, 2006], ['Calderón', 2007, 2012], ['Peña Nieto', 2013, 2018], ['López Obrador', 2019, 2023]];
+  const sumv = (s, a, b) => d3.sum(get('f1', s).filter(r => r.year >= a && r.year <= b && !r.partial), r => r.value);
+  const tr = terms.map(([n, a, b]) => { const all = sumv('allfed', a, b), mil = sumv('sedena', a, b) + sumv('semar', a, b), k = b - a + 1;
+    return `<tr><td>${n}</td><td>${a} to ${b}</td><td>${n0(all / k)}</td><td>${n0(mil / k)}</td><td>${n0((all - mil) / k)}</td><td>${p0(100 * mil / all)}</td></tr>`; });
+  const h24 = { all: val('f1', 'allfed', '', 2024), mil: val('f1', 'sedena', '', 2024) + val('f1', 'semar', '', 2024) };
+  tr.push(`<tr><td>López Obrador</td><td>2024, January to June</td><td>${n0(h24.all)}</td><td>${n0(h24.mil)}</td><td>${n0(h24.all - h24.mil)}</td><td>${p0(100 * h24.mil / h24.all)}</td></tr>`);
+  document.getElementById('m2').innerHTML = '<thead><tr><th>President</th><th>Years</th><th>All federal agencies, people a year</th><th>Army and navy</th><th>Police and FGR</th><th>Army and navy share</th></tr></thead><tbody>' + tr.join('') + '</tbody>';
+
+  // Finding 3
+  bars(document.getElementById('c3'), get('f2', 'army').map(r => ({ y: r.year, v: r.value, partial: r.partial })),
+    { c: 'var(--s1)', hi: 'var(--s1)', hiFrom: 9999, mark: { y: 2024, frac: -0.25, n: 'Sheinbaum, October 2024' }, label: 'People the army detained in operations against drugs, 2014 to September 2026' });
+
+  // Finding 4
+  const g4 = "people in prosecutors' files";
+  const k4 = [{ k: 'sp', n: 'Simple possession', c: 'var(--s1)' }, { k: 'ps', n: 'Possession for sale or supply', c: 'var(--s5)' }, { k: 'ts', n: 'Trade or supply', c: 'var(--s9)' }, { k: 'ot', n: 'Other or not specified', c: 'var(--s8)' }];
+  legend('lg4a', k4.map(k => ({ n: k.n, c: k.c, sq: true })));
+  const yrs4 = get('f3', 'All', g4).map(r => r.year);
+  const rows4 = yrs4.map(y => ({ y, parts: { sp: val('f3', 'Simple possession', g4, y), ps: val('f3', 'Possession for sale or supply', g4, y), ts: val('f3', 'Trade', g4, y) + val('f3', 'Supply', g4, y), ot: 0 } })).map(r => { r.parts.ot = Math.max(0, val('f3', 'All', g4, r.y) - r.parts.sp - r.parts.ps - r.parts.ts); return r; });
+  stack(document.getElementById('c4a'), rows4, k4, { pct: true, label: 'People in state prosecutors’ street dealing files by crime, percent, 2019 to 2024', top: r => p0(100 * r.parts.sp / r.tot) });
+  const drugs = [['Methamphetamine', 'var(--s9)'], ['Marijuana', 'var(--s3)'], ['Not specified', 'var(--s8)'], ['Cocaine', 'var(--s1)'], ['Heroin', 'var(--s4)']];
+  lines(document.getElementById('c4b'), drugs.map(([n, c]) => ({ n, c, pts: get('f3d', n).map(r => ({ y: r.year, v: r.value })) })),
+    { x: [2020, 2024], right: 112, label: 'People in state prosecutors’ street dealing files by drug, 2020 to 2024' });
+
+  // Finding 5
+  const g5 = 'narcomenudeo, state prisons';
+  const k5 = [{ k: 'sen', n: 'Sentenced', c: 'var(--s8)' }, { k: 'ofi', n: 'Not sentenced: mandatory pretrial detention', c: 'var(--s9)' }, { k: 'oth', n: 'Not sentenced: other or not split', c: 'var(--s2)' }];
+  legend('lg5a', k5.map(k => ({ n: k.n, c: k.c, sq: true })));
+  const rows5 = get('f5', 'all', g5).map(r => { const y = r.year, un = val('f5', 'unsentenced', g5, y), of = val('f5', 'oficiosa', g5, y);
+    return { y, parts: { sen: val('f5', 'sentenced', g5, y), ofi: of, oth: un - (of || 0) } }; });
+  stack(document.getElementById('c5a'), rows5, k5, { label: 'Street dealing crimes of people in state prisons by legal status, 2020 to 2024', top: r => p0(100 * (r.parts.ofi + r.parts.oth) / r.tot) + ' not sent.' });
+  const both = (crime, s) => { const a = get('f5', s, crime + ', state prisons'); return a.map(r => ({ y: r.year, v: r.value + (val('f5', s, crime + ', federal prisons', r.year) || 0) })); };
+  lines(document.getElementById('c5b'), [
+    { n: 'Street dealing', c: 'var(--s9)', pts: both('narcomenudeo', 'all') },
+    { n: 'Federal drug crimes', c: 'var(--s1)', pts: both('federal drug crimes', 'all') }],
+    { x: [2020, 2024], right: 130, label: 'Drug crimes of people in state and federal prisons, 2020 to 2024' });
+}
+
+d3.csv('data/arrests_findings.csv?v=2026-12-15').then(rows => {
+  D = rows.map(r => ({ finding: r.finding, series: r.series, group: r.group, unit: r.unit, year: +r.year, value: r.value === '' || r.value === 'NA' ? null : +r.value, partial: r.partial === '1' }));
+  draw();
+});
+let rt = null;
+window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (D) draw(); }, 150); });
+</script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+panel,panel_label,product,year,amount,source,label,rank,partial
+allfed,All federal agencies,drug_and_related,2000,16035,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2001,16581,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2002,14231,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2003,13571,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2004,23459,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2005,28651,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2006,18914,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2007,29381,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2008,28630,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2009,42142,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2010,32318,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2011,41675,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2012,28813,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2013,20485,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2014,27376,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2015,25035,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2016,20309,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2017,23634,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2018,20024,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2019,28342,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2020,12685,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2021,12531,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2022,12992,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2023,18197,informe_esfuerzo_arr,"President's report, all-agency table",1,0
+allfed,All federal agencies,drug_and_related,2024,16119,fgr_cnpjf_arr,INEGI census of the FGR,2,0
+sedena,SEDENA (army),drug_and_related,1995,1287,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,1996,2419,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,1997,2419,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,1998,2567,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,1999,2745,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2000,1986,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2001,1896,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2002,1994,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2003,2696,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2004,2365,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2005,2210,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2006,1872,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2007,3658,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2008,6334,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2009,8641,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2010,9140,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2011,12624,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2012,10185,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2013,7040,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2014,6203,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2015,5430,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2016,4384,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2017,8986,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2018,8010,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2019,9019,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2020,6661,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2021,6364,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2022,7487,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2023,9921,informe_sedena_arr,President's report,1,0
+sedena,SEDENA (army),drug_and_related,2024,13288,sedena_yearly_sheets_arr,Yearly public sheets,2,0
+sedena,SEDENA (army),drug_and_related,2025,27906,sedena_yearly_sheets_arr,Yearly public sheets,2,0
+sedena,SEDENA (army),drug_and_related,2026,32359,sedena_yearly_sheets_arr,Yearly public sheets,2,1
+semar,SEMAR (navy),drug_and_related,1995,84,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,1996,189,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,1997,169,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,1998,123,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,1999,82,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2000,109,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2001,106,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2002,97,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2003,83,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2004,70,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2005,119,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2006,98,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2007,167,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2008,179,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2009,219,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2010,899,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2011,1563,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2012,1291,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2013,959,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2014,882,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2015,657,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2016,418,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2017,311,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2018,428,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2019,865,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2020,398,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2021,102,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2022,355,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2023,2635,informe_semar_arr,President's report,1,0
+semar,SEMAR (navy),drug_and_related,2024,1167,informe_semar_arr,President's report,1,1

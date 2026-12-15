@@ -1,0 +1,6 @@
+panel,source,label,rank,status,years_used,first_used,last_used,overlap,median_gap
+allfed,informe_esfuerzo_arr,"President's report, all-agency table",1,base,25,2000,2024,,
+allfed,fgr_cnpjf_arr,INEGI census of the FGR,2,"used, agrees",1,2024,2024,8,0.8
+sedena,informe_sedena_arr,President's report,1,base,30,1995,2024,,
+sedena,sedena_yearly_sheets_arr,Yearly public sheets,2,"used, agrees",3,2024,2026,10,0.4
+semar,informe_semar_arr,President's report,1,base,30,1995,2024,,
